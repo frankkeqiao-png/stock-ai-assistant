@@ -1,7 +1,7 @@
 {
   "version": "recommendation-tracking-v0.1",
-  "updatedAt": "2026-12-07T21:02:16.598Z",
-  "updatedAtChina": "2026/12/08 05:02:16",
+  "updatedAt": "2026-12-08T11:53:06.677Z",
+  "updatedAtChina": "2026/12/08 19:53:06",
   "records": {
     "300003": {
       "code": "300003",
@@ -45175,6 +45175,33 @@
             "2026-11-27 安联锐视:关于涉及重大诉讼的公告",
             "2026-10-08 安联锐视:关于回购股份集中竞价减持计划的进展公告"
           ]
+        },
+        {
+          "at": "2026-12-08T11:53:06.677Z",
+          "atChina": "2026/12/08 19:53:06",
+          "date": "2026-12-08",
+          "price": 21.74,
+          "pct": 5.95,
+          "state": "暂不交易",
+          "score": 0,
+          "layer": "暂不交易",
+          "layerReason": "当前风险收益比、趋势阶段或基本面/公告条件不支持交易。",
+          "sector": "高端制造/汽车",
+          "buyType": "无买点/风险段",
+          "reason": [
+            "当日涨幅 5.95%，短线强于市场",
+            "PE 55.74，估值未进入极端异常区",
+            "归属板块：高端制造/汽车；命中：电子、通信、算力、AI、消费电子",
+            "价格低于 MA20 且 MA20 低于 MA60，原则上不建新仓",
+            "营业收入同比增长 39.12%"
+          ],
+          "risk": [
+            "成交额偏低，实盘滑点和波动风险更高",
+            "归母净利润同比下降 26.05%",
+            "经营现金流为负 -1.7 亿元",
+            "收盘低于 MA20，买点需要降级",
+            "2026-11-27 安联锐视:关于涉及重大诉讼的公告"
+          ]
         }
       ],
       "priceHistory": [
@@ -45281,6 +45308,19 @@
           "score": 45.9,
           "layer": "暂不交易",
           "mainNetInflowYi": 0.01
+        },
+        {
+          "date": "2026-12-08",
+          "at": "2026-12-08T11:53:06.677Z",
+          "close": 21.74,
+          "open": 20.37,
+          "high": 21.76,
+          "low": 20.1,
+          "pct": 5.95,
+          "state": "暂不交易",
+          "score": 0,
+          "layer": "暂不交易",
+          "mainNetInflowYi": -0.02
         }
       ],
       "initialPlan": {
@@ -45290,24 +45330,24 @@
         "takeProfit": 76.57,
         "riskReward": 13.32
       },
-      "lastSeenAt": "2026-12-02T22:44:15.129Z",
-      "lastSeenAtChina": "2026/12/03 06:44:15",
+      "lastSeenAt": "2026-12-08T11:53:06.677Z",
+      "lastSeenAtChina": "2026/12/08 19:53:06",
       "currentState": "暂不交易",
-      "currentScore": 45.9,
+      "currentScore": 0,
       "currentLayer": "暂不交易",
       "currentLayerReason": "当前风险收益比、趋势阶段或基本面/公告条件不支持交易。",
-      "currentPrice": 23.08,
+      "currentPrice": 21.74,
       "currentSector": "高端制造/汽车",
       "lastPlan": {
-        "buyType": "类二买/趋势延续观察",
-        "action": "等待回踩 MA20 或中枢上沿附近企稳，轻仓试错",
+        "buyType": "无买点/风险段",
+        "action": "不建新仓，等待重新站回 MA20 且低级别结构转强",
         "nextAction": "当前不建仓，等风险解除或结构修复。",
-        "stop": 21.91,
+        "stop": 18.36,
         "takeProfit": 28.92,
-        "riskReward": 4.99
+        "riskReward": 2.12
       },
       "performance": {
-        "currentReturnPct": -17.86,
+        "currentReturnPct": -22.63,
         "maxGainPct": 22.85,
         "maxDrawdownPct": -26.16,
         "oneWeekPct": 22.85,
@@ -45315,8 +45355,8 @@
         "twoMonthPct": -0.93,
         "hitStop": true,
         "hitTakeProfit": false,
-        "latestDate": "2026-12-02",
-        "latestClose": 23.08,
+        "latestDate": "2026-12-08",
+        "latestClose": 21.74,
         "horizonReturns": {
           "d1": {
             "date": "2026-08-04",
@@ -49130,6 +49170,33 @@
             "经营现金流为负 -0.18 亿元",
             "跌回 20 日中位 20.43 下方，类三买观察失效"
           ]
+        },
+        {
+          "at": "2026-12-08T11:53:06.677Z",
+          "atChina": "2026/12/08 19:53:06",
+          "date": "2026-12-08",
+          "price": 23.23,
+          "pct": 3.75,
+          "state": "暂不交易",
+          "score": 60.4,
+          "layer": "暂不交易",
+          "layerReason": "当前风险收益比、趋势阶段或基本面/公告条件不支持交易。",
+          "sector": "高端制造/汽车",
+          "buyType": "中枢上半区观察",
+          "reason": [
+            "当日涨幅 3.75%，短线强于市场",
+            "PE 36.3，估值未进入极端异常区",
+            "主力净流入 0.01 亿元",
+            "归属板块：高端制造/汽车；命中：电子、软件、人工智能、AI、信创",
+            "价格位于 MA20/MA60 上方，且接近 20 日高位，优先寻找回踩买点"
+          ],
+          "risk": [
+            "成交额偏低，实盘滑点和波动风险更高",
+            "归母净利润同比下降 56.22%",
+            "营业收入同比下降 0.31%",
+            "经营现金流为负 -0.18 亿元",
+            "跌破 20 日中位 20.92，降级为震荡"
+          ]
         }
       ],
       "priceHistory": [
@@ -49158,6 +49225,19 @@
           "score": 66.2,
           "layer": "暂不交易",
           "mainNetInflowYi": 0.11
+        },
+        {
+          "date": "2026-12-08",
+          "at": "2026-12-08T11:53:06.677Z",
+          "close": 23.23,
+          "open": 22.3,
+          "high": 23.25,
+          "low": 21.6,
+          "pct": 3.75,
+          "state": "暂不交易",
+          "score": 60.4,
+          "layer": "暂不交易",
+          "mainNetInflowYi": 0.01
         }
       ],
       "initialPlan": {
@@ -49167,24 +49247,24 @@
         "takeProfit": 23.57,
         "riskReward": 1.02
       },
-      "lastSeenAt": "2026-11-24T19:06:45.198Z",
-      "lastSeenAtChina": "2026/11/25 03:06:45",
+      "lastSeenAt": "2026-12-08T11:53:06.677Z",
+      "lastSeenAtChina": "2026/12/08 19:53:06",
       "currentState": "暂不交易",
-      "currentScore": 66.2,
+      "currentScore": 60.4,
       "currentLayer": "暂不交易",
       "currentLayerReason": "当前风险收益比、趋势阶段或基本面/公告条件不支持交易。",
-      "currentPrice": 23.39,
+      "currentPrice": 23.23,
       "currentSector": "高端制造/汽车",
       "lastPlan": {
-        "buyType": "类三买观察",
-        "action": "不追高，等待突破后回踩不破再试仓",
+        "buyType": "中枢上半区观察",
+        "action": "位置不差但低级别未确认，等待 30分钟转强",
         "nextAction": "当前不建仓，等风险解除或结构修复。",
-        "stop": 20.02,
-        "takeProfit": 25.57,
-        "riskReward": 1.49
+        "stop": 16.66,
+        "takeProfit": 26.63,
+        "riskReward": 0.57
       },
       "performance": {
-        "currentReturnPct": 13.21,
+        "currentReturnPct": 12.44,
         "maxGainPct": 13.21,
         "maxDrawdownPct": 0,
         "oneWeekPct": 13.21,
@@ -49192,8 +49272,8 @@
         "twoMonthPct": 13.21,
         "hitStop": false,
         "hitTakeProfit": true,
-        "latestDate": "2026-11-24",
-        "latestClose": 23.39,
+        "latestDate": "2026-12-08",
+        "latestClose": 23.23,
         "horizonReturns": {
           "d1": {
             "date": "2026-08-20",
@@ -54135,6 +54215,29 @@
             "跌回 20 日中位 26.98 下方，类三买观察失效",
             "策略否决：资金流：主力净流入 -0.23 亿"
           ]
+        },
+        {
+          "at": "2026-12-08T11:53:06.677Z",
+          "atChina": "2026/12/08 19:53:06",
+          "date": "2026-12-08",
+          "price": 29.38,
+          "pct": 2.94,
+          "state": "重点跟踪池",
+          "score": 96,
+          "layer": "核心跟踪池",
+          "layerReason": "已连续跟踪 18 次，本次继续满足中期跟踪条件；不因单日排序波动移出。",
+          "sector": "机器人/智能制造",
+          "buyType": "类三买观察",
+          "reason": [
+            "成交额 4.57 亿元，具备跟踪流动性",
+            "PE 15.56，估值未进入极端异常区",
+            "主力净流入 0.43 亿元",
+            "归属板块：机器人/智能制造；命中：芯片、电子、人工智能、互联网、机器人概念",
+            "价格位于 MA20/MA60 上方，且接近 20 日高位，优先寻找回踩买点"
+          ],
+          "risk": [
+            "跌回 20 日中位 27.31 下方，类三买观察失效"
+          ]
         }
       ],
       "priceHistory": [
@@ -54228,6 +54331,19 @@
           "score": 96,
           "layer": "核心跟踪池",
           "mainNetInflowYi": -0.23
+        },
+        {
+          "date": "2026-12-08",
+          "at": "2026-12-08T11:53:06.677Z",
+          "close": 29.38,
+          "open": 28.5,
+          "high": 29.62,
+          "low": 28.38,
+          "pct": 2.94,
+          "state": "重点跟踪池",
+          "score": 96,
+          "layer": "核心跟踪池",
+          "mainNetInflowYi": 0.43
         }
       ],
       "initialPlan": {
@@ -54237,33 +54353,33 @@
         "takeProfit": 30.78,
         "riskReward": 0.88
       },
-      "lastSeenAt": "2026-12-07T21:02:16.598Z",
-      "lastSeenAtChina": "2026/12/08 05:02:16",
-      "currentState": "交易准备池",
+      "lastSeenAt": "2026-12-08T11:53:06.677Z",
+      "lastSeenAtChina": "2026/12/08 19:53:06",
+      "currentState": "重点跟踪池",
       "currentScore": 96,
       "currentLayer": "核心跟踪池",
-      "currentLayerReason": "已连续跟踪 17 次，本次继续满足中期跟踪条件；不因单日排序波动移出。",
-      "currentPrice": 28.54,
-      "currentSector": "科技",
+      "currentLayerReason": "已连续跟踪 18 次，本次继续满足中期跟踪条件；不因单日排序波动移出。",
+      "currentPrice": 29.38,
+      "currentSector": "机器人/智能制造",
       "lastPlan": {
         "buyType": "类三买观察",
         "action": "不追高，等待突破后回踩不破再试仓",
-        "nextAction": "只在回踩不破触发条件时试仓；高开急拉不追。",
-        "stop": 26.44,
-        "takeProfit": 31.28,
-        "riskReward": 1.94
+        "nextAction": "加入盘中观察，等待 5分钟确认或回踩关键位。",
+        "stop": 26.76,
+        "takeProfit": 31.99,
+        "riskReward": 1.84
       },
       "performance": {
-        "currentReturnPct": 3.03,
-        "maxGainPct": 3.03,
+        "currentReturnPct": 6.06,
+        "maxGainPct": 6.06,
         "maxDrawdownPct": 0,
         "oneWeekPct": 2.82,
         "oneMonthPct": 3.03,
         "twoMonthPct": 3.03,
         "hitStop": false,
         "hitTakeProfit": false,
-        "latestDate": "2026-12-07",
-        "latestClose": 28.54,
+        "latestDate": "2026-12-08",
+        "latestClose": 29.38,
         "horizonReturns": {
           "d1": {
             "date": "2026-08-25",
@@ -56869,6 +56985,32 @@
             "策略否决：缠论买点：无买点/风险段",
             "策略否决：相对强度：强度 20.6"
           ]
+        },
+        {
+          "at": "2026-12-08T11:53:06.677Z",
+          "atChina": "2026/12/08 19:53:06",
+          "date": "2026-12-08",
+          "price": 33.83,
+          "pct": 1.62,
+          "state": "观察池",
+          "score": 76.2,
+          "layer": "候选观察池",
+          "layerReason": "进入候选池但尚未形成稳定交易机会，继续等待评分、趋势或买点改善。",
+          "sector": "资源周期/化工",
+          "buyType": "潜在一买观察",
+          "reason": [
+            "成交额 11.87 亿元，流动性较好",
+            "PE 28.08，估值未进入极端异常区",
+            "主力净流入 1.18 亿元",
+            "归属板块：资源周期/化工；命中：锂、锂电、电池",
+            "接近区间低位或仍在中枢下半区，只观察底分型和低级别转强"
+          ],
+          "risk": [
+            "跌破 20 日低点 30.45，一买观察失败",
+            "策略否决：趋势阶段：阶段1：筑底观察",
+            "策略否决：相对强度：强度 25.3",
+            "策略否决：风险收益比：按计划价 33.83 计算，约 1:1.52，最大亏损约 12.68%，目标空间约 19.33%"
+          ]
         }
       ],
       "priceHistory": [
@@ -57196,6 +57338,19 @@
           "score": 32.7,
           "layer": "暂不交易",
           "mainNetInflowYi": -0.47
+        },
+        {
+          "date": "2026-12-08",
+          "at": "2026-12-08T11:53:06.677Z",
+          "close": 33.83,
+          "open": 33.16,
+          "high": 34,
+          "low": 32.74,
+          "pct": 1.62,
+          "state": "观察池",
+          "score": 76.2,
+          "layer": "候选观察池",
+          "mainNetInflowYi": 1.18
         }
       ],
       "initialPlan": {
@@ -57205,24 +57360,24 @@
         "takeProfit": 49.66,
         "riskReward": 2.17
       },
-      "lastSeenAt": "2026-12-07T16:16:34.296Z",
-      "lastSeenAtChina": "2026/12/08 00:16:34",
-      "currentState": "暂不交易",
-      "currentScore": 32.7,
-      "currentLayer": "暂不交易",
-      "currentLayerReason": "当前风险收益比、趋势阶段或基本面/公告条件不支持交易。",
-      "currentPrice": 33.29,
+      "lastSeenAt": "2026-12-08T11:53:06.677Z",
+      "lastSeenAtChina": "2026/12/08 19:53:06",
+      "currentState": "观察池",
+      "currentScore": 76.2,
+      "currentLayer": "候选观察池",
+      "currentLayerReason": "进入候选池但尚未形成稳定交易机会，继续等待评分、趋势或买点改善。",
+      "currentPrice": 33.83,
       "currentSector": "资源周期/化工",
       "lastPlan": {
-        "buyType": "无买点/风险段",
-        "action": "不建新仓，等待重新站回 MA20 且低级别结构转强",
-        "nextAction": "当前不建仓，等风险解除或结构修复。",
+        "buyType": "潜在一买观察",
+        "action": "只观察，不提前抄底；等待底分型与低级别转强",
+        "nextAction": "保留观察，等待评分或买点改善。",
         "stop": 29.54,
         "takeProfit": 40.37,
-        "riskReward": 1.89
+        "riskReward": 1.52
       },
       "performance": {
-        "currentReturnPct": -20.3,
+        "currentReturnPct": -19.01,
         "maxGainPct": 5.75,
         "maxDrawdownPct": -24.47,
         "oneWeekPct": 0.62,
@@ -57230,8 +57385,8 @@
         "twoMonthPct": -16.26,
         "hitStop": true,
         "hitTakeProfit": false,
-        "latestDate": "2026-12-07",
-        "latestClose": 33.29,
+        "latestDate": "2026-12-08",
+        "latestClose": 33.83,
         "horizonReturns": {
           "d1": {
             "date": "2026-08-05",
@@ -62424,6 +62579,30 @@
             "策略否决：相对强度：强度 56.2",
             "策略否决：资金流：主力净流入 -0.12 亿"
           ]
+        },
+        {
+          "at": "2026-12-08T11:53:06.677Z",
+          "atChina": "2026/12/08 19:53:06",
+          "date": "2026-12-08",
+          "price": 35.95,
+          "pct": 0.84,
+          "state": "重点跟踪池",
+          "score": 96,
+          "layer": "核心跟踪池",
+          "layerReason": "已连续跟踪 129 次，本次继续满足中期跟踪条件；不因单日排序波动移出。",
+          "sector": "军工国防",
+          "buyType": "类三买观察",
+          "reason": [
+            "成交额 20.79 亿元，流动性较好",
+            "PE 28.99，估值未进入极端异常区",
+            "主力净流入 1.38 亿元",
+            "归属板块：军工国防；命中：船舶、国防军工",
+            "接近区间低位或仍在中枢下半区，只观察底分型和低级别转强"
+          ],
+          "risk": [
+            "跌回 20 日中位 34.75 下方，类三买观察失效",
+            "策略否决：趋势阶段：阶段1：筑底观察"
+          ]
         }
       ],
       "priceHistory": [
@@ -63063,6 +63242,19 @@
           "score": 96,
           "layer": "核心跟踪池",
           "mainNetInflowYi": -0.12
+        },
+        {
+          "date": "2026-12-08",
+          "at": "2026-12-08T11:53:06.677Z",
+          "close": 35.95,
+          "open": 35.63,
+          "high": 36.11,
+          "low": 35.39,
+          "pct": 0.84,
+          "state": "重点跟踪池",
+          "score": 96,
+          "layer": "核心跟踪池",
+          "mainNetInflowYi": 1.38
         }
       ],
       "initialPlan": {
@@ -63072,24 +63264,24 @@
         "takeProfit": 41.32,
         "riskReward": 1.66
       },
-      "lastSeenAt": "2026-12-07T21:02:16.598Z",
-      "lastSeenAtChina": "2026/12/08 05:02:16",
-      "currentState": "交易准备池",
+      "lastSeenAt": "2026-12-08T11:53:06.677Z",
+      "lastSeenAtChina": "2026/12/08 19:53:06",
+      "currentState": "重点跟踪池",
       "currentScore": 96,
       "currentLayer": "核心跟踪池",
-      "currentLayerReason": "已连续跟踪 128 次，本次继续满足中期跟踪条件；不因单日排序波动移出。",
-      "currentPrice": 35.65,
+      "currentLayerReason": "已连续跟踪 129 次，本次继续满足中期跟踪条件；不因单日排序波动移出。",
+      "currentPrice": 35.95,
       "currentSector": "军工国防",
       "lastPlan": {
         "buyType": "类三买观察",
         "action": "不追高，等待突破后回踩不破再试仓",
-        "nextAction": "只在回踩不破触发条件时试仓；高开急拉不追。",
-        "stop": 33.93,
-        "takeProfit": 38.74,
-        "riskReward": 2.46
+        "nextAction": "加入盘中观察，等待 5分钟确认或回踩关键位。",
+        "stop": 34.05,
+        "takeProfit": 39,
+        "riskReward": 2.39
       },
       "performance": {
-        "currentReturnPct": 1.97,
+        "currentReturnPct": 2.83,
         "maxGainPct": 17.33,
         "maxDrawdownPct": -5.32,
         "oneWeekPct": -3.29,
@@ -63097,8 +63289,8 @@
         "twoMonthPct": 10.24,
         "hitStop": false,
         "hitTakeProfit": true,
-        "latestDate": "2026-12-07",
-        "latestClose": 35.65,
+        "latestDate": "2026-12-08",
+        "latestClose": 35.95,
         "horizonReturns": {
           "d1": {
             "date": "2026-08-06",
@@ -63254,6 +63446,32 @@
             "跌破 20 日中位 20.38，降级为震荡",
             "策略否决：相对强度：强度 58.9"
           ]
+        },
+        {
+          "at": "2026-12-08T11:53:06.677Z",
+          "atChina": "2026/12/08 19:53:06",
+          "date": "2026-12-08",
+          "price": 22.83,
+          "pct": 3.21,
+          "state": "交易准备池",
+          "score": 96,
+          "layer": "今日机会池",
+          "layerReason": "新入池且买点/评分较强，作为新增机会观察，需等触发条件确认后再执行。",
+          "sector": "科技",
+          "buyType": "类三买观察",
+          "reason": [
+            "成交额 13.7 亿元，流动性较好",
+            "当日涨幅 3.21%，短线强于市场",
+            "PE 69.18，估值未进入极端异常区",
+            "主力净流入 0.23 亿元",
+            "归属板块：科技；命中：半导体、芯片、集成电路、电子、存储"
+          ],
+          "risk": [
+            "归母净利润同比下降 9.52%",
+            "经营现金流为负 -1.11 亿元",
+            "跌回 20 日中位 20.38 下方，类三买观察失效",
+            "策略否决：风险收益比：按计划价 22.12 计算，约 1:1.51，最大亏损约 9.72%，目标空间约 14.65%"
+          ]
         }
       ],
       "priceHistory": [
@@ -63295,6 +63513,19 @@
           "score": 58.7,
           "layer": "暂不交易",
           "mainNetInflowYi": -1.03
+        },
+        {
+          "date": "2026-12-08",
+          "at": "2026-12-08T11:53:06.677Z",
+          "close": 22.83,
+          "open": 21.63,
+          "high": 23.2,
+          "low": 20.26,
+          "pct": 3.21,
+          "state": "交易准备池",
+          "score": 96,
+          "layer": "今日机会池",
+          "mainNetInflowYi": 0.23
         }
       ],
       "initialPlan": {
@@ -63304,33 +63535,33 @@
         "takeProfit": 22.32,
         "riskReward": 1.75
       },
-      "lastSeenAt": "2026-12-07T16:16:34.296Z",
-      "lastSeenAtChina": "2026/12/08 00:16:34",
-      "currentState": "暂不交易",
-      "currentScore": 58.7,
-      "currentLayer": "暂不交易",
-      "currentLayerReason": "当前风险收益比、趋势阶段或基本面/公告条件不支持交易。",
-      "currentPrice": 22.12,
+      "lastSeenAt": "2026-12-08T11:53:06.677Z",
+      "lastSeenAtChina": "2026/12/08 19:53:06",
+      "currentState": "交易准备池",
+      "currentScore": 96,
+      "currentLayer": "今日机会池",
+      "currentLayerReason": "新入池且买点/评分较强，作为新增机会观察，需等触发条件确认后再执行。",
+      "currentPrice": 22.83,
       "currentSector": "科技",
       "lastPlan": {
-        "buyType": "中枢上半区观察",
-        "action": "位置不差但低级别未确认，等待 30分钟转强",
-        "nextAction": "当前不建仓，等风险解除或结构修复。",
-        "stop": 16.76,
+        "buyType": "类三买观察",
+        "action": "不追高，等待突破后回踩不破再试仓",
+        "nextAction": "只在回踩不破触发条件时试仓；高开急拉不追。",
+        "stop": 19.97,
         "takeProfit": 25.36,
-        "riskReward": 0.6
+        "riskReward": 1.51
       },
       "performance": {
-        "currentReturnPct": 2.27,
-        "maxGainPct": 2.27,
+        "currentReturnPct": 5.55,
+        "maxGainPct": 5.55,
         "maxDrawdownPct": 0,
         "oneWeekPct": null,
         "oneMonthPct": null,
         "twoMonthPct": null,
         "hitStop": false,
         "hitTakeProfit": true,
-        "latestDate": "2026-12-07",
-        "latestClose": 22.12,
+        "latestDate": "2026-12-08",
+        "latestClose": 22.83,
         "horizonReturns": {
           "d1": {
             "date": "2026-12-03",
@@ -70451,6 +70682,31 @@
             "跌回 20 日中位 47.68 下方，类三买观察失效",
             "策略否决：相对强度：强度 57.4"
           ]
+        },
+        {
+          "at": "2026-12-08T11:53:06.677Z",
+          "atChina": "2026/12/08 19:53:06",
+          "date": "2026-12-08",
+          "price": 48.8,
+          "pct": -0.06,
+          "state": "重点跟踪池",
+          "score": 96,
+          "layer": "核心跟踪池",
+          "layerReason": "已连续跟踪 70 次，本次继续满足中期跟踪条件；不因单日排序波动移出。",
+          "sector": "医药医疗",
+          "buyType": "类三买观察",
+          "reason": [
+            "成交额 16.34 亿元，流动性较好",
+            "PE 41.01，估值未进入极端异常区",
+            "归属板块：医药医疗；命中：人工智能、创新药",
+            "价格位于 MA20/MA60 上方，且接近 20 日高位，优先寻找回踩买点",
+            "归母净利润同比增长 20.38%"
+          ],
+          "risk": [
+            "主力净流出 1.13 亿元",
+            "跌回 20 日中位 47.68 下方，类三买观察失效",
+            "策略否决：资金流：主力净流入 -1.13 亿"
+          ]
         }
       ],
       "priceHistory": [
@@ -70765,6 +71021,19 @@
           "score": 96,
           "layer": "核心跟踪池",
           "mainNetInflowYi": 1.12
+        },
+        {
+          "date": "2026-12-08",
+          "at": "2026-12-08T11:53:06.677Z",
+          "close": 48.8,
+          "open": 48.72,
+          "high": 48.94,
+          "low": 48.01,
+          "pct": -0.06,
+          "state": "重点跟踪池",
+          "score": 96,
+          "layer": "核心跟踪池",
+          "mainNetInflowYi": -1.13
         }
       ],
       "initialPlan": {
@@ -70774,24 +71043,24 @@
         "takeProfit": 60.35,
         "riskReward": 7.79
       },
-      "lastSeenAt": "2026-12-07T21:02:16.598Z",
-      "lastSeenAtChina": "2026/12/08 05:02:16",
-      "currentState": "交易准备池",
+      "lastSeenAt": "2026-12-08T11:53:06.677Z",
+      "lastSeenAtChina": "2026/12/08 19:53:06",
+      "currentState": "重点跟踪池",
       "currentScore": 96,
       "currentLayer": "核心跟踪池",
-      "currentLayerReason": "已连续跟踪 69 次，本次继续满足中期跟踪条件；不因单日排序波动移出。",
-      "currentPrice": 48.83,
+      "currentLayerReason": "已连续跟踪 70 次，本次继续满足中期跟踪条件；不因单日排序波动移出。",
+      "currentPrice": 48.8,
       "currentSector": "医药医疗",
       "lastPlan": {
         "buyType": "类三买观察",
         "action": "不追高，等待突破后回踩不破再试仓",
-        "nextAction": "只在回踩不破触发条件时试仓；高开急拉不追。",
+        "nextAction": "加入盘中观察，等待 5分钟确认或回踩关键位。",
         "stop": 46.73,
         "takeProfit": 53.57,
         "riskReward": 2.37
       },
       "performance": {
-        "currentReturnPct": 2.28,
+        "currentReturnPct": 2.22,
         "maxGainPct": 2.64,
         "maxDrawdownPct": -11.04,
         "oneWeekPct": -4.73,
@@ -70799,8 +71068,8 @@
         "twoMonthPct": -3.27,
         "hitStop": true,
         "hitTakeProfit": false,
-        "latestDate": "2026-12-07",
-        "latestClose": 48.83,
+        "latestDate": "2026-12-08",
+        "latestClose": 48.8,
         "horizonReturns": {
           "d1": {
             "date": "2026-08-21",
@@ -75662,6 +75931,33 @@
             "策略否决：缠论买点：无买点/风险段",
             "策略否决：相对强度：强度 41.8"
           ]
+        },
+        {
+          "at": "2026-12-08T11:53:06.677Z",
+          "atChina": "2026/12/08 19:53:06",
+          "date": "2026-12-08",
+          "price": 68.5,
+          "pct": 1.11,
+          "state": "暂不交易",
+          "score": 36.2,
+          "layer": "暂不交易",
+          "layerReason": "当前风险收益比、趋势阶段或基本面/公告条件不支持交易。",
+          "sector": "资源周期/化工",
+          "buyType": "无买点/风险段",
+          "reason": [
+            "成交额 12.82 亿元，流动性较好",
+            "PE 17.17，估值未进入极端异常区",
+            "主力净流入 2.79 亿元",
+            "归属板块：资源周期/化工；命中：锂、锂电、电池",
+            "价格低于 MA20 且 MA20 低于 MA60，原则上不建新仓"
+          ],
+          "risk": [
+            "收盘低于 MA20，买点需要降级",
+            "有效跌破 20 日低点 65.81，技术面继续减分",
+            "策略否决：趋势阶段：阶段4：下降趋势",
+            "策略否决：缠论买点：无买点/风险段",
+            "策略否决：相对强度：强度 42.5"
+          ]
         }
       ],
       "priceHistory": [
@@ -76470,6 +76766,19 @@
           "score": 46.3,
           "layer": "暂不交易",
           "mainNetInflowYi": 1.51
+        },
+        {
+          "date": "2026-12-08",
+          "at": "2026-12-08T11:53:06.677Z",
+          "close": 68.5,
+          "open": 67.7,
+          "high": 68.74,
+          "low": 67.12,
+          "pct": 1.11,
+          "state": "暂不交易",
+          "score": 36.2,
+          "layer": "暂不交易",
+          "mainNetInflowYi": 2.79
         }
       ],
       "initialPlan": {
@@ -76479,24 +76788,24 @@
         "takeProfit": 82.7,
         "riskReward": 0.99
       },
-      "lastSeenAt": "2026-12-07T16:16:34.296Z",
-      "lastSeenAtChina": "2026/12/08 00:16:34",
+      "lastSeenAt": "2026-12-08T11:53:06.677Z",
+      "lastSeenAtChina": "2026/12/08 19:53:06",
       "currentState": "暂不交易",
-      "currentScore": 46.3,
+      "currentScore": 36.2,
       "currentLayer": "暂不交易",
       "currentLayerReason": "当前风险收益比、趋势阶段或基本面/公告条件不支持交易。",
-      "currentPrice": 67.75,
+      "currentPrice": 68.5,
       "currentSector": "资源周期/化工",
       "lastPlan": {
         "buyType": "无买点/风险段",
         "action": "不建新仓，等待重新站回 MA20 且低级别结构转强",
         "nextAction": "当前不建仓，等风险解除或结构修复。",
         "stop": 63.84,
-        "takeProfit": 78.41,
-        "riskReward": 2.73
+        "takeProfit": 77.48,
+        "riskReward": 1.93
       },
       "performance": {
-        "currentReturnPct": -8,
+        "currentReturnPct": -6.98,
         "maxGainPct": 7.05,
         "maxDrawdownPct": -11.8,
         "oneWeekPct": 3.6,
@@ -76504,8 +76813,8 @@
         "twoMonthPct": -4.67,
         "hitStop": true,
         "hitTakeProfit": false,
-        "latestDate": "2026-12-07",
-        "latestClose": 67.75,
+        "latestDate": "2026-12-08",
+        "latestClose": 68.5,
         "horizonReturns": {
           "d1": {
             "date": "2026-08-04",
@@ -88869,6 +89178,33 @@
             "有效跌破 20 日低点 16.58，技术面继续减分",
             "策略否决：趋势阶段：阶段4：下降趋势"
           ]
+        },
+        {
+          "at": "2026-12-08T11:53:06.677Z",
+          "atChina": "2026/12/08 19:53:06",
+          "date": "2026-12-08",
+          "price": 19.14,
+          "pct": 10,
+          "state": "重点跟踪池",
+          "score": 64.5,
+          "layer": "候选观察池",
+          "layerReason": "进入候选池但尚未形成稳定交易机会，继续等待评分、趋势或买点改善。",
+          "sector": "低空经济/航空航天",
+          "buyType": "类二买/趋势延续观察",
+          "reason": [
+            "成交额 20.5 亿元，流动性较好",
+            "当日涨幅 10%，短线强于市场",
+            "主力净流入 5.52 亿元",
+            "归属板块：低空经济/航空航天；命中：新能源、低空经济",
+            "趋势阶段不够清晰，等待方向选择"
+          ],
+          "risk": [
+            "经营现金流为负 -48.78 亿元",
+            "资产负债率 74.72%，财务压力偏高",
+            "跌破 MA20 且 30分钟转弱，取消买点",
+            "策略否决：趋势阶段：震荡过渡",
+            "策略否决：相对强度：强度 29.3"
+          ]
         }
       ],
       "priceHistory": [
@@ -89014,6 +89350,19 @@
           "score": 17.5,
           "layer": "暂不交易",
           "mainNetInflowYi": -0.2
+        },
+        {
+          "date": "2026-12-08",
+          "at": "2026-12-08T11:53:06.677Z",
+          "close": 19.14,
+          "open": 17.23,
+          "high": 19.14,
+          "low": 16.7,
+          "pct": 10,
+          "state": "重点跟踪池",
+          "score": 64.5,
+          "layer": "候选观察池",
+          "mainNetInflowYi": 5.52
         }
       ],
       "initialPlan": {
@@ -89023,24 +89372,24 @@
         "takeProfit": 28.67,
         "riskReward": 1.18
       },
-      "lastSeenAt": "2026-11-24T19:06:45.198Z",
-      "lastSeenAtChina": "2026/11/25 03:06:45",
-      "currentState": "暂不交易",
-      "currentScore": 17.5,
-      "currentLayer": "暂不交易",
-      "currentLayerReason": "当前风险收益比、趋势阶段或基本面/公告条件不支持交易。",
-      "currentPrice": 18.17,
+      "lastSeenAt": "2026-12-08T11:53:06.677Z",
+      "lastSeenAtChina": "2026/12/08 19:53:06",
+      "currentState": "重点跟踪池",
+      "currentScore": 64.5,
+      "currentLayer": "候选观察池",
+      "currentLayerReason": "进入候选池但尚未形成稳定交易机会，继续等待评分、趋势或买点改善。",
+      "currentPrice": 19.14,
       "currentSector": "低空经济/航空航天",
       "lastPlan": {
-        "buyType": "无买点/风险段",
-        "action": "不建新仓，等待重新站回 MA20 且低级别结构转强",
-        "nextAction": "当前不建仓，等风险解除或结构修复。",
-        "stop": 16.08,
-        "takeProfit": 22.45,
-        "riskReward": 2.05
+        "buyType": "类二买/趋势延续观察",
+        "action": "等待回踩 MA20 或中枢上沿附近企稳，轻仓试错",
+        "nextAction": "加入盘中观察，等待 5分钟确认或回踩关键位。",
+        "stop": 17.48,
+        "takeProfit": 21.9,
+        "riskReward": 1.66
       },
       "performance": {
-        "currentReturnPct": -29,
+        "currentReturnPct": -25.21,
         "maxGainPct": 7.46,
         "maxDrawdownPct": -29,
         "oneWeekPct": -21.45,
@@ -89048,8 +89397,8 @@
         "twoMonthPct": -29,
         "hitStop": true,
         "hitTakeProfit": false,
-        "latestDate": "2026-11-24",
-        "latestClose": 18.17,
+        "latestDate": "2026-12-08",
+        "latestClose": 19.14,
         "horizonReturns": {
           "d1": {
             "date": "2026-08-11",
@@ -95684,6 +96033,31 @@
             "策略否决：缠论买点：无买点/风险段",
             "策略否决：相对强度：强度 19.1"
           ]
+        },
+        {
+          "at": "2026-12-08T11:53:06.677Z",
+          "atChina": "2026/12/08 19:53:06",
+          "date": "2026-12-08",
+          "price": 19.24,
+          "pct": 6.47,
+          "state": "交易准备池",
+          "score": 96,
+          "layer": "候选观察池",
+          "layerReason": "进入候选池但尚未形成稳定交易机会，继续等待评分、趋势或买点改善。",
+          "sector": "黄金/贵金属",
+          "buyType": "类二买/趋势延续观察",
+          "reason": [
+            "成交额 20.42 亿元，流动性较好",
+            "当日涨幅 6.47%，短线强于市场",
+            "PE 13.43，估值未进入极端异常区",
+            "主力净流入 1.54 亿元",
+            "归属板块：黄金/贵金属；命中：黄金、贵金属"
+          ],
+          "risk": [
+            "跌破 MA20 且 30分钟转弱，取消买点",
+            "策略否决：趋势阶段：震荡过渡",
+            "策略否决：相对强度：强度 27"
+          ]
         }
       ],
       "priceHistory": [
@@ -96466,6 +96840,19 @@
           "score": 55.3,
           "layer": "暂不交易",
           "mainNetInflowYi": 1.96
+        },
+        {
+          "date": "2026-12-08",
+          "at": "2026-12-08T11:53:06.677Z",
+          "close": 19.24,
+          "open": 18.11,
+          "high": 19.28,
+          "low": 18.06,
+          "pct": 6.47,
+          "state": "交易准备池",
+          "score": 96,
+          "layer": "候选观察池",
+          "mainNetInflowYi": 1.54
         }
       ],
       "initialPlan": {
@@ -96475,24 +96862,24 @@
         "takeProfit": 25.14,
         "riskReward": 0.7
       },
-      "lastSeenAt": "2026-12-07T21:02:16.598Z",
-      "lastSeenAtChina": "2026/12/08 05:02:16",
-      "currentState": "暂不交易",
-      "currentScore": 55.3,
-      "currentLayer": "暂不交易",
-      "currentLayerReason": "当前风险收益比、趋势阶段或基本面/公告条件不支持交易。",
-      "currentPrice": 18.07,
+      "lastSeenAt": "2026-12-08T11:53:06.677Z",
+      "lastSeenAtChina": "2026/12/08 19:53:06",
+      "currentState": "交易准备池",
+      "currentScore": 96,
+      "currentLayer": "候选观察池",
+      "currentLayerReason": "进入候选池但尚未形成稳定交易机会，继续等待评分、趋势或买点改善。",
+      "currentPrice": 19.24,
       "currentSector": "黄金/贵金属",
       "lastPlan": {
-        "buyType": "无买点/风险段",
-        "action": "不建新仓，等待重新站回 MA20 且低级别结构转强",
-        "nextAction": "当前不建仓，等风险解除或结构修复。",
-        "stop": 15.67,
-        "takeProfit": 23.64,
-        "riskReward": 2.32
+        "buyType": "类二买/趋势延续观察",
+        "action": "等待回踩 MA20 或中枢上沿附近企稳，轻仓试错",
+        "nextAction": "只在回踩不破触发条件时试仓；高开急拉不追。",
+        "stop": 17.37,
+        "takeProfit": 22.81,
+        "riskReward": 1.91
       },
       "performance": {
-        "currentReturnPct": -18.82,
+        "currentReturnPct": -13.57,
         "maxGainPct": 22.1,
         "maxDrawdownPct": -25.88,
         "oneWeekPct": 17.03,
@@ -96500,8 +96887,8 @@
         "twoMonthPct": 3.1,
         "hitStop": true,
         "hitTakeProfit": true,
-        "latestDate": "2026-12-07",
-        "latestClose": 18.07,
+        "latestDate": "2026-12-08",
+        "latestClose": 19.24,
         "horizonReturns": {
           "d1": {
             "date": "2026-08-04",
@@ -102528,6 +102915,33 @@
             "跌回 20 日中位 1460.49 下方，类三买观察失效",
             "策略否决：板块权重：大消费"
           ]
+        },
+        {
+          "at": "2026-12-08T11:53:06.677Z",
+          "atChina": "2026/12/08 19:53:06",
+          "date": "2026-12-08",
+          "price": 1502,
+          "pct": -2.01,
+          "state": "暂不交易",
+          "score": 76.7,
+          "layer": "待确认剔除",
+          "layerReason": "原候选本次出现硬风险或交易条件失效，先保留在追踪中，需人工确认后才停止跟踪。",
+          "sector": "大消费",
+          "buyType": "中枢上半区观察",
+          "reason": [
+            "成交额 61.14 亿元，流动性较好",
+            "PE 22.85，估值未进入极端异常区",
+            "归属板块：大消费；命中：消费、食品、饮料、白酒",
+            "价格位于 MA20/MA60 上方，且接近 20 日高位，优先寻找回踩买点",
+            "营业收入同比增长 1.82%"
+          ],
+          "risk": [
+            "主力净流出 9.97 亿元",
+            "归母净利润同比下降 0.25%",
+            "跌破 20 日中位 1461.55，降级为震荡",
+            "策略否决：资金流：主力净流入 -9.97 亿",
+            "策略否决：风险收益比：按计划价 1502 计算，约 1:1，最大亏损约 10.35%，目标空间约 10.37%"
+          ]
         }
       ],
       "priceHistory": [
@@ -103362,6 +103776,19 @@
           "score": 96,
           "layer": "核心跟踪池",
           "mainNetInflowYi": 4.91
+        },
+        {
+          "date": "2026-12-08",
+          "at": "2026-12-08T11:53:06.677Z",
+          "close": 1502,
+          "open": 1535,
+          "high": 1535,
+          "low": 1502,
+          "pct": -2.01,
+          "state": "暂不交易",
+          "score": 76.7,
+          "layer": "待确认剔除",
+          "mainNetInflowYi": -9.97
         }
       ],
       "initialPlan": {
@@ -103371,24 +103798,24 @@
         "takeProfit": 1472.42,
         "riskReward": 0.82
       },
-      "lastSeenAt": "2026-12-07T21:02:16.598Z",
-      "lastSeenAtChina": "2026/12/08 05:02:16",
-      "currentState": "交易准备池",
-      "currentScore": 96,
-      "currentLayer": "核心跟踪池",
-      "currentLayerReason": "已连续跟踪 227 次，本次继续满足中期跟踪条件；不因单日排序波动移出。",
-      "currentPrice": 1532.88,
+      "lastSeenAt": "2026-12-08T11:53:06.677Z",
+      "lastSeenAtChina": "2026/12/08 19:53:06",
+      "currentState": "暂不交易",
+      "currentScore": 76.7,
+      "currentLayer": "待确认剔除",
+      "currentLayerReason": "原候选本次出现硬风险或交易条件失效，先保留在追踪中，需人工确认后才停止跟踪。",
+      "currentPrice": 1502,
       "currentSector": "大消费",
       "lastPlan": {
-        "buyType": "类三买观察",
-        "action": "不追高，等待突破后回踩不破再试仓",
-        "nextAction": "只在回踩不破触发条件时试仓；高开急拉不追。",
-        "stop": 1431.29,
-        "takeProfit": 1655.51,
-        "riskReward": 2.21
+        "buyType": "中枢上半区观察",
+        "action": "位置不差但低级别未确认，等待 30分钟转强",
+        "nextAction": "当前不建仓，等风险解除或结构修复。",
+        "stop": 1346.47,
+        "takeProfit": 1657.8,
+        "riskReward": 1
       },
       "performance": {
-        "currentReturnPct": 15.4,
+        "currentReturnPct": 13.07,
         "maxGainPct": 15.4,
         "maxDrawdownPct": -7.09,
         "oneWeekPct": 0.84,
@@ -103396,8 +103823,8 @@
         "twoMonthPct": -4.92,
         "hitStop": false,
         "hitTakeProfit": true,
-        "latestDate": "2026-12-07",
-        "latestClose": 1532.88,
+        "latestDate": "2026-12-08",
+        "latestClose": 1502,
         "horizonReturns": {
           "d1": {
             "date": "2026-08-04",
@@ -106312,6 +106739,32 @@
             "策略否决：趋势阶段：阶段4：下降趋势",
             "策略否决：缠论买点：无买点/风险段"
           ]
+        },
+        {
+          "at": "2026-12-08T11:53:06.677Z",
+          "atChina": "2026/12/08 19:53:06",
+          "date": "2026-12-08",
+          "price": 22.96,
+          "pct": 3.1,
+          "state": "观察池",
+          "score": 89.7,
+          "layer": "候选观察池",
+          "layerReason": "进入候选池但尚未形成稳定交易机会，继续等待评分、趋势或买点改善。",
+          "sector": "新能源/电力设备",
+          "buyType": "中枢上半区观察",
+          "reason": [
+            "成交额 18.68 亿元，流动性较好",
+            "当日涨幅 3.1%，短线强于市场",
+            "PE 26.79，估值未进入极端异常区",
+            "主力净流入 1.34 亿元",
+            "归属板块：新能源/电力设备；命中：锂、锂电、电池、储能、新能源"
+          ],
+          "risk": [
+            "跌破 20 日中位 22.93，降级为震荡",
+            "策略否决：趋势阶段：震荡过渡",
+            "策略否决：相对强度：强度 20.1",
+            "策略否决：风险收益比：按计划价 22.96 计算，约 1:1.45，最大亏损约 13.11%，目标空间约 18.95%"
+          ]
         }
       ],
       "priceHistory": [
@@ -106886,6 +107339,19 @@
           "score": 41.3,
           "layer": "暂不交易",
           "mainNetInflowYi": -2.27
+        },
+        {
+          "date": "2026-12-08",
+          "at": "2026-12-08T11:53:06.677Z",
+          "close": 22.96,
+          "open": 22.33,
+          "high": 23.23,
+          "low": 22.02,
+          "pct": 3.1,
+          "state": "观察池",
+          "score": 89.7,
+          "layer": "候选观察池",
+          "mainNetInflowYi": 1.34
         }
       ],
       "initialPlan": {
@@ -106895,24 +107361,24 @@
         "takeProfit": 53.76,
         "riskReward": 6.39
       },
-      "lastSeenAt": "2026-12-07T21:02:16.598Z",
-      "lastSeenAtChina": "2026/12/08 05:02:16",
-      "currentState": "暂不交易",
-      "currentScore": 41.3,
-      "currentLayer": "暂不交易",
-      "currentLayerReason": "当前风险收益比、趋势阶段或基本面/公告条件不支持交易。",
-      "currentPrice": 22.27,
+      "lastSeenAt": "2026-12-08T11:53:06.677Z",
+      "lastSeenAtChina": "2026/12/08 19:53:06",
+      "currentState": "观察池",
+      "currentScore": 89.7,
+      "currentLayer": "候选观察池",
+      "currentLayerReason": "进入候选池但尚未形成稳定交易机会，继续等待评分、趋势或买点改善。",
+      "currentPrice": 22.96,
       "currentSector": "新能源/电力设备",
       "lastPlan": {
-        "buyType": "无买点/风险段",
-        "action": "不建新仓，等待重新站回 MA20 且低级别结构转强",
-        "nextAction": "当前不建仓，等风险解除或结构修复。",
+        "buyType": "中枢上半区观察",
+        "action": "位置不差但低级别未确认，等待 30分钟转强",
+        "nextAction": "保留观察，等待评分或买点改善。",
         "stop": 19.95,
         "takeProfit": 27.31,
-        "riskReward": 2.17
+        "riskReward": 1.45
       },
       "performance": {
-        "currentReturnPct": -25.62,
+        "currentReturnPct": -23.31,
         "maxGainPct": 23.48,
         "maxDrawdownPct": -29.86,
         "oneWeekPct": 8.12,
@@ -106920,8 +107386,8 @@
         "twoMonthPct": -6.61,
         "hitStop": true,
         "hitTakeProfit": false,
-        "latestDate": "2026-12-07",
-        "latestClose": 22.27,
+        "latestDate": "2026-12-08",
+        "latestClose": 22.96,
         "horizonReturns": {
           "d1": {
             "date": "2026-08-04",
@@ -112310,6 +112776,33 @@
             "策略否决：趋势阶段：阶段4：下降趋势",
             "策略否决：缠论买点：无买点/风险段"
           ]
+        },
+        {
+          "at": "2026-12-08T11:53:06.677Z",
+          "atChina": "2026/12/08 19:53:06",
+          "date": "2026-12-08",
+          "price": 25.24,
+          "pct": 4.95,
+          "state": "交易准备池",
+          "score": 81.8,
+          "layer": "今日机会池",
+          "layerReason": "新入池且买点/评分较强，作为新增机会观察，需等触发条件确认后再执行。",
+          "sector": "黄金/贵金属",
+          "buyType": "类二买/趋势延续观察",
+          "reason": [
+            "成交额 22.73 亿元，流动性较好",
+            "当日涨幅 4.95%，短线强于市场",
+            "PE 29.35，估值未进入极端异常区",
+            "主力净流入 3.11 亿元",
+            "归属板块：黄金/贵金属；命中：黄金、贵金属"
+          ],
+          "risk": [
+            "归母净利润同比下降 19.6%",
+            "跌破 MA20 且 30分钟转弱，取消买点",
+            "策略否决：趋势阶段：震荡过渡",
+            "策略否决：相对强度：强度 29.9",
+            "策略否决：风险收益比：按计划价 25.24 计算，约 1:1.7，最大亏损约 8.52%，目标空间约 14.46%"
+          ]
         }
       ],
       "priceHistory": [
@@ -113118,6 +113611,19 @@
           "score": 16.7,
           "layer": "待确认剔除",
           "mainNetInflowYi": -0.52
+        },
+        {
+          "date": "2026-12-08",
+          "at": "2026-12-08T11:53:06.677Z",
+          "close": 25.24,
+          "open": 24.1,
+          "high": 25.52,
+          "low": 23.97,
+          "pct": 4.95,
+          "state": "交易准备池",
+          "score": 81.8,
+          "layer": "今日机会池",
+          "mainNetInflowYi": 3.11
         }
       ],
       "initialPlan": {
@@ -113127,24 +113633,24 @@
         "takeProfit": 31.03,
         "riskReward": 0.87
       },
-      "lastSeenAt": "2026-12-04T16:25:58.065Z",
-      "lastSeenAtChina": "2026/12/05 00:25:58",
-      "currentState": "暂不交易",
-      "currentScore": 16.7,
-      "currentLayer": "待确认剔除",
-      "currentLayerReason": "原候选本次出现硬风险或交易条件失效，先保留在追踪中，需人工确认后才停止跟踪。",
-      "currentPrice": 23.78,
+      "lastSeenAt": "2026-12-08T11:53:06.677Z",
+      "lastSeenAtChina": "2026/12/08 19:53:06",
+      "currentState": "交易准备池",
+      "currentScore": 81.8,
+      "currentLayer": "今日机会池",
+      "currentLayerReason": "新入池且买点/评分较强，作为新增机会观察，需等触发条件确认后再执行。",
+      "currentPrice": 25.24,
       "currentSector": "黄金/贵金属",
       "lastPlan": {
-        "buyType": "无买点/风险段",
-        "action": "不建新仓，等待重新站回 MA20 且低级别结构转强",
-        "nextAction": "当前不建仓，等风险解除或结构修复。",
-        "stop": 21.2,
-        "takeProfit": 29.69,
-        "riskReward": 2.29
+        "buyType": "类二买/趋势延续观察",
+        "action": "等待回踩 MA20 或中枢上沿附近企稳，轻仓试错",
+        "nextAction": "只在回踩不破触发条件时试仓；高开急拉不追。",
+        "stop": 23.09,
+        "takeProfit": 28.89,
+        "riskReward": 1.7
       },
       "performance": {
-        "currentReturnPct": -12.19,
+        "currentReturnPct": -6.79,
         "maxGainPct": 39.96,
         "maxDrawdownPct": -16.54,
         "oneWeekPct": 13.88,
@@ -113152,8 +113658,8 @@
         "twoMonthPct": -2.4,
         "hitStop": true,
         "hitTakeProfit": true,
-        "latestDate": "2026-12-04",
-        "latestClose": 23.78,
+        "latestDate": "2026-12-08",
+        "latestClose": 25.24,
         "horizonReturns": {
           "d1": {
             "date": "2026-08-04",
@@ -114297,6 +114803,33 @@
             "跌破 20 日中位 34.3，降级为震荡",
             "策略否决：趋势阶段：震荡过渡"
           ]
+        },
+        {
+          "at": "2026-12-08T11:53:06.677Z",
+          "atChina": "2026/12/08 19:53:06",
+          "date": "2026-12-08",
+          "price": 33.69,
+          "pct": 4.5,
+          "state": "观察池",
+          "score": 62,
+          "layer": "候选观察池",
+          "layerReason": "进入候选池但尚未形成稳定交易机会，继续等待评分、趋势或买点改善。",
+          "sector": "机器人/智能制造",
+          "buyType": "潜在一买观察",
+          "reason": [
+            "成交额 13.38 亿元，流动性较好",
+            "当日涨幅 4.5%，短线强于市场",
+            "PE 23.16，估值未进入极端异常区",
+            "主力净流入 1.12 亿元",
+            "归属板块：机器人/智能制造；命中：锂、锂电、电池、光伏、机器人概念"
+          ],
+          "risk": [
+            "经营现金流为负 -6.4 亿元",
+            "跌破 20 日低点 29.99，一买观察失败",
+            "策略否决：趋势阶段：阶段1：筑底观察",
+            "策略否决：相对强度：强度 8.6",
+            "策略否决：风险收益比：按计划价 33.69 计算，约 1:1.65，最大亏损约 13.65%，目标空间约 22.5%"
+          ]
         }
       ],
       "priceHistory": [
@@ -114546,6 +115079,19 @@
           "score": 24.6,
           "layer": "待确认剔除",
           "mainNetInflowYi": -5.11
+        },
+        {
+          "date": "2026-12-08",
+          "at": "2026-12-08T11:53:06.677Z",
+          "close": 33.69,
+          "open": 32.24,
+          "high": 33.96,
+          "low": 31.9,
+          "pct": 4.5,
+          "state": "观察池",
+          "score": 62,
+          "layer": "候选观察池",
+          "mainNetInflowYi": 1.12
         }
       ],
       "initialPlan": {
@@ -114555,33 +115101,33 @@
         "takeProfit": 73.07,
         "riskReward": 3.1
       },
-      "lastSeenAt": "2026-12-02T04:58:57.042Z",
-      "lastSeenAtChina": "2026/12/02 12:58:57",
-      "currentState": "暂不交易",
-      "currentScore": 24.6,
-      "currentLayer": "待确认剔除",
-      "currentLayerReason": "原候选本次出现硬风险或交易条件失效，先保留在追踪中，需人工确认后才停止跟踪。",
-      "currentPrice": 35.17,
+      "lastSeenAt": "2026-12-08T11:53:06.677Z",
+      "lastSeenAtChina": "2026/12/08 19:53:06",
+      "currentState": "观察池",
+      "currentScore": 62,
+      "currentLayer": "候选观察池",
+      "currentLayerReason": "进入候选池但尚未形成稳定交易机会，继续等待评分、趋势或买点改善。",
+      "currentPrice": 33.69,
       "currentSector": "机器人/智能制造",
       "lastPlan": {
-        "buyType": "中枢上半区观察",
-        "action": "位置不差但低级别未确认，等待 30分钟转强",
-        "nextAction": "当前不建仓，等风险解除或结构修复。",
+        "buyType": "潜在一买观察",
+        "action": "只观察，不提前抄底；等待底分型与低级别转强",
+        "nextAction": "保留观察，等待评分或买点改善。",
         "stop": 29.09,
-        "takeProfit": 41.71,
-        "riskReward": 1.08
+        "takeProfit": 41.27,
+        "riskReward": 1.65
       },
       "performance": {
-        "currentReturnPct": -28.78,
+        "currentReturnPct": -31.77,
         "maxGainPct": 21.41,
-        "maxDrawdownPct": -29.65,
+        "maxDrawdownPct": -31.77,
         "oneWeekPct": 21.41,
         "oneMonthPct": 1.86,
         "twoMonthPct": -29.65,
         "hitStop": true,
         "hitTakeProfit": false,
-        "latestDate": "2026-12-02",
-        "latestClose": 35.17,
+        "latestDate": "2026-12-08",
+        "latestClose": 33.69,
         "horizonReturns": {
           "d1": {
             "date": "2026-08-04",
@@ -130267,6 +130813,33 @@
             "收盘低于 MA20，买点需要降级",
             "有效跌破 20 日低点 24.68，技术面继续减分"
           ]
+        },
+        {
+          "at": "2026-12-08T11:53:06.677Z",
+          "atChina": "2026/12/08 19:53:06",
+          "date": "2026-12-08",
+          "price": 31.75,
+          "pct": 3.42,
+          "state": "观察池",
+          "score": 64.3,
+          "layer": "候选观察池",
+          "layerReason": "进入候选池但尚未形成稳定交易机会，继续等待评分、趋势或买点改善。",
+          "sector": "科技",
+          "buyType": "中枢上半区观察",
+          "reason": [
+            "成交额 24.92 亿元，流动性较好",
+            "当日涨幅 3.42%，短线强于市场",
+            "归属板块：科技；命中：半导体、芯片、电子、存储、半导体材料",
+            "趋势阶段不够清晰，等待方向选择",
+            "营业收入同比增长 66.76%"
+          ],
+          "risk": [
+            "归母净利润同比下降 89.51%",
+            "经营现金流为负 -11.7 亿元",
+            "跌破 20 日中位 31.73，降级为震荡",
+            "策略否决：趋势阶段：震荡过渡",
+            "策略否决：相对强度：强度 58"
+          ]
         }
       ],
       "priceHistory": [
@@ -131075,6 +131648,19 @@
           "score": 5.9,
           "layer": "暂不交易",
           "mainNetInflowYi": -0.93
+        },
+        {
+          "date": "2026-12-08",
+          "at": "2026-12-08T11:53:06.677Z",
+          "close": 31.75,
+          "open": 31.02,
+          "high": 32.5,
+          "low": 29.62,
+          "pct": 3.42,
+          "state": "观察池",
+          "score": 64.3,
+          "layer": "候选观察池",
+          "mainNetInflowYi": -0.36
         }
       ],
       "initialPlan": {
@@ -131084,24 +131670,24 @@
         "takeProfit": 50.2,
         "riskReward": 9.45
       },
-      "lastSeenAt": "2026-12-07T16:16:34.296Z",
-      "lastSeenAtChina": "2026/12/08 00:16:34",
-      "currentState": "暂不交易",
-      "currentScore": 5.9,
-      "currentLayer": "暂不交易",
-      "currentLayerReason": "当前风险收益比、趋势阶段或基本面/公告条件不支持交易。",
-      "currentPrice": 30.7,
+      "lastSeenAt": "2026-12-08T11:53:06.677Z",
+      "lastSeenAtChina": "2026/12/08 19:53:06",
+      "currentState": "观察池",
+      "currentScore": 64.3,
+      "currentLayer": "候选观察池",
+      "currentLayerReason": "进入候选池但尚未形成稳定交易机会，继续等待评分、趋势或买点改善。",
+      "currentPrice": 31.75,
       "currentSector": "科技",
       "lastPlan": {
-        "buyType": "无买点/风险段",
-        "action": "不建新仓，等待重新站回 MA20 且低级别结构转强",
-        "nextAction": "当前不建仓，等风险解除或结构修复。",
+        "buyType": "中枢上半区观察",
+        "action": "位置不差但低级别未确认，等待 30分钟转强",
+        "nextAction": "保留观察，等待评分或买点改善。",
         "stop": 23.94,
         "takeProfit": 41.89,
-        "riskReward": 1.66
+        "riskReward": 1.3
       },
       "performance": {
-        "currentReturnPct": 25.77,
+        "currentReturnPct": 30.07,
         "maxGainPct": 111.22,
         "maxDrawdownPct": 0,
         "oneWeekPct": 36.21,
@@ -131109,8 +131695,8 @@
         "twoMonthPct": 82.96,
         "hitStop": false,
         "hitTakeProfit": true,
-        "latestDate": "2026-12-07",
-        "latestClose": 30.7,
+        "latestDate": "2026-12-08",
+        "latestClose": 31.75,
         "horizonReturns": {
           "d1": {
             "date": "2026-08-04",
@@ -131753,6 +132339,32 @@
             "策略否决：缠论买点：无买点/风险段",
             "策略否决：相对强度：强度 35.1"
           ]
+        },
+        {
+          "at": "2026-12-08T11:53:06.677Z",
+          "atChina": "2026/12/08 19:53:06",
+          "date": "2026-12-08",
+          "price": 5.14,
+          "pct": 10.06,
+          "state": "重点跟踪池",
+          "score": 89.2,
+          "layer": "今日机会池",
+          "layerReason": "新入池且买点/评分较强，作为新增机会观察，需等触发条件确认后再执行。",
+          "sector": "医药医疗",
+          "buyType": "潜在一买观察",
+          "reason": [
+            "成交额 18.38 亿元，流动性较好",
+            "当日涨幅 10.06%，短线强于市场",
+            "PE 36.71，估值未进入极端异常区",
+            "主力净流入 4.74 亿元",
+            "归属板块：医药医疗；命中：医药、生物、创新药、中药、化学制药"
+          ],
+          "risk": [
+            "跌破 20 日低点 4.42，一买观察失败",
+            "策略否决：趋势阶段：阶段1：筑底观察",
+            "策略否决：相对强度：强度 36.8",
+            "策略否决：风险收益比：按计划价 5.14 计算，约 1:1.42，最大亏损约 16.54%，目标空间约 23.54%"
+          ]
         }
       ],
       "priceHistory": [
@@ -131859,6 +132471,19 @@
           "score": 49.7,
           "layer": "暂不交易",
           "mainNetInflowYi": 0.6
+        },
+        {
+          "date": "2026-12-08",
+          "at": "2026-12-08T11:53:06.677Z",
+          "close": 5.14,
+          "open": 4.67,
+          "high": 5.14,
+          "low": 4.64,
+          "pct": 10.06,
+          "state": "重点跟踪池",
+          "score": 89.2,
+          "layer": "今日机会池",
+          "mainNetInflowYi": 4.74
         }
       ],
       "initialPlan": {
@@ -131868,33 +132493,33 @@
         "takeProfit": 9.68,
         "riskReward": 1.77
       },
-      "lastSeenAt": "2026-11-30T16:13:37.387Z",
-      "lastSeenAtChina": "2026/12/01 00:13:37",
-      "currentState": "暂不交易",
-      "currentScore": 49.7,
-      "currentLayer": "暂不交易",
-      "currentLayerReason": "当前风险收益比、趋势阶段或基本面/公告条件不支持交易。",
-      "currentPrice": 5.16,
+      "lastSeenAt": "2026-12-08T11:53:06.677Z",
+      "lastSeenAtChina": "2026/12/08 19:53:06",
+      "currentState": "重点跟踪池",
+      "currentScore": 89.2,
+      "currentLayer": "今日机会池",
+      "currentLayerReason": "新入池且买点/评分较强，作为新增机会观察，需等触发条件确认后再执行。",
+      "currentPrice": 5.14,
       "currentSector": "医药医疗",
       "lastPlan": {
-        "buyType": "无买点/风险段",
-        "action": "不建新仓，等待重新站回 MA20 且低级别结构转强",
-        "nextAction": "当前不建仓，等风险解除或结构修复。",
+        "buyType": "潜在一买观察",
+        "action": "只观察，不提前抄底；等待底分型与低级别转强",
+        "nextAction": "加入盘中观察，等待 5分钟确认或回踩关键位。",
         "stop": 4.29,
-        "takeProfit": 6.39,
-        "riskReward": 1.41
+        "takeProfit": 6.35,
+        "riskReward": 1.42
       },
       "performance": {
-        "currentReturnPct": -43.36,
+        "currentReturnPct": -43.58,
         "maxGainPct": 2.85,
-        "maxDrawdownPct": -43.36,
+        "maxDrawdownPct": -43.58,
         "oneWeekPct": -3.95,
         "oneMonthPct": -43.36,
         "twoMonthPct": -43.36,
         "hitStop": true,
         "hitTakeProfit": false,
-        "latestDate": "2026-11-30",
-        "latestClose": 5.16,
+        "latestDate": "2026-12-08",
+        "latestClose": 5.14,
         "horizonReturns": {
           "d1": {
             "date": "2026-08-12",
@@ -134824,6 +135449,33 @@
             "有效跌破 20 日低点 7.36，技术面继续减分",
             "策略否决：趋势阶段：阶段4：下降趋势"
           ]
+        },
+        {
+          "at": "2026-12-08T11:53:06.677Z",
+          "atChina": "2026/12/08 19:53:06",
+          "date": "2026-12-08",
+          "price": 8.25,
+          "pct": 6.18,
+          "state": "暂不交易",
+          "score": 26.2,
+          "layer": "暂不交易",
+          "layerReason": "当前风险收益比、趋势阶段或基本面/公告条件不支持交易。",
+          "sector": "医药医疗",
+          "buyType": "无买点/风险段",
+          "reason": [
+            "成交额 4.06 亿元，具备跟踪流动性",
+            "当日涨幅 6.18%，短线强于市场",
+            "PE 77.9，估值未进入极端异常区",
+            "归属板块：医药医疗；命中：医药、医疗、生物、创新药、合成生物",
+            "价格低于 MA20 且 MA20 低于 MA60，原则上不建新仓"
+          ],
+          "risk": [
+            "归母净利润同比下降 48.52%",
+            "营业收入同比下降 22.79%",
+            "收盘低于 MA20，买点需要降级",
+            "有效跌破 20 日低点 7.36，技术面继续减分",
+            "策略否决：趋势阶段：阶段4：下降趋势"
+          ]
         }
       ],
       "priceHistory": [
@@ -134878,6 +135530,19 @@
           "score": 27.7,
           "layer": "暂不交易",
           "mainNetInflowYi": -0.02
+        },
+        {
+          "date": "2026-12-08",
+          "at": "2026-12-08T11:53:06.677Z",
+          "close": 8.25,
+          "open": 7.76,
+          "high": 8.26,
+          "low": 7.71,
+          "pct": 6.18,
+          "state": "暂不交易",
+          "score": 26.2,
+          "layer": "暂不交易",
+          "mainNetInflowYi": -0.09
         }
       ],
       "initialPlan": {
@@ -134887,13 +135552,13 @@
         "takeProfit": 9.41,
         "riskReward": 1.49
       },
-      "lastSeenAt": "2026-11-23T19:29:06.136Z",
-      "lastSeenAtChina": "2026/11/24 03:29:06",
+      "lastSeenAt": "2026-12-08T11:53:06.677Z",
+      "lastSeenAtChina": "2026/12/08 19:53:06",
       "currentState": "暂不交易",
-      "currentScore": 27.7,
+      "currentScore": 26.2,
       "currentLayer": "暂不交易",
       "currentLayerReason": "当前风险收益比、趋势阶段或基本面/公告条件不支持交易。",
-      "currentPrice": 7.98,
+      "currentPrice": 8.25,
       "currentSector": "医药医疗",
       "lastPlan": {
         "buyType": "无买点/风险段",
@@ -134901,10 +135566,10 @@
         "nextAction": "当前不建仓，等风险解除或结构修复。",
         "stop": 7.14,
         "takeProfit": 11.63,
-        "riskReward": 4.34
+        "riskReward": 3.05
       },
       "performance": {
-        "currentReturnPct": -16.7,
+        "currentReturnPct": -13.88,
         "maxGainPct": 25.78,
         "maxDrawdownPct": -16.7,
         "oneWeekPct": 23.9,
@@ -134912,8 +135577,8 @@
         "twoMonthPct": 25.78,
         "hitStop": true,
         "hitTakeProfit": true,
-        "latestDate": "2026-11-23",
-        "latestClose": 7.98,
+        "latestDate": "2026-12-08",
+        "latestClose": 8.25,
         "horizonReturns": {
           "d1": {
             "date": "2026-08-05",
@@ -142791,6 +143456,33 @@
             "收盘低于 MA20，买点需要降级",
             "有效跌破 20 日低点 5.64，技术面继续减分"
           ]
+        },
+        {
+          "at": "2026-12-08T11:53:06.677Z",
+          "atChina": "2026/12/08 19:53:06",
+          "date": "2026-12-08",
+          "price": 6.4,
+          "pct": 4.24,
+          "state": "暂不交易",
+          "score": 0,
+          "layer": "暂不交易",
+          "layerReason": "当前风险收益比、趋势阶段或基本面/公告条件不支持交易。",
+          "sector": "高端制造/汽车",
+          "buyType": "无买点/风险段",
+          "reason": [
+            "当日涨幅 4.24%，短线强于市场",
+            "归属板块：高端制造/汽车；命中：机械、专用设备、设备、纺织服装设备、纺织机械",
+            "价格低于 MA20 且 MA20 低于 MA60，原则上不建新仓",
+            "营业收入同比增长 2.77%",
+            "2026-09-17 上工申贝:上工申贝(集团)股份有限公司关于参加2026年上海辖区上市公司集体接待日暨中报业绩说明会的投资者关系活动记录表"
+          ],
+          "risk": [
+            "成交额偏低，实盘滑点和波动风险更高",
+            "归母净利润同比下降 1048.46%",
+            "经营现金流为负 -3.13 亿元",
+            "收盘低于 MA20，买点需要降级",
+            "有效跌破 20 日低点 5.64，技术面继续减分"
+          ]
         }
       ],
       "priceHistory": [
@@ -143521,6 +144213,19 @@
           "score": 0,
           "layer": "暂不交易",
           "mainNetInflowYi": -0.01
+        },
+        {
+          "date": "2026-12-08",
+          "at": "2026-12-08T11:53:06.677Z",
+          "close": 6.4,
+          "open": 6.18,
+          "high": 6.42,
+          "low": 6.08,
+          "pct": 4.24,
+          "state": "暂不交易",
+          "score": 0,
+          "layer": "暂不交易",
+          "mainNetInflowYi": -0.01
         }
       ],
       "initialPlan": {
@@ -143530,24 +144235,24 @@
         "takeProfit": 8.33,
         "riskReward": 1.02
       },
-      "lastSeenAt": "2026-12-07T16:16:34.296Z",
-      "lastSeenAtChina": "2026/12/08 00:16:34",
+      "lastSeenAt": "2026-12-08T11:53:06.677Z",
+      "lastSeenAtChina": "2026/12/08 19:53:06",
       "currentState": "暂不交易",
       "currentScore": 0,
       "currentLayer": "暂不交易",
       "currentLayerReason": "当前风险收益比、趋势阶段或基本面/公告条件不支持交易。",
-      "currentPrice": 6.14,
+      "currentPrice": 6.4,
       "currentSector": "高端制造/汽车",
       "lastPlan": {
         "buyType": "无买点/风险段",
         "action": "不建新仓，等待重新站回 MA20 且低级别结构转强",
         "nextAction": "当前不建仓，等风险解除或结构修复。",
         "stop": 5.47,
-        "takeProfit": 8.31,
-        "riskReward": 3.24
+        "takeProfit": 8.28,
+        "riskReward": 2.02
       },
       "performance": {
-        "currentReturnPct": -12.78,
+        "currentReturnPct": -9.09,
         "maxGainPct": 26.99,
         "maxDrawdownPct": -18.04,
         "oneWeekPct": 2.7,
@@ -143555,8 +144260,8 @@
         "twoMonthPct": 16.19,
         "hitStop": true,
         "hitTakeProfit": true,
-        "latestDate": "2026-12-07",
-        "latestClose": 6.14,
+        "latestDate": "2026-12-08",
+        "latestClose": 6.4,
         "horizonReturns": {
           "d1": {
             "date": "2026-08-05",
@@ -149739,6 +150444,33 @@
             "跌回 20 日中位 32.73 下方，类三买观察失效",
             "策略否决：板块权重：大消费"
           ]
+        },
+        {
+          "at": "2026-12-08T11:53:06.677Z",
+          "atChina": "2026/12/08 19:53:06",
+          "date": "2026-12-08",
+          "price": 34.6,
+          "pct": -1,
+          "state": "暂不交易",
+          "score": 78.4,
+          "layer": "待确认剔除",
+          "layerReason": "原候选本次出现硬风险或交易条件失效，先保留在追踪中，需人工确认后才停止跟踪。",
+          "sector": "大消费",
+          "buyType": "中枢上半区观察",
+          "reason": [
+            "成交额 21.82 亿元，流动性较好",
+            "PE 22.01，估值未进入极端异常区",
+            "归属板块：大消费；命中：消费、食品、饮料",
+            "价格位于 MA20/MA60 上方，且接近 20 日高位，优先寻找回踩买点",
+            "营业收入同比增长 3.59%"
+          ],
+          "risk": [
+            "主力净流出 1.37 亿元",
+            "归母净利润同比下降 15.56%",
+            "跌破 20 日中位 32.82，降级为震荡",
+            "策略否决：资金流：主力净流入 -1.37 亿",
+            "策略否决：风险收益比：按计划价 34.12 计算，约 1:0.85，最大亏损约 13.28%，目标空间约 11.23%"
+          ]
         }
       ],
       "priceHistory": [
@@ -150027,6 +150759,19 @@
           "score": 96,
           "layer": "核心跟踪池",
           "mainNetInflowYi": 3.41
+        },
+        {
+          "date": "2026-12-08",
+          "at": "2026-12-08T11:53:06.677Z",
+          "close": 34.6,
+          "open": 35.1,
+          "high": 35.14,
+          "low": 34.49,
+          "pct": -1,
+          "state": "暂不交易",
+          "score": 78.4,
+          "layer": "待确认剔除",
+          "mainNetInflowYi": -1.37
         }
       ],
       "initialPlan": {
@@ -150036,24 +150781,24 @@
         "takeProfit": 29.92,
         "riskReward": 1.31
       },
-      "lastSeenAt": "2026-12-07T21:02:16.598Z",
-      "lastSeenAtChina": "2026/12/08 05:02:16",
-      "currentState": "交易准备池",
-      "currentScore": 96,
-      "currentLayer": "核心跟踪池",
-      "currentLayerReason": "已连续跟踪 69 次，本次继续满足中期跟踪条件；不因单日排序波动移出。",
-      "currentPrice": 34.95,
+      "lastSeenAt": "2026-12-08T11:53:06.677Z",
+      "lastSeenAtChina": "2026/12/08 19:53:06",
+      "currentState": "暂不交易",
+      "currentScore": 78.4,
+      "currentLayer": "待确认剔除",
+      "currentLayerReason": "原候选本次出现硬风险或交易条件失效，先保留在追踪中，需人工确认后才停止跟踪。",
+      "currentPrice": 34.6,
       "currentSector": "大消费",
       "lastPlan": {
-        "buyType": "类三买观察",
-        "action": "不追高，等待突破后回踩不破再试仓",
-        "nextAction": "只在回踩不破触发条件时试仓；高开急拉不追。",
-        "stop": 32.07,
-        "takeProfit": 37.75,
-        "riskReward": 1.99
+        "buyType": "中枢上半区观察",
+        "action": "位置不差但低级别未确认，等待 30分钟转强",
+        "nextAction": "当前不建仓，等风险解除或结构修复。",
+        "stop": 29.59,
+        "takeProfit": 37.95,
+        "riskReward": 0.85
       },
       "performance": {
-        "currentReturnPct": 32.54,
+        "currentReturnPct": 31.21,
         "maxGainPct": 32.54,
         "maxDrawdownPct": -4.44,
         "oneWeekPct": -4.44,
@@ -150061,8 +150806,8 @@
         "twoMonthPct": 4.89,
         "hitStop": false,
         "hitTakeProfit": true,
-        "latestDate": "2026-12-07",
-        "latestClose": 34.95,
+        "latestDate": "2026-12-08",
+        "latestClose": 34.6,
         "horizonReturns": {
           "d1": {
             "date": "2026-08-05",
@@ -152407,6 +153152,33 @@
             "营业收入同比下降 1.81%",
             "跌破 MA20 且 30分钟转弱，取消买点"
           ]
+        },
+        {
+          "at": "2026-12-08T11:53:06.677Z",
+          "atChina": "2026/12/08 19:53:06",
+          "date": "2026-12-08",
+          "price": 105.14,
+          "pct": -0.15,
+          "state": "观察池",
+          "score": 69.7,
+          "layer": "核心跟踪池",
+          "layerReason": "已连续跟踪 97 次，本次继续满足中期跟踪条件；不因单日排序波动移出。",
+          "sector": "机器人/智能制造",
+          "buyType": "中枢上半区观察",
+          "reason": [
+            "成交额 11.9 亿元，流动性较好",
+            "PE 16.56，估值未进入极端异常区",
+            "归属板块：机器人/智能制造；命中：电子、通信、数据中心、网络安全、互联网",
+            "价格位于 MA20/MA60 上方，且接近 20 日高位，优先寻找回踩买点",
+            "经营现金流为正 1852.9 亿元"
+          ],
+          "risk": [
+            "归母净利润同比下降 7.9%",
+            "营业收入同比下降 1.81%",
+            "跌破 20 日中位 103.79，降级为震荡",
+            "策略否决：资金流：主力净流入 -0.51 亿",
+            "策略否决：风险收益比：按计划价 105.14 计算，约 1:1.31，最大亏损约 9.78%，目标空间约 12.77%"
+          ]
         }
       ],
       "priceHistory": [
@@ -152929,6 +153701,19 @@
           "score": 96,
           "layer": "核心跟踪池",
           "mainNetInflowYi": 0.88
+        },
+        {
+          "date": "2026-12-08",
+          "at": "2026-12-08T11:53:06.677Z",
+          "close": 105.14,
+          "open": 105,
+          "high": 106.6,
+          "low": 104.76,
+          "pct": -0.15,
+          "state": "观察池",
+          "score": 69.7,
+          "layer": "核心跟踪池",
+          "mainNetInflowYi": -0.51
         }
       ],
       "initialPlan": {
@@ -152938,24 +153723,24 @@
         "takeProfit": 107.36,
         "riskReward": 1.35
       },
-      "lastSeenAt": "2026-12-07T21:02:16.598Z",
-      "lastSeenAtChina": "2026/12/08 05:02:16",
-      "currentState": "交易准备池",
-      "currentScore": 96,
+      "lastSeenAt": "2026-12-08T11:53:06.677Z",
+      "lastSeenAtChina": "2026/12/08 19:53:06",
+      "currentState": "观察池",
+      "currentScore": 69.7,
       "currentLayer": "核心跟踪池",
-      "currentLayerReason": "已连续跟踪 96 次，本次继续满足中期跟踪条件；不因单日排序波动移出。",
-      "currentPrice": 105.3,
-      "currentSector": "科技",
+      "currentLayerReason": "已连续跟踪 97 次，本次继续满足中期跟踪条件；不因单日排序波动移出。",
+      "currentPrice": 105.14,
+      "currentSector": "机器人/智能制造",
       "lastPlan": {
-        "buyType": "类二买/趋势延续观察",
-        "action": "等待回踩 MA20 或中枢上沿附近企稳，轻仓试错",
-        "nextAction": "只在回踩不破触发条件时试仓；高开急拉不追。",
-        "stop": 100.6,
+        "buyType": "中枢上半区观察",
+        "action": "位置不差但低级别未确认，等待 30分钟转强",
+        "nextAction": "保留观察，等待评分或买点改善。",
+        "stop": 94.86,
         "takeProfit": 118.57,
-        "riskReward": 2.83
+        "riskReward": 1.31
       },
       "performance": {
-        "currentReturnPct": 10.26,
+        "currentReturnPct": 10.09,
         "maxGainPct": 14.85,
         "maxDrawdownPct": 0,
         "oneWeekPct": 0.34,
@@ -152963,8 +153748,8 @@
         "twoMonthPct": 2.6,
         "hitStop": false,
         "hitTakeProfit": true,
-        "latestDate": "2026-12-07",
-        "latestClose": 105.3,
+        "latestDate": "2026-12-08",
+        "latestClose": 105.14,
         "horizonReturns": {
           "d1": {
             "date": "2026-08-07",
@@ -155280,6 +156065,33 @@
             "经营现金流为负 -11.44 亿元",
             "跌破 20 日低点 10.63，一买观察失败"
           ]
+        },
+        {
+          "at": "2026-12-08T11:53:06.677Z",
+          "atChina": "2026/12/08 19:53:06",
+          "date": "2026-12-08",
+          "price": 11.46,
+          "pct": 4.47,
+          "state": "暂不交易",
+          "score": 2.6,
+          "layer": "暂不交易",
+          "layerReason": "当前风险收益比、趋势阶段或基本面/公告条件不支持交易。",
+          "sector": "军工国防",
+          "buyType": "无买点/风险段",
+          "reason": [
+            "成交额 3.2 亿元，具备跟踪流动性",
+            "当日涨幅 4.47%，短线强于市场",
+            "PE 58.17，估值未进入极端异常区",
+            "主力净流入 0.6 亿元",
+            "归属板块：军工国防；命中：人工智能、国防军工"
+          ],
+          "risk": [
+            "归母净利润同比下降 35.34%",
+            "营业收入同比下降 2.72%",
+            "经营现金流为负 -11.44 亿元",
+            "收盘低于 MA20，买点需要降级",
+            "有效跌破 20 日低点 10.63，技术面继续减分"
+          ]
         }
       ],
       "priceHistory": [
@@ -155698,6 +156510,19 @@
           "score": 15.7,
           "layer": "暂不交易",
           "mainNetInflowYi": 1.27
+        },
+        {
+          "date": "2026-12-08",
+          "at": "2026-12-08T11:53:06.677Z",
+          "close": 11.46,
+          "open": 11.02,
+          "high": 11.51,
+          "low": 10.88,
+          "pct": 4.47,
+          "state": "暂不交易",
+          "score": 2.6,
+          "layer": "暂不交易",
+          "mainNetInflowYi": 0.6
         }
       ],
       "initialPlan": {
@@ -155707,24 +156532,24 @@
         "takeProfit": 13.23,
         "riskReward": 1.27
       },
-      "lastSeenAt": "2026-12-04T02:03:01.292Z",
-      "lastSeenAtChina": "2026/12/04 10:03:01",
+      "lastSeenAt": "2026-12-08T11:53:06.677Z",
+      "lastSeenAtChina": "2026/12/08 19:53:06",
       "currentState": "暂不交易",
-      "currentScore": 15.7,
+      "currentScore": 2.6,
       "currentLayer": "暂不交易",
       "currentLayerReason": "当前风险收益比、趋势阶段或基本面/公告条件不支持交易。",
-      "currentPrice": 11.98,
+      "currentPrice": 11.46,
       "currentSector": "军工国防",
       "lastPlan": {
-        "buyType": "潜在一买观察",
-        "action": "只观察，不提前抄底；等待底分型与低级别转强",
+        "buyType": "无买点/风险段",
+        "action": "不建新仓，等待重新站回 MA20 且低级别结构转强",
         "nextAction": "当前不建仓，等风险解除或结构修复。",
         "stop": 10.31,
         "takeProfit": 14.43,
-        "riskReward": 1.47
+        "riskReward": 2.58
       },
       "performance": {
-        "currentReturnPct": -0.25,
+        "currentReturnPct": -4.58,
         "maxGainPct": 24.73,
         "maxDrawdownPct": -7.83,
         "oneWeekPct": 1.5,
@@ -155732,8 +156557,8 @@
         "twoMonthPct": 2.33,
         "hitStop": false,
         "hitTakeProfit": true,
-        "latestDate": "2026-12-04",
-        "latestClose": 11.98,
+        "latestDate": "2026-12-08",
+        "latestClose": 11.46,
         "horizonReturns": {
           "d1": {
             "date": "2026-08-07",
@@ -157168,6 +157993,33 @@
             "经营现金流为负 -3.01 亿元",
             "跌回 20 日中位 4.27 下方，类三买观察失效"
           ]
+        },
+        {
+          "at": "2026-12-08T11:53:06.677Z",
+          "atChina": "2026/12/08 19:53:06",
+          "date": "2026-12-08",
+          "price": 4.47,
+          "pct": -0.45,
+          "state": "暂不交易",
+          "score": 73.9,
+          "layer": "待确认剔除",
+          "layerReason": "原候选本次出现硬风险或交易条件失效，先保留在追踪中，需人工确认后才停止跟踪。",
+          "sector": "低空经济/航空航天",
+          "buyType": "中枢上半区观察",
+          "reason": [
+            "PE 11.7，估值未进入极端异常区",
+            "归属板块：低空经济/航空航天；命中：锂、锂电、电池、储能、北斗导航",
+            "价格位于 MA20/MA60 上方，且接近 20 日高位，优先寻找回踩买点",
+            "归母净利润同比增长 4.38%",
+            "营业收入同比增长 5.81%"
+          ],
+          "risk": [
+            "成交额偏低，实盘滑点和波动风险更高",
+            "经营现金流为负 -3.01 亿元",
+            "跌破 20 日中位 4.29，降级为震荡",
+            "策略否决：资金流：主力净流入 -0.1 亿",
+            "策略否决：风险收益比：按计划价 4.44 计算，约 1:0.91，最大亏损约 11.94%，目标空间约 10.81%"
+          ]
         }
       ],
       "priceHistory": [
@@ -157482,6 +158334,19 @@
           "score": 96,
           "layer": "核心跟踪池",
           "mainNetInflowYi": 0.17
+        },
+        {
+          "date": "2026-12-08",
+          "at": "2026-12-08T11:53:06.677Z",
+          "close": 4.47,
+          "open": 4.47,
+          "high": 4.56,
+          "low": 4.45,
+          "pct": -0.45,
+          "state": "暂不交易",
+          "score": 73.9,
+          "layer": "待确认剔除",
+          "mainNetInflowYi": -0.1
         }
       ],
       "initialPlan": {
@@ -157491,24 +158356,24 @@
         "takeProfit": 4.46,
         "riskReward": 1.95
       },
-      "lastSeenAt": "2026-12-07T21:02:16.598Z",
-      "lastSeenAtChina": "2026/12/08 05:02:16",
-      "currentState": "交易准备池",
-      "currentScore": 96,
-      "currentLayer": "核心跟踪池",
-      "currentLayerReason": "已连续跟踪 52 次，本次继续满足中期跟踪条件；不因单日排序波动移出。",
-      "currentPrice": 4.49,
-      "currentSector": "新能源/电力设备",
+      "lastSeenAt": "2026-12-08T11:53:06.677Z",
+      "lastSeenAtChina": "2026/12/08 19:53:06",
+      "currentState": "暂不交易",
+      "currentScore": 73.9,
+      "currentLayer": "待确认剔除",
+      "currentLayerReason": "原候选本次出现硬风险或交易条件失效，先保留在追踪中，需人工确认后才停止跟踪。",
+      "currentPrice": 4.47,
+      "currentSector": "低空经济/航空航天",
       "lastPlan": {
-        "buyType": "类三买观察",
-        "action": "不追高，等待突破后回踩不破再试仓",
-        "nextAction": "只在回踩不破触发条件时试仓；高开急拉不追。",
-        "stop": 4.18,
-        "takeProfit": 4.86,
-        "riskReward": 2.09
+        "buyType": "中枢上半区观察",
+        "action": "位置不差但低级别未确认，等待 30分钟转强",
+        "nextAction": "当前不建仓，等风险解除或结构修复。",
+        "stop": 3.91,
+        "takeProfit": 4.92,
+        "riskReward": 0.91
       },
       "performance": {
-        "currentReturnPct": 8.98,
+        "currentReturnPct": 8.5,
         "maxGainPct": 8.98,
         "maxDrawdownPct": -5.34,
         "oneWeekPct": -5.34,
@@ -157516,8 +158381,8 @@
         "twoMonthPct": -1.46,
         "hitStop": true,
         "hitTakeProfit": true,
-        "latestDate": "2026-12-07",
-        "latestClose": 4.49,
+        "latestDate": "2026-12-08",
+        "latestClose": 4.47,
         "horizonReturns": {
           "d1": {
             "date": "2026-08-19",
@@ -163396,6 +164261,33 @@
             "经营现金流为负 -0.38 亿元",
             "跌破 20 日中位 26.04，降级为震荡"
           ]
+        },
+        {
+          "at": "2026-12-08T11:53:06.677Z",
+          "atChina": "2026/12/08 19:53:06",
+          "date": "2026-12-08",
+          "price": 20.7,
+          "pct": 4.54,
+          "state": "低优先级",
+          "score": 48.9,
+          "layer": "暂不交易",
+          "layerReason": "当前风险收益比、趋势阶段或基本面/公告条件不支持交易。",
+          "sector": "低空经济/航空航天",
+          "buyType": "潜在一买观察",
+          "reason": [
+            "成交额 4.58 亿元，具备跟踪流动性",
+            "当日涨幅 4.54%，短线强于市场",
+            "主力净流入 0.23 亿元",
+            "归属板块：低空经济/航空航天；命中：通信、互联网、北斗导航、低空经济",
+            "接近区间低位或仍在中枢下半区，只观察底分型和低级别转强"
+          ],
+          "risk": [
+            "PE 198.28，估值风险偏高",
+            "归母净利润同比下降 36.64%",
+            "营业收入同比下降 2.88%",
+            "跌破 20 日低点 18.67，一买观察失败",
+            "策略否决：趋势阶段：阶段1：筑底观察"
+          ]
         }
       ],
       "priceHistory": [
@@ -163411,6 +164303,19 @@
           "score": 44,
           "layer": "暂不交易",
           "mainNetInflowYi": -0.08
+        },
+        {
+          "date": "2026-12-08",
+          "at": "2026-12-08T11:53:06.677Z",
+          "close": 20.7,
+          "open": 19.8,
+          "high": 20.78,
+          "low": 19.56,
+          "pct": 4.54,
+          "state": "低优先级",
+          "score": 48.9,
+          "layer": "暂不交易",
+          "mainNetInflowYi": 0.23
         }
       ],
       "initialPlan": {
@@ -163420,43 +164325,59 @@
         "takeProfit": 29.94,
         "riskReward": 1.85
       },
-      "lastSeenAt": "2026-08-19T05:10:22.940Z",
-      "lastSeenAtChina": "2026/08/19 13:10:22",
+      "lastSeenAt": "2026-12-08T11:53:06.677Z",
+      "lastSeenAtChina": "2026/12/08 19:53:06",
       "currentState": "低优先级",
-      "currentScore": 44,
+      "currentScore": 48.9,
       "currentLayer": "暂不交易",
       "currentLayerReason": "当前风险收益比、趋势阶段或基本面/公告条件不支持交易。",
-      "currentPrice": 25.84,
+      "currentPrice": 20.7,
       "currentSector": "低空经济/航空航天",
       "lastPlan": {
-        "buyType": "中枢上半区观察",
-        "action": "位置不差但低级别未确认，等待 30分钟转强",
+        "buyType": "潜在一买观察",
+        "action": "只观察，不提前抄底；等待底分型与低级别转强",
         "nextAction": "保留观察，等待评分或买点改善。",
-        "stop": 23.62,
-        "takeProfit": 29.94,
-        "riskReward": 1.85
+        "stop": 18.11,
+        "takeProfit": 24.93,
+        "riskReward": 1.63
       },
       "performance": {
-        "currentReturnPct": 0,
+        "currentReturnPct": -19.89,
         "maxGainPct": 0,
-        "maxDrawdownPct": 0,
-        "oneWeekPct": null,
-        "oneMonthPct": null,
-        "twoMonthPct": null,
-        "hitStop": false,
+        "maxDrawdownPct": -19.89,
+        "oneWeekPct": -19.89,
+        "oneMonthPct": -19.89,
+        "twoMonthPct": -19.89,
+        "hitStop": true,
         "hitTakeProfit": false,
-        "latestDate": "2026-08-18",
-        "latestClose": 25.84,
+        "latestDate": "2026-12-08",
+        "latestClose": 20.7,
         "horizonReturns": {
           "d1": {
             "date": "2026-08-18",
             "close": 25.84,
             "returnPct": 0
           },
-          "d3": null,
-          "d5": null,
-          "d10": null,
-          "d20": null
+          "d3": {
+            "date": "2026-12-08",
+            "close": 20.7,
+            "returnPct": -19.89
+          },
+          "d5": {
+            "date": "2026-12-08",
+            "close": 20.7,
+            "returnPct": -19.89
+          },
+          "d10": {
+            "date": "2026-12-08",
+            "close": 20.7,
+            "returnPct": -19.89
+          },
+          "d20": {
+            "date": "2026-12-08",
+            "close": 20.7,
+            "returnPct": -19.89
+          }
         }
       }
     },
@@ -163611,6 +164532,31 @@
             "策略否决：相对强度：强度 39.3",
             "策略否决：资金流：主力净流入 -0.48 亿"
           ]
+        },
+        {
+          "at": "2026-12-08T11:53:06.677Z",
+          "atChina": "2026/12/08 19:53:06",
+          "date": "2026-12-08",
+          "price": 6.42,
+          "pct": 6.47,
+          "state": "交易准备池",
+          "score": 96,
+          "layer": "今日机会池",
+          "layerReason": "新入池且买点/评分较强，作为新增机会观察，需等触发条件确认后再执行。",
+          "sector": "机器人/智能制造",
+          "buyType": "类三买观察",
+          "reason": [
+            "成交额 10.25 亿元，流动性较好",
+            "当日涨幅 6.47%，短线强于市场",
+            "主力净流入 3.55 亿元",
+            "归属板块：机器人/智能制造；命中：电池、储能、新能源、光伏、电力设备",
+            "仍在中枢上半区，但趋势延续需要低级别确认和放量"
+          ],
+          "risk": [
+            "资产负债率 76.16%，财务压力偏高",
+            "跌回 20 日中位 5.98 下方，类三买观察失效",
+            "策略否决：相对强度：强度 54.6"
+          ]
         }
       ],
       "priceHistory": [
@@ -163652,6 +164598,19 @@
           "score": 39.1,
           "layer": "待确认剔除",
           "mainNetInflowYi": -0.48
+        },
+        {
+          "date": "2026-12-08",
+          "at": "2026-12-08T11:53:06.677Z",
+          "close": 6.42,
+          "open": 6.05,
+          "high": 6.44,
+          "low": 5.98,
+          "pct": 6.47,
+          "state": "交易准备池",
+          "score": 96,
+          "layer": "今日机会池",
+          "mainNetInflowYi": 3.55
         }
       ],
       "initialPlan": {
@@ -163661,33 +164620,33 @@
         "takeProfit": 7.33,
         "riskReward": 22.98
       },
-      "lastSeenAt": "2026-12-04T16:25:58.065Z",
-      "lastSeenAtChina": "2026/12/05 00:25:58",
-      "currentState": "暂不交易",
-      "currentScore": 39.1,
-      "currentLayer": "待确认剔除",
-      "currentLayerReason": "原候选本次出现硬风险或交易条件失效，先保留在追踪中，需人工确认后才停止跟踪。",
-      "currentPrice": 6.09,
+      "lastSeenAt": "2026-12-08T11:53:06.677Z",
+      "lastSeenAtChina": "2026/12/08 19:53:06",
+      "currentState": "交易准备池",
+      "currentScore": 96,
+      "currentLayer": "今日机会池",
+      "currentLayerReason": "新入池且买点/评分较强，作为新增机会观察，需等触发条件确认后再执行。",
+      "currentPrice": 6.42,
       "currentSector": "机器人/智能制造",
       "lastPlan": {
-        "buyType": "中枢上半区观察",
-        "action": "位置不差但低级别未确认，等待 30分钟转强",
-        "nextAction": "当前不建仓，等风险解除或结构修复。",
-        "stop": 5.35,
-        "takeProfit": 6.86,
-        "riskReward": 1.04
+        "buyType": "类三买观察",
+        "action": "不追高，等待突破后回踩不破再试仓",
+        "nextAction": "只在回踩不破触发条件时试仓；高开急拉不追。",
+        "stop": 5.86,
+        "takeProfit": 6.96,
+        "riskReward": 1.89
       },
       "performance": {
-        "currentReturnPct": -1.46,
-        "maxGainPct": 0,
+        "currentReturnPct": 3.88,
+        "maxGainPct": 3.88,
         "maxDrawdownPct": -1.46,
         "oneWeekPct": 0,
         "oneMonthPct": 0,
         "twoMonthPct": null,
         "hitStop": true,
         "hitTakeProfit": false,
-        "latestDate": "2026-12-04",
-        "latestClose": 6.09,
+        "latestDate": "2026-12-08",
+        "latestClose": 6.42,
         "horizonReturns": {
           "d1": {
             "date": "2026-10-14",
@@ -179430,6 +180389,33 @@
             "策略否决：趋势阶段：阶段1：筑底观察",
             "策略否决：缠论买点：无买点/风险段"
           ]
+        },
+        {
+          "at": "2026-12-08T11:53:06.677Z",
+          "atChina": "2026/12/08 19:53:06",
+          "date": "2026-12-08",
+          "price": 54.3,
+          "pct": 3.49,
+          "state": "暂不交易",
+          "score": 62.7,
+          "layer": "暂不交易",
+          "layerReason": "当前风险收益比、趋势阶段或基本面/公告条件不支持交易。",
+          "sector": "新能源/电力设备",
+          "buyType": "无买点/风险段",
+          "reason": [
+            "成交额 12.65 亿元，流动性较好",
+            "当日涨幅 3.49%，短线强于市场",
+            "PE 70.52，估值未进入极端异常区",
+            "主力净流入 1.16 亿元",
+            "归属板块：新能源/电力设备；命中：储能、新能源"
+          ],
+          "risk": [
+            "收盘低于 MA20，买点需要降级",
+            "有效跌破 20 日低点 45.2，技术面继续减分",
+            "策略否决：趋势阶段：阶段1：筑底观察",
+            "策略否决：缠论买点：无买点/风险段",
+            "策略否决：相对强度：强度 33.3"
+          ]
         }
       ],
       "priceHistory": [
@@ -179510,6 +180496,19 @@
           "score": 52.6,
           "layer": "暂不交易",
           "mainNetInflowYi": 1.46
+        },
+        {
+          "date": "2026-12-08",
+          "at": "2026-12-08T11:53:06.677Z",
+          "close": 54.3,
+          "open": 52,
+          "high": 56,
+          "low": 50.42,
+          "pct": 3.49,
+          "state": "暂不交易",
+          "score": 62.7,
+          "layer": "暂不交易",
+          "mainNetInflowYi": 1.16
         }
       ],
       "initialPlan": {
@@ -179519,24 +180518,24 @@
         "takeProfit": 62.42,
         "riskReward": 2.58
       },
-      "lastSeenAt": "2026-11-24T19:06:45.198Z",
-      "lastSeenAtChina": "2026/11/25 03:06:45",
+      "lastSeenAt": "2026-12-08T11:53:06.677Z",
+      "lastSeenAtChina": "2026/12/08 19:53:06",
       "currentState": "暂不交易",
-      "currentScore": 52.6,
+      "currentScore": 62.7,
       "currentLayer": "暂不交易",
       "currentLayerReason": "当前风险收益比、趋势阶段或基本面/公告条件不支持交易。",
-      "currentPrice": 54.45,
+      "currentPrice": 54.3,
       "currentSector": "新能源/电力设备",
       "lastPlan": {
         "buyType": "无买点/风险段",
         "action": "不建新仓，等待重新站回 MA20 且低级别结构转强",
         "nextAction": "当前不建仓，等风险解除或结构修复。",
         "stop": 43.84,
-        "takeProfit": 73.69,
-        "riskReward": 1.81
+        "takeProfit": 71.81,
+        "riskReward": 1.67
       },
       "performance": {
-        "currentReturnPct": -3.56,
+        "currentReturnPct": -3.83,
         "maxGainPct": -2.16,
         "maxDrawdownPct": -18.76,
         "oneWeekPct": -4.43,
@@ -179544,8 +180543,8 @@
         "twoMonthPct": -18.76,
         "hitStop": true,
         "hitTakeProfit": false,
-        "latestDate": "2026-11-24",
-        "latestClose": 54.45,
+        "latestDate": "2026-12-08",
+        "latestClose": 54.3,
         "horizonReturns": {
           "d1": {
             "date": "2026-08-11",
@@ -186328,6 +187327,33 @@
             "策略否决：趋势阶段：阶段1：筑底观察",
             "策略否决：公告事件：公告风险待核查"
           ]
+        },
+        {
+          "at": "2026-12-08T11:53:06.677Z",
+          "atChina": "2026/12/08 19:53:06",
+          "date": "2026-12-08",
+          "price": 87.37,
+          "pct": 3.29,
+          "state": "暂不交易",
+          "score": 76.5,
+          "layer": "暂不交易",
+          "layerReason": "当前风险收益比、趋势阶段或基本面/公告条件不支持交易。",
+          "sector": "新能源/电力设备",
+          "buyType": "中枢上半区观察",
+          "reason": [
+            "成交额 33.01 亿元，流动性较好",
+            "当日涨幅 3.29%，短线强于市场",
+            "PE 27.3，估值未进入极端异常区",
+            "主力净流入 3.31 亿元",
+            "归属板块：新能源/电力设备；命中：通信、储能"
+          ],
+          "risk": [
+            "经营现金流为负 -18.63 亿元",
+            "2026-11-18 移远通信:关于公司及全资子公司签署募集资金专户存储监管协议的公告",
+            "跌破 20 日中位 85.43，降级为震荡",
+            "策略否决：公告事件：公告风险待核查",
+            "策略否决：风险收益比：按计划价 87.37 计算，约 1:1.11，最大亏损约 19.5%，目标空间约 21.57%"
+          ]
         }
       ],
       "priceHistory": [
@@ -186668,6 +187694,19 @@
           "score": 58.3,
           "layer": "暂不交易",
           "mainNetInflowYi": 0.39
+        },
+        {
+          "date": "2026-12-08",
+          "at": "2026-12-08T11:53:06.677Z",
+          "close": 87.37,
+          "open": 83.78,
+          "high": 92.18,
+          "low": 82.16,
+          "pct": 3.29,
+          "state": "暂不交易",
+          "score": 76.5,
+          "layer": "暂不交易",
+          "mainNetInflowYi": 3.31
         }
       ],
       "initialPlan": {
@@ -186677,33 +187716,33 @@
         "takeProfit": 59.62,
         "riskReward": 1.91
       },
-      "lastSeenAt": "2026-12-07T16:16:34.296Z",
-      "lastSeenAtChina": "2026/12/08 00:16:34",
+      "lastSeenAt": "2026-12-08T11:53:06.677Z",
+      "lastSeenAtChina": "2026/12/08 19:53:06",
       "currentState": "暂不交易",
-      "currentScore": 58.3,
+      "currentScore": 76.5,
       "currentLayer": "暂不交易",
       "currentLayerReason": "当前风险收益比、趋势阶段或基本面/公告条件不支持交易。",
-      "currentPrice": 84.59,
+      "currentPrice": 87.37,
       "currentSector": "新能源/电力设备",
       "lastPlan": {
-        "buyType": "潜在一买观察",
-        "action": "只观察，不提前抄底；等待底分型与低级别转强",
+        "buyType": "中枢上半区观察",
+        "action": "位置不差但低级别未确认，等待 30分钟转强",
         "nextAction": "当前不建仓，等风险解除或结构修复。",
         "stop": 70.33,
         "takeProfit": 106.22,
-        "riskReward": 1.52
+        "riskReward": 1.11
       },
       "performance": {
-        "currentReturnPct": 72.04,
-        "maxGainPct": 73.11,
+        "currentReturnPct": 77.69,
+        "maxGainPct": 77.69,
         "maxDrawdownPct": 0.71,
         "oneWeekPct": 9.99,
         "oneMonthPct": 27.5,
         "twoMonthPct": 46.84,
         "hitStop": false,
         "hitTakeProfit": true,
-        "latestDate": "2026-12-07",
-        "latestClose": 84.59,
+        "latestDate": "2026-12-08",
+        "latestClose": 87.37,
         "horizonReturns": {
           "d1": {
             "date": "2026-08-06",
@@ -188023,6 +189062,29 @@
             "跌破 MA20 且 30分钟转弱，取消买点",
             "策略否决：风险收益比：按计划价 152.56 计算，约 1:1.72，最大亏损约 6.82%，目标空间约 11.71%"
           ]
+        },
+        {
+          "at": "2026-12-08T11:53:06.677Z",
+          "atChina": "2026/12/08 19:53:06",
+          "date": "2026-12-08",
+          "price": 155.92,
+          "pct": 2.2,
+          "state": "重点跟踪池",
+          "score": 96,
+          "layer": "核心跟踪池",
+          "layerReason": "已连续跟踪 54 次，本次继续满足中期跟踪条件；不因单日排序波动移出。",
+          "sector": "医药医疗",
+          "buyType": "类三买观察",
+          "reason": [
+            "成交额 48.45 亿元，流动性较好",
+            "PE 23.27，估值未进入极端异常区",
+            "主力净流入 6.08 亿元",
+            "归属板块：医药医疗；命中：医药、医疗、生物、创新药、化学制药",
+            "仍在中枢上半区，但趋势延续需要低级别确认和放量"
+          ],
+          "risk": [
+            "跌回 20 日中位 148.19 下方，类三买观察失效"
+          ]
         }
       ],
       "priceHistory": [
@@ -188311,6 +189373,19 @@
           "score": 96,
           "layer": "核心跟踪池",
           "mainNetInflowYi": 0.65
+        },
+        {
+          "date": "2026-12-08",
+          "at": "2026-12-08T11:53:06.677Z",
+          "close": 155.92,
+          "open": 153.4,
+          "high": 158.85,
+          "low": 151.56,
+          "pct": 2.2,
+          "state": "重点跟踪池",
+          "score": 96,
+          "layer": "核心跟踪池",
+          "mainNetInflowYi": 6.08
         }
       ],
       "initialPlan": {
@@ -188320,24 +189395,24 @@
         "takeProfit": 162,
         "riskReward": 1.57
       },
-      "lastSeenAt": "2026-12-07T21:02:16.598Z",
-      "lastSeenAtChina": "2026/12/08 05:02:16",
+      "lastSeenAt": "2026-12-08T11:53:06.677Z",
+      "lastSeenAtChina": "2026/12/08 19:53:06",
       "currentState": "重点跟踪池",
       "currentScore": 96,
       "currentLayer": "核心跟踪池",
-      "currentLayerReason": "已连续跟踪 53 次，本次继续满足中期跟踪条件；不因单日排序波动移出。",
-      "currentPrice": 152.56,
+      "currentLayerReason": "已连续跟踪 54 次，本次继续满足中期跟踪条件；不因单日排序波动移出。",
+      "currentPrice": 155.92,
       "currentSector": "医药医疗",
       "lastPlan": {
-        "buyType": "类二买/趋势延续观察",
-        "action": "等待回踩 MA20 或中枢上沿附近企稳，轻仓试错",
+        "buyType": "类三买观察",
+        "action": "不追高，等待突破后回踩不破再试仓",
         "nextAction": "加入盘中观察，等待 5分钟确认或回踩关键位。",
-        "stop": 142.15,
-        "takeProfit": 170.42,
-        "riskReward": 1.72
+        "stop": 145.22,
+        "takeProfit": 171.56,
+        "riskReward": 1.95
       },
       "performance": {
-        "currentReturnPct": 3.43,
+        "currentReturnPct": 5.71,
         "maxGainPct": 13.51,
         "maxDrawdownPct": -4.54,
         "oneWeekPct": 7.76,
@@ -188345,8 +189420,8 @@
         "twoMonthPct": -4.54,
         "hitStop": false,
         "hitTakeProfit": true,
-        "latestDate": "2026-12-07",
-        "latestClose": 152.56,
+        "latestDate": "2026-12-08",
+        "latestClose": 155.92,
         "horizonReturns": {
           "d1": {
             "date": "2026-08-05",
@@ -190030,6 +191105,32 @@
             "跌回 20 日中位 35.5 下方，类三买观察失效",
             "策略否决：板块权重：大消费"
           ]
+        },
+        {
+          "at": "2026-12-08T11:53:06.677Z",
+          "atChina": "2026/12/08 19:53:06",
+          "date": "2026-12-08",
+          "price": 36.6,
+          "pct": -0.6,
+          "state": "暂不交易",
+          "score": 87.7,
+          "layer": "待确认剔除",
+          "layerReason": "原候选本次出现硬风险或交易条件失效，先保留在追踪中，需人工确认后才停止跟踪。",
+          "sector": "大消费",
+          "buyType": "中枢上半区观察",
+          "reason": [
+            "成交额 5.96 亿元，具备跟踪流动性",
+            "PE 30.12，估值未进入极端异常区",
+            "归属板块：大消费；命中：消费、食品、饮料",
+            "价格位于 MA20/MA60 上方，且接近 20 日高位，优先寻找回踩买点",
+            "归母净利润同比增长 1.17%"
+          ],
+          "risk": [
+            "跌破 20 日中位 35.63，降级为震荡",
+            "策略否决：资金流：主力净流入 -0.04 亿",
+            "策略否决：风险收益比：按计划价 36.53 计算，约 1:1.04，最大亏损约 9.69%，目标空间约 10.1%",
+            "策略否决：板块权重：大消费"
+          ]
         }
       ],
       "priceHistory": [
@@ -190045,6 +191146,19 @@
           "score": 96,
           "layer": "核心跟踪池",
           "mainNetInflowYi": 0.35
+        },
+        {
+          "date": "2026-12-08",
+          "at": "2026-12-08T11:53:06.677Z",
+          "close": 36.6,
+          "open": 37.2,
+          "high": 37.24,
+          "low": 36.39,
+          "pct": -0.6,
+          "state": "暂不交易",
+          "score": 87.7,
+          "layer": "待确认剔除",
+          "mainNetInflowYi": -0.04
         }
       ],
       "initialPlan": {
@@ -190054,33 +191168,33 @@
         "takeProfit": 39.96,
         "riskReward": 2.33
       },
-      "lastSeenAt": "2026-12-07T21:02:16.598Z",
-      "lastSeenAtChina": "2026/12/08 05:02:16",
-      "currentState": "交易准备池",
-      "currentScore": 96,
-      "currentLayer": "核心跟踪池",
-      "currentLayerReason": "已连续跟踪 3 次，本次继续满足中期跟踪条件；不因单日排序波动移出。",
-      "currentPrice": 36.82,
+      "lastSeenAt": "2026-12-08T11:53:06.677Z",
+      "lastSeenAtChina": "2026/12/08 19:53:06",
+      "currentState": "暂不交易",
+      "currentScore": 87.7,
+      "currentLayer": "待确认剔除",
+      "currentLayerReason": "原候选本次出现硬风险或交易条件失效，先保留在追踪中，需人工确认后才停止跟踪。",
+      "currentPrice": 36.6,
       "currentSector": "大消费",
       "lastPlan": {
-        "buyType": "类三买观察",
-        "action": "不追高，等待突破后回踩不破再试仓",
-        "nextAction": "只在回踩不破触发条件时试仓；高开急拉不追。",
-        "stop": 34.79,
-        "takeProfit": 39.96,
-        "riskReward": 2.33
+        "buyType": "中枢上半区观察",
+        "action": "位置不差但低级别未确认，等待 30分钟转强",
+        "nextAction": "当前不建仓，等风险解除或结构修复。",
+        "stop": 32.99,
+        "takeProfit": 40.22,
+        "riskReward": 1.04
       },
       "performance": {
-        "currentReturnPct": 0,
+        "currentReturnPct": -0.6,
         "maxGainPct": 0,
-        "maxDrawdownPct": 0,
+        "maxDrawdownPct": -0.6,
         "oneWeekPct": null,
         "oneMonthPct": null,
         "twoMonthPct": null,
         "hitStop": false,
         "hitTakeProfit": false,
-        "latestDate": "2026-12-07",
-        "latestClose": 36.82,
+        "latestDate": "2026-12-08",
+        "latestClose": 36.6,
         "horizonReturns": {
           "d1": {
             "date": "2026-12-07",
@@ -190548,6 +191662,32 @@
             "策略否决：相对强度：强度 45.7",
             "策略否决：风险收益比：按计划价 11.46 计算，约 1:1.37，最大亏损约 14.92%，目标空间约 20.51%"
           ]
+        },
+        {
+          "at": "2026-12-08T11:53:06.677Z",
+          "atChina": "2026/12/08 19:53:06",
+          "date": "2026-12-08",
+          "price": 11.68,
+          "pct": 1.92,
+          "state": "暂不交易",
+          "score": 71.9,
+          "layer": "待确认剔除",
+          "layerReason": "原候选本次出现硬风险或交易条件失效，先保留在追踪中，需人工确认后才停止跟踪。",
+          "sector": "新能源/电力设备",
+          "buyType": "中枢上半区观察",
+          "reason": [
+            "成交额 4.24 亿元，具备跟踪流动性",
+            "PE 30.74，估值未进入极端异常区",
+            "归属板块：新能源/电力设备；命中：储能、新能源",
+            "仍在中枢上半区，但趋势延续需要低级别确认和放量",
+            "归母净利润同比增长 4.91%"
+          ],
+          "risk": [
+            "跌破 20 日中位 11.42，降级为震荡",
+            "策略否决：相对强度：强度 47.7",
+            "策略否决：资金流：主力净流入 -0.04 亿",
+            "策略否决：风险收益比：按计划价 11.68 计算，约 1:1.1，最大亏损约 16.52%，目标空间约 18.24%"
+          ]
         }
       ],
       "priceHistory": [
@@ -190576,6 +191716,19 @@
           "score": 77.3,
           "layer": "候选观察池",
           "mainNetInflowYi": 0.1
+        },
+        {
+          "date": "2026-12-08",
+          "at": "2026-12-08T11:53:06.677Z",
+          "close": 11.68,
+          "open": 11.41,
+          "high": 11.79,
+          "low": 11.2,
+          "pct": 1.92,
+          "state": "暂不交易",
+          "score": 71.9,
+          "layer": "待确认剔除",
+          "mainNetInflowYi": -0.04
         }
       ],
       "initialPlan": {
@@ -190585,33 +191738,33 @@
         "takeProfit": 13.17,
         "riskReward": 1.05
       },
-      "lastSeenAt": "2026-12-07T21:02:16.598Z",
-      "lastSeenAtChina": "2026/12/08 05:02:16",
-      "currentState": "观察池",
-      "currentScore": 77.3,
-      "currentLayer": "候选观察池",
-      "currentLayerReason": "进入候选池但尚未形成稳定交易机会，继续等待评分、趋势或买点改善。",
-      "currentPrice": 11.46,
-      "currentSector": "高端制造/汽车",
+      "lastSeenAt": "2026-12-08T11:53:06.677Z",
+      "lastSeenAtChina": "2026/12/08 19:53:06",
+      "currentState": "暂不交易",
+      "currentScore": 71.9,
+      "currentLayer": "待确认剔除",
+      "currentLayerReason": "原候选本次出现硬风险或交易条件失效，先保留在追踪中，需人工确认后才停止跟踪。",
+      "currentPrice": 11.68,
+      "currentSector": "新能源/电力设备",
       "lastPlan": {
         "buyType": "中枢上半区观察",
         "action": "位置不差但低级别未确认，等待 30分钟转强",
-        "nextAction": "保留观察，等待评分或买点改善。",
+        "nextAction": "当前不建仓，等风险解除或结构修复。",
         "stop": 9.75,
         "takeProfit": 13.81,
-        "riskReward": 1.37
+        "riskReward": 1.1
       },
       "performance": {
-        "currentReturnPct": 0.35,
-        "maxGainPct": 0.35,
+        "currentReturnPct": 2.28,
+        "maxGainPct": 2.28,
         "maxDrawdownPct": 0,
         "oneWeekPct": 0.35,
         "oneMonthPct": null,
         "twoMonthPct": null,
         "hitStop": false,
         "hitTakeProfit": false,
-        "latestDate": "2026-12-07",
-        "latestClose": 11.46,
+        "latestDate": "2026-12-08",
+        "latestClose": 11.68,
         "horizonReturns": {
           "d1": {
             "date": "2026-11-27",
@@ -197486,6 +198639,33 @@
             "收盘低于 MA20，买点需要降级",
             "有效跌破 20 日低点 5.5，技术面继续减分"
           ]
+        },
+        {
+          "at": "2026-12-08T11:53:06.677Z",
+          "atChina": "2026/12/08 19:53:06",
+          "date": "2026-12-08",
+          "price": 6.55,
+          "pct": 4.3,
+          "state": "暂不交易",
+          "score": 12.3,
+          "layer": "暂不交易",
+          "layerReason": "当前风险收益比、趋势阶段或基本面/公告条件不支持交易。",
+          "sector": "低空经济/航空航天",
+          "buyType": "中枢上半区观察",
+          "reason": [
+            "当日涨幅 4.3%，短线强于市场",
+            "归属板块：低空经济/航空航天；命中：芯片、软件、计算机、人工智能、北斗导航",
+            "趋势阶段不够清晰，等待方向选择",
+            "资产负债率 16.5%，财务压力可控",
+            "毛利率约 32.14%"
+          ],
+          "risk": [
+            "成交额偏低，实盘滑点和波动风险更高",
+            "归母净利润同比下降 39.89%",
+            "营业收入同比下降 3.94%",
+            "经营现金流为负 -0.08 亿元",
+            "跌破 20 日中位 6.54，降级为震荡"
+          ]
         }
       ],
       "priceHistory": [
@@ -197566,6 +198746,19 @@
           "score": 0,
           "layer": "暂不交易",
           "mainNetInflowYi": -0.07
+        },
+        {
+          "date": "2026-12-08",
+          "at": "2026-12-08T11:53:06.677Z",
+          "close": 6.55,
+          "open": 6.29,
+          "high": 6.59,
+          "low": 6.18,
+          "pct": 4.3,
+          "state": "暂不交易",
+          "score": 12.3,
+          "layer": "暂不交易",
+          "mainNetInflowYi": -0.05
         }
       ],
       "initialPlan": {
@@ -197575,24 +198768,24 @@
         "takeProfit": 7.12,
         "riskReward": 2.33
       },
-      "lastSeenAt": "2026-11-24T19:06:45.198Z",
-      "lastSeenAtChina": "2026/11/25 03:06:45",
+      "lastSeenAt": "2026-12-08T11:53:06.677Z",
+      "lastSeenAtChina": "2026/12/08 19:53:06",
       "currentState": "暂不交易",
-      "currentScore": 0,
+      "currentScore": 12.3,
       "currentLayer": "暂不交易",
       "currentLayerReason": "当前风险收益比、趋势阶段或基本面/公告条件不支持交易。",
-      "currentPrice": 6.16,
+      "currentPrice": 6.55,
       "currentSector": "低空经济/航空航天",
       "lastPlan": {
-        "buyType": "无买点/风险段",
-        "action": "不建新仓，等待重新站回 MA20 且低级别结构转强",
+        "buyType": "中枢上半区观察",
+        "action": "位置不差但低级别未确认，等待 30分钟转强",
         "nextAction": "当前不建仓，等风险解除或结构修复。",
         "stop": 5.33,
-        "takeProfit": 10.3,
-        "riskReward": 4.99
+        "takeProfit": 8.19,
+        "riskReward": 1.34
       },
       "performance": {
-        "currentReturnPct": -2.99,
+        "currentReturnPct": 3.15,
         "maxGainPct": 16.54,
         "maxDrawdownPct": -2.99,
         "oneWeekPct": 11.02,
@@ -197600,8 +198793,8 @@
         "twoMonthPct": -2.99,
         "hitStop": false,
         "hitTakeProfit": true,
-        "latestDate": "2026-11-24",
-        "latestClose": 6.16,
+        "latestDate": "2026-12-08",
+        "latestClose": 6.55,
         "horizonReturns": {
           "d1": {
             "date": "2026-08-25",
@@ -211270,6 +212463,31 @@
             "策略否决：资金流：主力净流入 -0.41 亿",
             "策略否决：风险收益比：按计划价 32.29 计算，约 1:1.05，最大亏损约 15.05%，目标空间约 15.73%"
           ]
+        },
+        {
+          "at": "2026-12-08T11:53:06.677Z",
+          "atChina": "2026/12/08 19:53:06",
+          "date": "2026-12-08",
+          "price": 33.49,
+          "pct": 3.72,
+          "state": "暂不交易",
+          "score": 96,
+          "layer": "暂不交易",
+          "layerReason": "当前风险收益比、趋势阶段或基本面/公告条件不支持交易。",
+          "sector": "资源周期/化工",
+          "buyType": "中枢上半区观察",
+          "reason": [
+            "成交额 12.88 亿元，流动性较好",
+            "当日涨幅 3.72%，短线强于市场",
+            "PE 10.03，估值未进入极端异常区",
+            "主力净流入 2.5 亿元",
+            "归属板块：资源周期/化工；命中：锂、锂电、电池、储能、新能源"
+          ],
+          "risk": [
+            "跌破 20 日中位 31.44，降级为震荡",
+            "策略否决：相对强度：强度 36.8",
+            "策略否决：风险收益比：按计划价 33.21 计算，约 1:0.72，最大亏损约 17.4%，目标空间约 12.53%"
+          ]
         }
       ],
       "priceHistory": [
@@ -212078,6 +213296,19 @@
           "score": 64.6,
           "layer": "暂不交易",
           "mainNetInflowYi": -0.41
+        },
+        {
+          "date": "2026-12-08",
+          "at": "2026-12-08T11:53:06.677Z",
+          "close": 33.49,
+          "open": 32.33,
+          "high": 33.56,
+          "low": 32.04,
+          "pct": 3.72,
+          "state": "暂不交易",
+          "score": 96,
+          "layer": "暂不交易",
+          "mainNetInflowYi": 2.5
         }
       ],
       "initialPlan": {
@@ -212087,13 +213318,13 @@
         "takeProfit": 48.17,
         "riskReward": 3.06
       },
-      "lastSeenAt": "2026-12-07T16:16:34.296Z",
-      "lastSeenAtChina": "2026/12/08 00:16:34",
+      "lastSeenAt": "2026-12-08T11:53:06.677Z",
+      "lastSeenAtChina": "2026/12/08 19:53:06",
       "currentState": "暂不交易",
-      "currentScore": 64.6,
+      "currentScore": 96,
       "currentLayer": "暂不交易",
       "currentLayerReason": "当前风险收益比、趋势阶段或基本面/公告条件不支持交易。",
-      "currentPrice": 32.29,
+      "currentPrice": 33.49,
       "currentSector": "资源周期/化工",
       "lastPlan": {
         "buyType": "中枢上半区观察",
@@ -212101,10 +213332,10 @@
         "nextAction": "当前不建仓，等风险解除或结构修复。",
         "stop": 27.43,
         "takeProfit": 37.37,
-        "riskReward": 1.05
+        "riskReward": 0.72
       },
       "performance": {
-        "currentReturnPct": -20.82,
+        "currentReturnPct": -17.88,
         "maxGainPct": 11.28,
         "maxDrawdownPct": -30.11,
         "oneWeekPct": 8.75,
@@ -212112,8 +213343,8 @@
         "twoMonthPct": -12.7,
         "hitStop": true,
         "hitTakeProfit": false,
-        "latestDate": "2026-12-07",
-        "latestClose": 32.29,
+        "latestDate": "2026-12-08",
+        "latestClose": 33.49,
         "horizonReturns": {
           "d1": {
             "date": "2026-08-04",
@@ -221473,6 +222704,32 @@
             "策略否决：相对强度：强度 27.5",
             "策略否决：资金流：主力净流入 -0.01 亿"
           ]
+        },
+        {
+          "at": "2026-12-08T11:53:06.677Z",
+          "atChina": "2026/12/08 19:53:06",
+          "date": "2026-12-08",
+          "price": 36.6,
+          "pct": 8.16,
+          "state": "观察池",
+          "score": 96,
+          "layer": "候选观察池",
+          "layerReason": "进入候选池但尚未形成稳定交易机会，继续等待评分、趋势或买点改善。",
+          "sector": "科技",
+          "buyType": "中枢上半区观察",
+          "reason": [
+            "成交额 10.56 亿元，流动性较好",
+            "当日涨幅 8.16%，短线强于市场",
+            "PE 38.53，估值未进入极端异常区",
+            "主力净流入 1.33 亿元",
+            "归属板块：科技；命中：半导体、芯片、电子、第三代半导体"
+          ],
+          "risk": [
+            "跌破 20 日中位 36.53，降级为震荡",
+            "策略否决：趋势阶段：震荡过渡",
+            "策略否决：相对强度：强度 12.6",
+            "策略否决：风险收益比：按计划价 36.6 计算，约 1:1.36，最大亏损约 17.27%，目标空间约 23.47%"
+          ]
         }
       ],
       "priceHistory": [
@@ -221839,6 +223096,19 @@
           "score": 96,
           "layer": "核心跟踪池",
           "mainNetInflowYi": -0.01
+        },
+        {
+          "date": "2026-12-08",
+          "at": "2026-12-08T11:53:06.677Z",
+          "close": 36.6,
+          "open": 33.93,
+          "high": 37.22,
+          "low": 33.56,
+          "pct": 8.16,
+          "state": "观察池",
+          "score": 96,
+          "layer": "候选观察池",
+          "mainNetInflowYi": 1.33
         }
       ],
       "initialPlan": {
@@ -221848,24 +223118,24 @@
         "takeProfit": 89.1,
         "riskReward": 6.96
       },
-      "lastSeenAt": "2026-11-30T20:32:59.905Z",
-      "lastSeenAtChina": "2026/12/01 04:32:59",
-      "currentState": "重点跟踪池",
+      "lastSeenAt": "2026-12-08T11:53:06.677Z",
+      "lastSeenAtChina": "2026/12/08 19:53:06",
+      "currentState": "观察池",
       "currentScore": 96,
-      "currentLayer": "核心跟踪池",
-      "currentLayerReason": "已连续跟踪 81 次，本次继续满足中期跟踪条件；不因单日排序波动移出。",
-      "currentPrice": 38.08,
+      "currentLayer": "候选观察池",
+      "currentLayerReason": "进入候选池但尚未形成稳定交易机会，继续等待评分、趋势或买点改善。",
+      "currentPrice": 36.6,
       "currentSector": "科技",
       "lastPlan": {
-        "buyType": "类二买/趋势延续观察",
-        "action": "等待回踩 MA20 或中枢上沿附近企稳，轻仓试错",
-        "nextAction": "加入盘中观察，等待 5分钟确认或回踩关键位。",
-        "stop": 35.06,
-        "takeProfit": 45.9,
-        "riskReward": 2.59
+        "buyType": "中枢上半区观察",
+        "action": "位置不差但低级别未确认，等待 30分钟转强",
+        "nextAction": "保留观察，等待评分或买点改善。",
+        "stop": 30.28,
+        "takeProfit": 45.19,
+        "riskReward": 1.36
       },
       "performance": {
-        "currentReturnPct": -23.04,
+        "currentReturnPct": -26.03,
         "maxGainPct": 27.22,
         "maxDrawdownPct": -30.74,
         "oneWeekPct": 15.99,
@@ -221873,8 +223143,8 @@
         "twoMonthPct": -8.63,
         "hitStop": true,
         "hitTakeProfit": false,
-        "latestDate": "2026-11-30",
-        "latestClose": 38.08,
+        "latestDate": "2026-12-08",
+        "latestClose": 36.6,
         "horizonReturns": {
           "d1": {
             "date": "2026-08-04",
@@ -227121,6 +228391,32 @@
             "策略否决：缠论买点：无买点/风险段",
             "策略否决：相对强度：强度 2.8"
           ]
+        },
+        {
+          "at": "2026-12-08T11:53:06.677Z",
+          "atChina": "2026/12/08 19:53:06",
+          "date": "2026-12-08",
+          "price": 29.37,
+          "pct": 4.93,
+          "state": "暂不交易",
+          "score": 73.2,
+          "layer": "暂不交易",
+          "layerReason": "当前风险收益比、趋势阶段或基本面/公告条件不支持交易。",
+          "sector": "科技",
+          "buyType": "中枢上半区观察",
+          "reason": [
+            "成交额 8.48 亿元，具备跟踪流动性",
+            "当日涨幅 4.93%，短线强于市场",
+            "主力净流入 0.42 亿元",
+            "归属板块：科技；命中：半导体、芯片、电子、人工智能、存储",
+            "趋势阶段不够清晰，等待方向选择"
+          ],
+          "risk": [
+            "跌破 20 日中位 28.9，降级为震荡",
+            "策略否决：趋势阶段：震荡过渡",
+            "策略否决：相对强度：强度 13.8",
+            "策略否决：风险收益比：按计划价 29.37 计算，约 1:1.17，最大亏损约 20.09%，目标空间约 23.53%"
+          ]
         }
       ],
       "priceHistory": [
@@ -227760,6 +229056,19 @@
           "score": 26.2,
           "layer": "暂不交易",
           "mainNetInflowYi": -0.08
+        },
+        {
+          "date": "2026-12-08",
+          "at": "2026-12-08T11:53:06.677Z",
+          "close": 29.37,
+          "open": 28.14,
+          "high": 29.9,
+          "low": 27.6,
+          "pct": 4.93,
+          "state": "暂不交易",
+          "score": 73.2,
+          "layer": "暂不交易",
+          "mainNetInflowYi": 0.42
         }
       ],
       "initialPlan": {
@@ -227769,24 +229078,24 @@
         "takeProfit": 73.63,
         "riskReward": 9.38
       },
-      "lastSeenAt": "2026-12-07T16:16:34.296Z",
-      "lastSeenAtChina": "2026/12/08 00:16:34",
+      "lastSeenAt": "2026-12-08T11:53:06.677Z",
+      "lastSeenAtChina": "2026/12/08 19:53:06",
       "currentState": "暂不交易",
-      "currentScore": 26.2,
+      "currentScore": 73.2,
       "currentLayer": "暂不交易",
       "currentLayerReason": "当前风险收益比、趋势阶段或基本面/公告条件不支持交易。",
-      "currentPrice": 27.99,
+      "currentPrice": 29.37,
       "currentSector": "科技",
       "lastPlan": {
-        "buyType": "无买点/风险段",
-        "action": "不建新仓，等待重新站回 MA20 且低级别结构转强",
+        "buyType": "中枢上半区观察",
+        "action": "位置不差但低级别未确认，等待 30分钟转强",
         "nextAction": "当前不建仓，等风险解除或结构修复。",
         "stop": 23.47,
         "takeProfit": 36.28,
-        "riskReward": 1.83
+        "riskReward": 1.17
       },
       "performance": {
-        "currentReturnPct": -26.92,
+        "currentReturnPct": -23.32,
         "maxGainPct": 29.56,
         "maxDrawdownPct": -28.85,
         "oneWeekPct": 15.74,
@@ -227794,8 +229103,8 @@
         "twoMonthPct": 11.41,
         "hitStop": true,
         "hitTakeProfit": false,
-        "latestDate": "2026-12-07",
-        "latestClose": 27.99,
+        "latestDate": "2026-12-08",
+        "latestClose": 29.37,
         "horizonReturns": {
           "d1": {
             "date": "2026-08-04",
@@ -232176,6 +233485,32 @@
             "策略否决：缠论买点：无买点/风险段",
             "策略否决：相对强度：强度 22.7"
           ]
+        },
+        {
+          "at": "2026-12-08T11:53:06.677Z",
+          "atChina": "2026/12/08 19:53:06",
+          "date": "2026-12-08",
+          "price": 125.73,
+          "pct": 3.85,
+          "state": "观察池",
+          "score": 96,
+          "layer": "候选观察池",
+          "layerReason": "进入候选池但尚未形成稳定交易机会，继续等待评分、趋势或买点改善。",
+          "sector": "科技",
+          "buyType": "潜在一买观察",
+          "reason": [
+            "成交额 10.94 亿元，流动性较好",
+            "当日涨幅 3.85%，短线强于市场",
+            "PE 50.29，估值未进入极端异常区",
+            "主力净流入 0.09 亿元",
+            "归属板块：科技；命中：半导体、芯片、电子、人工智能、互联网"
+          ],
+          "risk": [
+            "跌破 20 日低点 113.31，一买观察失败",
+            "策略否决：趋势阶段：阶段1：筑底观察",
+            "策略否决：相对强度：强度 37.3",
+            "策略否决：风险收益比：按计划价 125.73 计算，约 1:1.53，最大亏损约 12.58%，目标空间约 19.21%"
+          ]
         }
       ],
       "priceHistory": [
@@ -232763,6 +234098,19 @@
           "score": 60.9,
           "layer": "暂不交易",
           "mainNetInflowYi": -0.44
+        },
+        {
+          "date": "2026-12-08",
+          "at": "2026-12-08T11:53:06.677Z",
+          "close": 125.73,
+          "open": 121.5,
+          "high": 126.48,
+          "low": 119.09,
+          "pct": 3.85,
+          "state": "观察池",
+          "score": 96,
+          "layer": "候选观察池",
+          "mainNetInflowYi": 0.09
         }
       ],
       "initialPlan": {
@@ -232772,24 +234120,24 @@
         "takeProfit": 181.93,
         "riskReward": 1.78
       },
-      "lastSeenAt": "2026-12-07T16:16:34.296Z",
-      "lastSeenAtChina": "2026/12/08 00:16:34",
-      "currentState": "暂不交易",
-      "currentScore": 60.9,
-      "currentLayer": "暂不交易",
-      "currentLayerReason": "当前风险收益比、趋势阶段或基本面/公告条件不支持交易。",
-      "currentPrice": 121.07,
+      "lastSeenAt": "2026-12-08T11:53:06.677Z",
+      "lastSeenAtChina": "2026/12/08 19:53:06",
+      "currentState": "观察池",
+      "currentScore": 96,
+      "currentLayer": "候选观察池",
+      "currentLayerReason": "进入候选池但尚未形成稳定交易机会，继续等待评分、趋势或买点改善。",
+      "currentPrice": 125.73,
       "currentSector": "科技",
       "lastPlan": {
-        "buyType": "无买点/风险段",
-        "action": "不建新仓，等待重新站回 MA20 且低级别结构转强",
-        "nextAction": "当前不建仓，等风险解除或结构修复。",
+        "buyType": "潜在一买观察",
+        "action": "只观察，不提前抄底；等待底分型与低级别转强",
+        "nextAction": "保留观察，等待评分或买点改善。",
         "stop": 109.91,
         "takeProfit": 149.88,
-        "riskReward": 2.58
+        "riskReward": 1.53
       },
       "performance": {
-        "currentReturnPct": -14.47,
+        "currentReturnPct": -11.18,
         "maxGainPct": 30.81,
         "maxDrawdownPct": -16.45,
         "oneWeekPct": 20.36,
@@ -232797,8 +234145,8 @@
         "twoMonthPct": 20.6,
         "hitStop": true,
         "hitTakeProfit": true,
-        "latestDate": "2026-12-07",
-        "latestClose": 121.07,
+        "latestDate": "2026-12-08",
+        "latestClose": 125.73,
         "horizonReturns": {
           "d1": {
             "date": "2026-08-04",
@@ -238813,6 +240161,30 @@
             "策略否决：资金流：主力净流入 -0.77 亿",
             "策略否决：风险收益比：按计划价 228.1 计算，约 1:0.9，最大亏损约 20.39%，目标空间约 18.36%"
           ]
+        },
+        {
+          "at": "2026-12-08T11:53:06.677Z",
+          "atChina": "2026/12/08 19:53:06",
+          "date": "2026-12-08",
+          "price": 241.29,
+          "pct": 5.78,
+          "state": "暂不交易",
+          "score": 96,
+          "layer": "暂不交易",
+          "layerReason": "当前风险收益比、趋势阶段或基本面/公告条件不支持交易。",
+          "sector": "科技",
+          "buyType": "中枢上半区观察",
+          "reason": [
+            "成交额 17.38 亿元，流动性较好",
+            "当日涨幅 5.78%，短线强于市场",
+            "PE 51.78，估值未进入极端异常区",
+            "主力净流入 1.18 亿元",
+            "归属板块：科技；命中：半导体、芯片、电子、存储、半导体材料"
+          ],
+          "risk": [
+            "跌破 20 日中位 218.59，降级为震荡",
+            "策略否决：风险收益比：按计划价 236.18 计算，约 1:0.62，最大亏损约 23.12%，目标空间约 14.32%"
+          ]
         }
       ],
       "priceHistory": [
@@ -239101,6 +240473,19 @@
           "score": 96,
           "layer": "暂不交易",
           "mainNetInflowYi": -0.77
+        },
+        {
+          "date": "2026-12-08",
+          "at": "2026-12-08T11:53:06.677Z",
+          "close": 241.29,
+          "open": 229.58,
+          "high": 245.86,
+          "low": 225.25,
+          "pct": 5.78,
+          "state": "暂不交易",
+          "score": 96,
+          "layer": "暂不交易",
+          "mainNetInflowYi": 1.18
         }
       ],
       "initialPlan": {
@@ -239110,13 +240495,13 @@
         "takeProfit": 391.49,
         "riskReward": 8.11
       },
-      "lastSeenAt": "2026-12-07T16:16:34.296Z",
-      "lastSeenAtChina": "2026/12/08 00:16:34",
+      "lastSeenAt": "2026-12-08T11:53:06.677Z",
+      "lastSeenAtChina": "2026/12/08 19:53:06",
       "currentState": "暂不交易",
       "currentScore": 96,
       "currentLayer": "暂不交易",
       "currentLayerReason": "当前风险收益比、趋势阶段或基本面/公告条件不支持交易。",
-      "currentPrice": 228.1,
+      "currentPrice": 241.29,
       "currentSector": "科技",
       "lastPlan": {
         "buyType": "中枢上半区观察",
@@ -239124,10 +240509,10 @@
         "nextAction": "当前不建仓，等风险解除或结构修复。",
         "stop": 181.58,
         "takeProfit": 269.99,
-        "riskReward": 0.9
+        "riskReward": 0.62
       },
       "performance": {
-        "currentReturnPct": 0.19,
+        "currentReturnPct": 5.99,
         "maxGainPct": 19.91,
         "maxDrawdownPct": -13.97,
         "oneWeekPct": 15.05,
@@ -239135,8 +240520,8 @@
         "twoMonthPct": -10.3,
         "hitStop": true,
         "hitTakeProfit": false,
-        "latestDate": "2026-12-07",
-        "latestClose": 228.1,
+        "latestDate": "2026-12-08",
+        "latestClose": 241.29,
         "horizonReturns": {
           "d1": {
             "date": "2026-08-04",
@@ -246781,6 +248166,32 @@
             "跌破 MA20 且 30分钟转弱，取消买点",
             "策略否决：风险收益比：按计划价 260.42 计算，约 1:0.92，最大亏损约 16.59%，目标空间约 15.24%"
           ]
+        },
+        {
+          "at": "2026-12-08T11:53:06.677Z",
+          "atChina": "2026/12/08 19:53:06",
+          "date": "2026-12-08",
+          "price": 262.8,
+          "pct": 4.83,
+          "state": "暂不交易",
+          "score": 93.4,
+          "layer": "暂不交易",
+          "layerReason": "当前风险收益比、趋势阶段或基本面/公告条件不支持交易。",
+          "sector": "科技",
+          "buyType": "中枢上半区观察",
+          "reason": [
+            "成交额 13.14 亿元，流动性较好",
+            "当日涨幅 4.83%，短线强于市场",
+            "主力净流入 1.27 亿元",
+            "归属板块：科技；命中：半导体、电子、存储、先进封装、半导体设备",
+            "仍在中枢上半区，但趋势延续需要低级别确认和放量"
+          ],
+          "risk": [
+            "归母净利润同比下降 15.45%",
+            "经营现金流为负 -2.7 亿元",
+            "跌破 20 日中位 238.19，降级为震荡",
+            "策略否决：风险收益比：按计划价 260.42 计算，约 1:0.58，最大亏损约 26.07%，目标空间约 15.24%"
+          ]
         }
       ],
       "priceHistory": [
@@ -247381,6 +248792,19 @@
           "score": 96,
           "layer": "暂不交易",
           "mainNetInflowYi": 0.84
+        },
+        {
+          "date": "2026-12-08",
+          "at": "2026-12-08T11:53:06.677Z",
+          "close": 262.8,
+          "open": 252,
+          "high": 264.98,
+          "low": 242.03,
+          "pct": 4.83,
+          "state": "暂不交易",
+          "score": 93.4,
+          "layer": "暂不交易",
+          "mainNetInflowYi": 1.27
         }
       ],
       "initialPlan": {
@@ -247390,24 +248814,24 @@
         "takeProfit": 481.3,
         "riskReward": 11.59
       },
-      "lastSeenAt": "2026-12-04T16:25:58.065Z",
-      "lastSeenAtChina": "2026/12/05 00:25:58",
+      "lastSeenAt": "2026-12-08T11:53:06.677Z",
+      "lastSeenAtChina": "2026/12/08 19:53:06",
       "currentState": "暂不交易",
-      "currentScore": 96,
+      "currentScore": 93.4,
       "currentLayer": "暂不交易",
       "currentLayerReason": "当前风险收益比、趋势阶段或基本面/公告条件不支持交易。",
-      "currentPrice": 261.51,
+      "currentPrice": 262.8,
       "currentSector": "科技",
       "lastPlan": {
-        "buyType": "类二买/趋势延续观察",
-        "action": "等待回踩 MA20 或中枢上沿附近企稳，轻仓试错",
+        "buyType": "中枢上半区观察",
+        "action": "位置不差但低级别未确认，等待 30分钟转强",
         "nextAction": "当前不建仓，等风险解除或结构修复。",
-        "stop": 217.22,
+        "stop": 192.53,
         "takeProfit": 300.12,
-        "riskReward": 0.92
+        "riskReward": 0.58
       },
       "performance": {
-        "currentReturnPct": 1.75,
+        "currentReturnPct": 2.26,
         "maxGainPct": 31.28,
         "maxDrawdownPct": -20.62,
         "oneWeekPct": 25.69,
@@ -247415,8 +248839,8 @@
         "twoMonthPct": 3.49,
         "hitStop": true,
         "hitTakeProfit": false,
-        "latestDate": "2026-12-04",
-        "latestClose": 261.51,
+        "latestDate": "2026-12-08",
+        "latestClose": 262.8,
         "horizonReturns": {
           "d1": {
             "date": "2026-08-04",
@@ -254683,6 +256107,30 @@
             "策略否决：资金流：主力净流入 -0.32 亿",
             "策略否决：风险收益比：按计划价 225.3 计算，约 1:0.73，最大亏损约 22.42%，目标空间约 16.43%"
           ]
+        },
+        {
+          "at": "2026-12-08T11:53:06.677Z",
+          "atChina": "2026/12/08 19:53:06",
+          "date": "2026-12-08",
+          "price": 237.5,
+          "pct": 5.42,
+          "state": "交易准备池",
+          "score": 96,
+          "layer": "今日机会池",
+          "layerReason": "新入池且买点/评分较强，作为新增机会观察，需等触发条件确认后再执行。",
+          "sector": "科技",
+          "buyType": "类三买观察",
+          "reason": [
+            "成交额 30.11 亿元，流动性较好",
+            "当日涨幅 5.42%，短线强于市场",
+            "PE 77.11，估值未进入极端异常区",
+            "主力净流入 2.1 亿元",
+            "归属板块：科技；命中：半导体、芯片、电子、存储、先进封装"
+          ],
+          "risk": [
+            "经营现金流为负 -0.88 亿元",
+            "跌回 20 日中位 212.26 下方，类三买观察失效"
+          ]
         }
       ],
       "priceHistory": [
@@ -255426,6 +256874,19 @@
           "score": 90.7,
           "layer": "暂不交易",
           "mainNetInflowYi": -0.32
+        },
+        {
+          "date": "2026-12-08",
+          "at": "2026-12-08T11:53:06.677Z",
+          "close": 237.5,
+          "open": 226.86,
+          "high": 244.32,
+          "low": 222.3,
+          "pct": 5.42,
+          "state": "交易准备池",
+          "score": 96,
+          "layer": "今日机会池",
+          "mainNetInflowYi": 2.1
         }
       ],
       "initialPlan": {
@@ -255435,24 +256896,24 @@
         "takeProfit": 404.84,
         "riskReward": 4.83
       },
-      "lastSeenAt": "2026-12-07T16:16:34.296Z",
-      "lastSeenAtChina": "2026/12/08 00:16:34",
-      "currentState": "暂不交易",
-      "currentScore": 90.7,
-      "currentLayer": "暂不交易",
-      "currentLayerReason": "当前风险收益比、趋势阶段或基本面/公告条件不支持交易。",
-      "currentPrice": 225.3,
+      "lastSeenAt": "2026-12-08T11:53:06.677Z",
+      "lastSeenAtChina": "2026/12/08 19:53:06",
+      "currentState": "交易准备池",
+      "currentScore": 96,
+      "currentLayer": "今日机会池",
+      "currentLayerReason": "新入池且买点/评分较强，作为新增机会观察，需等触发条件确认后再执行。",
+      "currentPrice": 237.5,
       "currentSector": "科技",
       "lastPlan": {
-        "buyType": "中枢上半区观察",
-        "action": "位置不差但低级别未确认，等待 30分钟转强",
-        "nextAction": "当前不建仓，等风险解除或结构修复。",
-        "stop": 174.79,
-        "takeProfit": 262.31,
-        "riskReward": 0.73
+        "buyType": "类三买观察",
+        "action": "不追高，等待突破后回踩不破再试仓",
+        "nextAction": "只在回踩不破触发条件时试仓；高开急拉不追。",
+        "stop": 216.85,
+        "takeProfit": 263.87,
+        "riskReward": 2.52
       },
       "performance": {
-        "currentReturnPct": -7.28,
+        "currentReturnPct": -2.26,
         "maxGainPct": 14.88,
         "maxDrawdownPct": -25.29,
         "oneWeekPct": 11.79,
@@ -255460,8 +256921,8 @@
         "twoMonthPct": -8.52,
         "hitStop": true,
         "hitTakeProfit": false,
-        "latestDate": "2026-12-07",
-        "latestClose": 225.3,
+        "latestDate": "2026-12-08",
+        "latestClose": 237.5,
         "horizonReturns": {
           "d1": {
             "date": "2026-08-05",
@@ -258166,6 +259627,33 @@
             "跌破 20 日中位 21.02，降级为震荡",
             "策略否决：相对强度：强度 47.5"
           ]
+        },
+        {
+          "at": "2026-12-08T11:53:06.677Z",
+          "atChina": "2026/12/08 19:53:06",
+          "date": "2026-12-08",
+          "price": 24.02,
+          "pct": 7.38,
+          "state": "暂不交易",
+          "score": 96,
+          "layer": "暂不交易",
+          "layerReason": "当前风险收益比、趋势阶段或基本面/公告条件不支持交易。",
+          "sector": "科技",
+          "buyType": "类三买观察",
+          "reason": [
+            "成交额 18.61 亿元，流动性较好",
+            "当日涨幅 7.38%，短线强于市场",
+            "主力净流入 1.38 亿元",
+            "归属板块：科技；命中：半导体、芯片、电子、存储、半导体材料",
+            "价格位于 MA20/MA60 上方，且接近 20 日高位，优先寻找回踩买点"
+          ],
+          "risk": [
+            "归母净利润同比下降 15.39%",
+            "经营现金流为负 -0.99 亿元",
+            "毛利率约 -6.37%，盈利弹性偏弱",
+            "跌回 20 日中位 21.48 下方，类三买观察失效",
+            "策略否决：财务质量：基本面减分"
+          ]
         }
       ],
       "priceHistory": [
@@ -258376,6 +259864,19 @@
           "score": 58.1,
           "layer": "暂不交易",
           "mainNetInflowYi": 0.35
+        },
+        {
+          "date": "2026-12-08",
+          "at": "2026-12-08T11:53:06.677Z",
+          "close": 24.02,
+          "open": 22.6,
+          "high": 24.68,
+          "low": 22.31,
+          "pct": 7.38,
+          "state": "暂不交易",
+          "score": 96,
+          "layer": "暂不交易",
+          "mainNetInflowYi": 1.38
         }
       ],
       "initialPlan": {
@@ -258385,24 +259886,24 @@
         "takeProfit": 30.21,
         "riskReward": 1.52
       },
-      "lastSeenAt": "2026-12-07T16:16:34.296Z",
-      "lastSeenAtChina": "2026/12/08 00:16:34",
+      "lastSeenAt": "2026-12-08T11:53:06.677Z",
+      "lastSeenAtChina": "2026/12/08 19:53:06",
       "currentState": "暂不交易",
-      "currentScore": 58.1,
+      "currentScore": 96,
       "currentLayer": "暂不交易",
       "currentLayerReason": "当前风险收益比、趋势阶段或基本面/公告条件不支持交易。",
-      "currentPrice": 22.37,
+      "currentPrice": 24.02,
       "currentSector": "科技",
       "lastPlan": {
-        "buyType": "中枢上半区观察",
-        "action": "位置不差但低级别未确认，等待 30分钟转强",
+        "buyType": "类三买观察",
+        "action": "不追高，等待突破后回踩不破再试仓",
         "nextAction": "当前不建仓，等风险解除或结构修复。",
-        "stop": 17.73,
-        "takeProfit": 25.67,
-        "riskReward": 0.71
+        "stop": 21.59,
+        "takeProfit": 26.65,
+        "riskReward": 2.01
       },
       "performance": {
-        "currentReturnPct": -16.28,
+        "currentReturnPct": -10.1,
         "maxGainPct": 5.73,
         "maxDrawdownPct": -28.26,
         "oneWeekPct": -9.84,
@@ -258410,8 +259911,8 @@
         "twoMonthPct": -28.26,
         "hitStop": true,
         "hitTakeProfit": false,
-        "latestDate": "2026-12-07",
-        "latestClose": 22.37,
+        "latestDate": "2026-12-08",
+        "latestClose": 24.02,
         "horizonReturns": {
           "d1": {
             "date": "2026-08-17",
@@ -263397,6 +264898,32 @@
             "策略否决：相对强度：强度 41.8",
             "策略否决：资金流：主力净流入 -1.12 亿"
           ]
+        },
+        {
+          "at": "2026-12-08T11:53:06.677Z",
+          "atChina": "2026/12/08 19:53:06",
+          "date": "2026-12-08",
+          "price": 265.37,
+          "pct": 4.48,
+          "state": "暂不交易",
+          "score": 96,
+          "layer": "暂不交易",
+          "layerReason": "当前风险收益比、趋势阶段或基本面/公告条件不支持交易。",
+          "sector": "科技",
+          "buyType": "中枢上半区观察",
+          "reason": [
+            "成交额 17.91 亿元，流动性较好",
+            "当日涨幅 4.48%，短线强于市场",
+            "PE 67.01，估值未进入极端异常区",
+            "主力净流入 1.34 亿元",
+            "归属板块：科技；命中：半导体、芯片、电子、先进封装、半导体设备"
+          ],
+          "risk": [
+            "跌破 20 日中位 228.86，降级为震荡",
+            "策略否决：趋势阶段：震荡过渡",
+            "策略否决：相对强度：强度 52.3",
+            "策略否决：风险收益比：按计划价 256.85 计算，约 1:0.53，最大亏损约 32.45%，目标空间约 17.25%"
+          ]
         }
       ],
       "priceHistory": [
@@ -263776,6 +265303,19 @@
           "score": 73.2,
           "layer": "暂不交易",
           "mainNetInflowYi": -1.12
+        },
+        {
+          "date": "2026-12-08",
+          "at": "2026-12-08T11:53:06.677Z",
+          "close": 265.37,
+          "open": 255.39,
+          "high": 274,
+          "low": 246.2,
+          "pct": 4.48,
+          "state": "暂不交易",
+          "score": 96,
+          "layer": "暂不交易",
+          "mainNetInflowYi": 1.34
         }
       ],
       "initialPlan": {
@@ -263785,13 +265325,13 @@
         "takeProfit": 609.82,
         "riskReward": 2.25
       },
-      "lastSeenAt": "2026-12-07T16:16:34.296Z",
-      "lastSeenAtChina": "2026/12/08 00:16:34",
+      "lastSeenAt": "2026-12-08T11:53:06.677Z",
+      "lastSeenAtChina": "2026/12/08 19:53:06",
       "currentState": "暂不交易",
-      "currentScore": 73.2,
+      "currentScore": 96,
       "currentLayer": "暂不交易",
       "currentLayerReason": "当前风险收益比、趋势阶段或基本面/公告条件不支持交易。",
-      "currentPrice": 254,
+      "currentPrice": 265.37,
       "currentSector": "科技",
       "lastPlan": {
         "buyType": "中枢上半区观察",
@@ -263799,10 +265339,10 @@
         "nextAction": "当前不建仓，等风险解除或结构修复。",
         "stop": 173.51,
         "takeProfit": 301.15,
-        "riskReward": 0.59
+        "riskReward": 0.53
       },
       "performance": {
-        "currentReturnPct": -35.5,
+        "currentReturnPct": -32.61,
         "maxGainPct": 9.79,
         "maxDrawdownPct": -53.67,
         "oneWeekPct": 9.68,
@@ -263810,8 +265350,8 @@
         "twoMonthPct": -9.15,
         "hitStop": true,
         "hitTakeProfit": false,
-        "latestDate": "2026-12-07",
-        "latestClose": 254,
+        "latestDate": "2026-12-08",
+        "latestClose": 265.37,
         "horizonReturns": {
           "d1": {
             "date": "2026-08-06",
@@ -273002,6 +274542,33 @@
             "策略否决：资金流：主力净流入 -0.34 亿",
             "策略否决：风险收益比：按计划价 95 计算，约 1:1.56，最大亏损约 16.88%，目标空间约 26.29%"
           ]
+        },
+        {
+          "at": "2026-12-08T11:53:06.677Z",
+          "atChina": "2026/12/08 19:53:06",
+          "date": "2026-12-08",
+          "price": 98.38,
+          "pct": 3.56,
+          "state": "暂不交易",
+          "score": 65.7,
+          "layer": "待确认剔除",
+          "layerReason": "原候选本次出现硬风险或交易条件失效，先保留在追踪中，需人工确认后才停止跟踪。",
+          "sector": "医药医疗",
+          "buyType": "中枢上半区观察",
+          "reason": [
+            "成交额 5.93 亿元，具备跟踪流动性",
+            "当日涨幅 3.56%，短线强于市场",
+            "PE 76.26，估值未进入极端异常区",
+            "归属板块：医药医疗；命中：医药、生物、创新药",
+            "趋势阶段不够清晰，等待方向选择"
+          ],
+          "risk": [
+            "跌破 20 日中位 96.25，降级为震荡",
+            "策略否决：趋势阶段：震荡过渡",
+            "策略否决：相对强度：强度 35.1",
+            "策略否决：资金流：主力净流入 -0.01 亿",
+            "策略否决：风险收益比：按计划价 98.38 计算，约 1:1.11，最大亏损约 19.74%，目标空间约 21.96%"
+          ]
         }
       ],
       "priceHistory": [
@@ -273069,6 +274636,19 @@
           "score": 65,
           "layer": "核心跟踪池",
           "mainNetInflowYi": -0.34
+        },
+        {
+          "date": "2026-12-08",
+          "at": "2026-12-08T11:53:06.677Z",
+          "close": 98.38,
+          "open": 95.82,
+          "high": 99.91,
+          "low": 94.6,
+          "pct": 3.56,
+          "state": "暂不交易",
+          "score": 65.7,
+          "layer": "待确认剔除",
+          "mainNetInflowYi": -0.01
         }
       ],
       "initialPlan": {
@@ -273078,24 +274658,24 @@
         "takeProfit": 119.98,
         "riskReward": 1.41
       },
-      "lastSeenAt": "2026-12-07T21:02:16.598Z",
-      "lastSeenAtChina": "2026/12/08 05:02:16",
-      "currentState": "观察池",
-      "currentScore": 65,
-      "currentLayer": "核心跟踪池",
-      "currentLayerReason": "已连续跟踪 11 次，本次继续满足中期跟踪条件；不因单日排序波动移出。",
-      "currentPrice": 95,
+      "lastSeenAt": "2026-12-08T11:53:06.677Z",
+      "lastSeenAtChina": "2026/12/08 19:53:06",
+      "currentState": "暂不交易",
+      "currentScore": 65.7,
+      "currentLayer": "待确认剔除",
+      "currentLayerReason": "原候选本次出现硬风险或交易条件失效，先保留在追踪中，需人工确认后才停止跟踪。",
+      "currentPrice": 98.38,
       "currentSector": "医药医疗",
       "lastPlan": {
-        "buyType": "潜在一买观察",
-        "action": "只观察，不提前抄底；等待底分型与低级别转强",
-        "nextAction": "保留观察，等待评分或买点改善。",
+        "buyType": "中枢上半区观察",
+        "action": "位置不差但低级别未确认，等待 30分钟转强",
+        "nextAction": "当前不建仓，等风险解除或结构修复。",
         "stop": 78.96,
         "takeProfit": 119.98,
-        "riskReward": 1.56
+        "riskReward": 1.11
       },
       "performance": {
-        "currentReturnPct": -1.04,
+        "currentReturnPct": 2.48,
         "maxGainPct": 3.61,
         "maxDrawdownPct": -1.04,
         "oneWeekPct": -1.04,
@@ -273103,8 +274683,8 @@
         "twoMonthPct": null,
         "hitStop": false,
         "hitTakeProfit": false,
-        "latestDate": "2026-12-07",
-        "latestClose": 95,
+        "latestDate": "2026-12-08",
+        "latestClose": 98.38,
         "horizonReturns": {
           "d1": {
             "date": "2026-12-01",
@@ -277225,6 +278805,33 @@
             "策略否决：趋势阶段：震荡过渡",
             "策略否决：风险收益比：按计划价 284.6 计算，约 1:0.57，最大亏损约 27.23%，目标空间约 15.61%"
           ]
+        },
+        {
+          "at": "2026-12-08T11:53:06.677Z",
+          "atChina": "2026/12/08 19:53:06",
+          "date": "2026-12-08",
+          "price": 303.46,
+          "pct": 3.15,
+          "state": "暂不交易",
+          "score": 96,
+          "layer": "暂不交易",
+          "layerReason": "当前风险收益比、趋势阶段或基本面/公告条件不支持交易。",
+          "sector": "科技",
+          "buyType": "类二买/趋势延续观察",
+          "reason": [
+            "成交额 29.82 亿元，流动性较好",
+            "当日涨幅 3.15%，短线强于市场",
+            "主力净流入 2.17 亿元",
+            "归属板块：科技；命中：半导体、电子、存储、先进封装、半导体检测",
+            "仍在中枢上半区，但趋势延续需要低级别确认和放量"
+          ],
+          "risk": [
+            "PE 1685.89，估值风险偏高",
+            "归母净利润同比下降 547.21%",
+            "经营现金流为负 -3.46 亿元",
+            "跌破 MA20 且 30分钟转弱，取消买点",
+            "策略否决：风险收益比：按计划价 294.23 计算，约 1:1.07，最大亏损约 15.28%，目标空间约 16.36%"
+          ]
         }
       ],
       "priceHistory": [
@@ -277682,6 +279289,19 @@
           "score": 75.8,
           "layer": "暂不交易",
           "mainNetInflowYi": 0.56
+        },
+        {
+          "date": "2026-12-08",
+          "at": "2026-12-08T11:53:06.677Z",
+          "close": 303.46,
+          "open": 294.18,
+          "high": 317,
+          "low": 289.07,
+          "pct": 3.15,
+          "state": "暂不交易",
+          "score": 96,
+          "layer": "暂不交易",
+          "mainNetInflowYi": 2.17
         }
       ],
       "initialPlan": {
@@ -277691,24 +279311,24 @@
         "takeProfit": 446.04,
         "riskReward": 2.97
       },
-      "lastSeenAt": "2026-12-04T16:25:58.065Z",
-      "lastSeenAtChina": "2026/12/05 00:25:58",
+      "lastSeenAt": "2026-12-08T11:53:06.677Z",
+      "lastSeenAtChina": "2026/12/08 19:53:06",
       "currentState": "暂不交易",
-      "currentScore": 75.8,
+      "currentScore": 96,
       "currentLayer": "暂不交易",
       "currentLayerReason": "当前风险收益比、趋势阶段或基本面/公告条件不支持交易。",
-      "currentPrice": 287,
+      "currentPrice": 303.46,
       "currentSector": "科技",
       "lastPlan": {
-        "buyType": "中枢上半区观察",
-        "action": "位置不差但低级别未确认，等待 30分钟转强",
+        "buyType": "类二买/趋势延续观察",
+        "action": "等待回踩 MA20 或中枢上沿附近企稳，轻仓试错",
         "nextAction": "当前不建仓，等风险解除或结构修复。",
-        "stop": 207.11,
-        "takeProfit": 329.02,
-        "riskReward": 0.57
+        "stop": 249.27,
+        "takeProfit": 342.36,
+        "riskReward": 1.07
       },
       "performance": {
-        "currentReturnPct": -20.82,
+        "currentReturnPct": -16.28,
         "maxGainPct": 6.47,
         "maxDrawdownPct": -33.99,
         "oneWeekPct": 1,
@@ -277716,8 +279336,8 @@
         "twoMonthPct": -5.68,
         "hitStop": true,
         "hitTakeProfit": false,
-        "latestDate": "2026-12-04",
-        "latestClose": 287,
+        "latestDate": "2026-12-08",
+        "latestClose": 303.46,
         "horizonReturns": {
           "d1": {
             "date": "2026-08-10",
@@ -291827,6 +293447,31 @@
             "跌破 20 日中位 20.32，降级为震荡",
             "策略否决：风险收益比：按计划价 21.49 计算，约 1:0.83，最大亏损约 24.71%，目标空间约 20.43%"
           ]
+        },
+        {
+          "at": "2026-12-08T11:53:06.677Z",
+          "atChina": "2026/12/08 19:53:06",
+          "date": "2026-12-08",
+          "price": 25.48,
+          "pct": 6.88,
+          "state": "暂不交易",
+          "score": 96,
+          "layer": "暂不交易",
+          "layerReason": "当前风险收益比、趋势阶段或基本面/公告条件不支持交易。",
+          "sector": "科技",
+          "buyType": "中枢上半区观察",
+          "reason": [
+            "成交额 12.13 亿元，流动性较好",
+            "当日涨幅 6.88%，短线强于市场",
+            "主力净流入 0.6 亿元",
+            "归属板块：科技；命中：半导体、电子、存储、半导体设备、存储概念",
+            "价格位于 MA20/MA60 上方，且接近 20 日高位，优先寻找回踩买点"
+          ],
+          "risk": [
+            "营业收入同比下降 5.61%",
+            "跌破 20 日中位 22.27，降级为震荡",
+            "策略否决：风险收益比：按计划价 24.51 计算，约 1:0.57，最大亏损约 27.74%，目标空间约 15.75%"
+          ]
         }
       ],
       "priceHistory": [
@@ -291920,6 +293565,19 @@
           "score": 95.9,
           "layer": "暂不交易",
           "mainNetInflowYi": 0.05
+        },
+        {
+          "date": "2026-12-08",
+          "at": "2026-12-08T11:53:06.677Z",
+          "close": 25.48,
+          "open": 23.99,
+          "high": 26.27,
+          "low": 23.52,
+          "pct": 6.88,
+          "state": "暂不交易",
+          "score": 96,
+          "layer": "暂不交易",
+          "mainNetInflowYi": 0.6
         }
       ],
       "initialPlan": {
@@ -291929,24 +293587,24 @@
         "takeProfit": 41.15,
         "riskReward": 1.98
       },
-      "lastSeenAt": "2026-11-24T19:06:45.198Z",
-      "lastSeenAtChina": "2026/11/25 03:06:45",
+      "lastSeenAt": "2026-12-08T11:53:06.677Z",
+      "lastSeenAtChina": "2026/12/08 19:53:06",
       "currentState": "暂不交易",
-      "currentScore": 95.9,
+      "currentScore": 96,
       "currentLayer": "暂不交易",
       "currentLayerReason": "当前风险收益比、趋势阶段或基本面/公告条件不支持交易。",
-      "currentPrice": 21.49,
+      "currentPrice": 25.48,
       "currentSector": "科技",
       "lastPlan": {
         "buyType": "中枢上半区观察",
         "action": "位置不差但低级别未确认，等待 30分钟转强",
         "nextAction": "当前不建仓，等风险解除或结构修复。",
-        "stop": 16.18,
-        "takeProfit": 25.88,
-        "riskReward": 0.83
+        "stop": 17.71,
+        "takeProfit": 28.37,
+        "riskReward": 0.57
       },
       "performance": {
-        "currentReturnPct": -21.88,
+        "currentReturnPct": -7.38,
         "maxGainPct": -0.25,
         "maxDrawdownPct": -21.88,
         "oneWeekPct": -13.27,
@@ -291954,8 +293612,8 @@
         "twoMonthPct": -21.88,
         "hitStop": false,
         "hitTakeProfit": false,
-        "latestDate": "2026-11-24",
-        "latestClose": 21.49,
+        "latestDate": "2026-12-08",
+        "latestClose": 25.48,
         "horizonReturns": {
           "d1": {
             "date": "2026-08-10",
@@ -307318,6 +308976,31 @@
           "risk": [
             "跌回 20 日中位 90.94 下方，类三买观察失效"
           ]
+        },
+        {
+          "at": "2026-12-08T11:53:06.677Z",
+          "atChina": "2026/12/08 19:53:06",
+          "date": "2026-12-08",
+          "price": 92.72,
+          "pct": -1.58,
+          "state": "观察池",
+          "score": 96,
+          "layer": "核心跟踪池",
+          "layerReason": "已连续跟踪 210 次，本次继续满足中期跟踪条件；不因单日排序波动移出。",
+          "sector": "大消费",
+          "buyType": "中枢上半区观察",
+          "reason": [
+            "成交额 26.9 亿元，流动性较好",
+            "PE 14.91，估值未进入极端异常区",
+            "主力净流入 1.05 亿元",
+            "归属板块：大消费；命中：芯片、数据中心",
+            "价格位于 MA20/MA60 上方，且接近 20 日高位，优先寻找回踩买点"
+          ],
+          "risk": [
+            "跌破 20 日中位 91.42，降级为震荡",
+            "策略否决：风险收益比：按计划价 92.72 计算，约 1:1.29，最大亏损约 9.14%，目标空间约 11.81%",
+            "策略否决：板块权重：大消费"
+          ]
         }
       ],
       "priceHistory": [
@@ -308113,6 +309796,19 @@
           "score": 96,
           "layer": "今日机会池",
           "mainNetInflowYi": 2.62
+        },
+        {
+          "date": "2026-12-08",
+          "at": "2026-12-08T11:53:06.677Z",
+          "close": 92.72,
+          "open": 94.8,
+          "high": 95,
+          "low": 92.72,
+          "pct": -1.58,
+          "state": "观察池",
+          "score": 96,
+          "layer": "核心跟踪池",
+          "mainNetInflowYi": 1.05
         }
       ],
       "initialPlan": {
@@ -308122,24 +309818,24 @@
         "takeProfit": 96.66,
         "riskReward": 1.2
       },
-      "lastSeenAt": "2026-12-07T21:02:16.598Z",
-      "lastSeenAtChina": "2026/12/08 05:02:16",
-      "currentState": "重点跟踪池",
+      "lastSeenAt": "2026-12-08T11:53:06.677Z",
+      "lastSeenAtChina": "2026/12/08 19:53:06",
+      "currentState": "观察池",
       "currentScore": 96,
-      "currentLayer": "今日机会池",
-      "currentLayerReason": "新入池且买点/评分较强，作为新增机会观察，需等触发条件确认后再执行。",
-      "currentPrice": 94.21,
-      "currentSector": "科技",
+      "currentLayer": "核心跟踪池",
+      "currentLayerReason": "已连续跟踪 210 次，本次继续满足中期跟踪条件；不因单日排序波动移出。",
+      "currentPrice": 92.72,
+      "currentSector": "大消费",
       "lastPlan": {
-        "buyType": "类三买观察",
-        "action": "不追高，等待突破后回踩不破再试仓",
-        "nextAction": "加入盘中观察，等待 5分钟确认或回踩关键位。",
-        "stop": 89.13,
-        "takeProfit": 103.15,
-        "riskReward": 2.21
+        "buyType": "中枢上半区观察",
+        "action": "位置不差但低级别未确认，等待 30分钟转强",
+        "nextAction": "保留观察，等待评分或买点改善。",
+        "stop": 84.25,
+        "takeProfit": 103.67,
+        "riskReward": 1.29
       },
       "performance": {
-        "currentReturnPct": 10.65,
+        "currentReturnPct": 8.9,
         "maxGainPct": 11.37,
         "maxDrawdownPct": -5.05,
         "oneWeekPct": 0.34,
@@ -308147,8 +309843,8 @@
         "twoMonthPct": -3.15,
         "hitStop": false,
         "hitTakeProfit": false,
-        "latestDate": "2026-12-07",
-        "latestClose": 94.21,
+        "latestDate": "2026-12-08",
+        "latestClose": 92.72,
         "horizonReturns": {
           "d1": {
             "date": "2026-08-04",
@@ -320007,6 +321703,32 @@
             "策略否决：相对强度：强度 44.9",
             "策略否决：风险收益比：按计划价 88.53 计算，约 1:0.85，最大亏损约 21.97%，目标空间约 18.6%"
           ]
+        },
+        {
+          "at": "2026-12-08T11:53:06.677Z",
+          "atChina": "2026/12/08 19:53:06",
+          "date": "2026-12-08",
+          "price": 87.79,
+          "pct": 4.33,
+          "state": "暂不交易",
+          "score": 89.3,
+          "layer": "暂不交易",
+          "layerReason": "当前风险收益比、趋势阶段或基本面/公告条件不支持交易。",
+          "sector": "科技",
+          "buyType": "中枢上半区观察",
+          "reason": [
+            "成交额 14.91 亿元，流动性较好",
+            "当日涨幅 4.33%，短线强于市场",
+            "PE 41.77，估值未进入极端异常区",
+            "主力净流入 0.43 亿元",
+            "归属板块：科技；命中：半导体、芯片、电子、存储、半导体材料"
+          ],
+          "risk": [
+            "跌破 20 日中位 84.22，降级为震荡",
+            "策略否决：趋势阶段：震荡过渡",
+            "策略否决：相对强度：强度 24.1",
+            "策略否决：风险收益比：按计划价 87.79 计算，约 1:0.92，最大亏损约 21.31%，目标空间约 19.6%"
+          ]
         }
       ],
       "priceHistory": [
@@ -320685,6 +322407,19 @@
           "score": 96,
           "layer": "核心跟踪池",
           "mainNetInflowYi": -0.37
+        },
+        {
+          "date": "2026-12-08",
+          "at": "2026-12-08T11:53:06.677Z",
+          "close": 87.79,
+          "open": 84,
+          "high": 89.62,
+          "low": 82.7,
+          "pct": 4.33,
+          "state": "暂不交易",
+          "score": 89.3,
+          "layer": "暂不交易",
+          "mainNetInflowYi": 0.43
         }
       ],
       "initialPlan": {
@@ -320694,13 +322429,13 @@
         "takeProfit": 247.32,
         "riskReward": 7.58
       },
-      "lastSeenAt": "2026-12-04T05:38:41.932Z",
-      "lastSeenAtChina": "2026/12/04 13:38:41",
+      "lastSeenAt": "2026-12-08T11:53:06.677Z",
+      "lastSeenAtChina": "2026/12/08 19:53:06",
       "currentState": "暂不交易",
-      "currentScore": 83.1,
-      "currentLayer": "待确认剔除",
-      "currentLayerReason": "原候选本次出现硬风险或交易条件失效，先保留在追踪中，需人工确认后才停止跟踪。",
-      "currentPrice": 88.53,
+      "currentScore": 89.3,
+      "currentLayer": "暂不交易",
+      "currentLayerReason": "当前风险收益比、趋势阶段或基本面/公告条件不支持交易。",
+      "currentPrice": 87.79,
       "currentSector": "科技",
       "lastPlan": {
         "buyType": "中枢上半区观察",
@@ -320708,10 +322443,10 @@
         "nextAction": "当前不建仓，等风险解除或结构修复。",
         "stop": 69.08,
         "takeProfit": 105,
-        "riskReward": 0.85
+        "riskReward": 0.92
       },
       "performance": {
-        "currentReturnPct": -27.18,
+        "currentReturnPct": -32.2,
         "maxGainPct": 20.95,
         "maxDrawdownPct": -44.64,
         "oneWeekPct": 19.08,
@@ -320719,8 +322454,8 @@
         "twoMonthPct": -13.45,
         "hitStop": true,
         "hitTakeProfit": false,
-        "latestDate": "2026-12-04",
-        "latestClose": 94.29,
+        "latestDate": "2026-12-08",
+        "latestClose": 87.79,
         "horizonReturns": {
           "d1": {
             "date": "2026-08-04",
@@ -322663,6 +324398,33 @@
             "策略否决：趋势阶段：阶段4：下降趋势",
             "策略否决：缠论买点：无买点/风险段"
           ]
+        },
+        {
+          "at": "2026-12-08T11:53:06.677Z",
+          "atChina": "2026/12/08 19:53:06",
+          "date": "2026-12-08",
+          "price": 26.71,
+          "pct": 3.85,
+          "state": "暂不交易",
+          "score": 77.2,
+          "layer": "暂不交易",
+          "layerReason": "当前风险收益比、趋势阶段或基本面/公告条件不支持交易。",
+          "sector": "科技",
+          "buyType": "中枢上半区观察",
+          "reason": [
+            "成交额 11.6 亿元，流动性较好",
+            "当日涨幅 3.85%，短线强于市场",
+            "PE 36.83，估值未进入极端异常区",
+            "主力净流入 0.97 亿元",
+            "归属板块：科技；命中：半导体、芯片、电子、计算机、服务器"
+          ],
+          "risk": [
+            "经营现金流为负 -2.9 亿元",
+            "跌破 20 日中位 25.82，降级为震荡",
+            "策略否决：趋势阶段：震荡过渡",
+            "策略否决：相对强度：强度 29.3",
+            "策略否决：风险收益比：按计划价 26.71 计算，约 1:0.97，最大亏损约 17.3%，目标空间约 16.74%"
+          ]
         }
       ],
       "priceHistory": [
@@ -323055,6 +324817,19 @@
           "score": 13.2,
           "layer": "暂不交易",
           "mainNetInflowYi": -0.49
+        },
+        {
+          "date": "2026-12-08",
+          "at": "2026-12-08T11:53:06.677Z",
+          "close": 26.71,
+          "open": 25.72,
+          "high": 27.18,
+          "low": 25.29,
+          "pct": 3.85,
+          "state": "暂不交易",
+          "score": 77.2,
+          "layer": "暂不交易",
+          "mainNetInflowYi": 0.97
         }
       ],
       "initialPlan": {
@@ -323064,24 +324839,24 @@
         "takeProfit": 66.81,
         "riskReward": 5.34
       },
-      "lastSeenAt": "2026-12-07T16:16:34.296Z",
-      "lastSeenAtChina": "2026/12/08 00:16:34",
+      "lastSeenAt": "2026-12-08T11:53:06.677Z",
+      "lastSeenAtChina": "2026/12/08 19:53:06",
       "currentState": "暂不交易",
-      "currentScore": 13.2,
+      "currentScore": 77.2,
       "currentLayer": "暂不交易",
       "currentLayerReason": "当前风险收益比、趋势阶段或基本面/公告条件不支持交易。",
-      "currentPrice": 25.72,
+      "currentPrice": 26.71,
       "currentSector": "科技",
       "lastPlan": {
-        "buyType": "无买点/风险段",
-        "action": "不建新仓，等待重新站回 MA20 且低级别结构转强",
+        "buyType": "中枢上半区观察",
+        "action": "位置不差但低级别未确认，等待 30分钟转强",
         "nextAction": "当前不建仓，等风险解除或结构修复。",
         "stop": 22.09,
         "takeProfit": 31.18,
-        "riskReward": 1.5
+        "riskReward": 0.97
       },
       "performance": {
-        "currentReturnPct": -29.61,
+        "currentReturnPct": -26.9,
         "maxGainPct": 16.58,
         "maxDrawdownPct": -30.41,
         "oneWeekPct": 14.67,
@@ -323089,8 +324864,8 @@
         "twoMonthPct": -9.36,
         "hitStop": true,
         "hitTakeProfit": false,
-        "latestDate": "2026-12-07",
-        "latestClose": 25.72,
+        "latestDate": "2026-12-08",
+        "latestClose": 26.71,
         "horizonReturns": {
           "d1": {
             "date": "2026-08-04",
@@ -325428,6 +327203,33 @@
             "策略否决：趋势阶段：阶段4：下降趋势",
             "策略否决：缠论买点：无买点/风险段"
           ]
+        },
+        {
+          "at": "2026-12-08T11:53:06.677Z",
+          "atChina": "2026/12/08 19:53:06",
+          "date": "2026-12-08",
+          "price": 14.25,
+          "pct": 3.94,
+          "state": "暂不交易",
+          "score": 61.6,
+          "layer": "暂不交易",
+          "layerReason": "当前风险收益比、趋势阶段或基本面/公告条件不支持交易。",
+          "sector": "科技",
+          "buyType": "中枢上半区观察",
+          "reason": [
+            "成交额 19.21 亿元，流动性较好",
+            "当日涨幅 3.94%，短线强于市场",
+            "PE 64.77，估值未进入极端异常区",
+            "主力净流入 1.82 亿元",
+            "归属板块：科技；命中：半导体、芯片、集成电路、电子、人工智能"
+          ],
+          "risk": [
+            "2026-11-21 华天科技:关于设立募集资金专户并签订募集资金三方监管协议的公告",
+            "跌破 20 日中位 14.02，降级为震荡",
+            "策略否决：趋势阶段：震荡过渡",
+            "策略否决：相对强度：强度 42",
+            "策略否决：公告事件：公告风险待核查"
+          ]
         }
       ],
       "priceHistory": [
@@ -325898,6 +327700,19 @@
           "score": 14.4,
           "layer": "暂不交易",
           "mainNetInflowYi": -0.95
+        },
+        {
+          "date": "2026-12-08",
+          "at": "2026-12-08T11:53:06.677Z",
+          "close": 14.25,
+          "open": 13.71,
+          "high": 14.38,
+          "low": 13.49,
+          "pct": 3.94,
+          "state": "暂不交易",
+          "score": 61.6,
+          "layer": "暂不交易",
+          "mainNetInflowYi": 1.82
         }
       ],
       "initialPlan": {
@@ -325907,24 +327722,24 @@
         "takeProfit": 28.95,
         "riskReward": 10.56
       },
-      "lastSeenAt": "2026-12-07T16:16:34.296Z",
-      "lastSeenAtChina": "2026/12/08 00:16:34",
+      "lastSeenAt": "2026-12-08T11:53:06.677Z",
+      "lastSeenAtChina": "2026/12/08 19:53:06",
       "currentState": "暂不交易",
-      "currentScore": 14.4,
+      "currentScore": 61.6,
       "currentLayer": "暂不交易",
       "currentLayerReason": "当前风险收益比、趋势阶段或基本面/公告条件不支持交易。",
-      "currentPrice": 13.71,
+      "currentPrice": 14.25,
       "currentSector": "科技",
       "lastPlan": {
-        "buyType": "无买点/风险段",
-        "action": "不建新仓，等待重新站回 MA20 且低级别结构转强",
+        "buyType": "中枢上半区观察",
+        "action": "位置不差但低级别未确认，等待 30分钟转强",
         "nextAction": "当前不建仓，等风险解除或结构修复。",
         "stop": 12.13,
         "takeProfit": 16.77,
-        "riskReward": 1.94
+        "riskReward": 1.19
       },
       "performance": {
-        "currentReturnPct": -11.72,
+        "currentReturnPct": -8.24,
         "maxGainPct": 16.1,
         "maxDrawdownPct": -18.67,
         "oneWeekPct": 8.69,
@@ -325932,8 +327747,8 @@
         "twoMonthPct": 2.06,
         "hitStop": true,
         "hitTakeProfit": false,
-        "latestDate": "2026-12-07",
-        "latestClose": 13.71,
+        "latestDate": "2026-12-08",
+        "latestClose": 14.25,
         "horizonReturns": {
           "d1": {
             "date": "2026-08-04",
@@ -332362,6 +334177,31 @@
             "跌回 20 日中位 73.84 下方，类三买观察失效",
             "策略否决：板块权重：大消费"
           ]
+        },
+        {
+          "at": "2026-12-08T11:53:06.677Z",
+          "atChina": "2026/12/08 19:53:06",
+          "date": "2026-12-08",
+          "price": 76.59,
+          "pct": -0.33,
+          "state": "暂不交易",
+          "score": 96,
+          "layer": "待确认剔除",
+          "layerReason": "原候选本次出现硬风险或交易条件失效，先保留在追踪中，需人工确认后才停止跟踪。",
+          "sector": "大消费",
+          "buyType": "中枢上半区观察",
+          "reason": [
+            "成交额 28.02 亿元，流动性较好",
+            "PE 24.39，估值未进入极端异常区",
+            "主力净流入 0.15 亿元",
+            "归属板块：大消费；命中：消费、食品、饮料、白酒",
+            "价格位于 MA20/MA60 上方，且接近 20 日高位，优先寻找回踩买点"
+          ],
+          "risk": [
+            "跌破 20 日中位 74.04，降级为震荡",
+            "策略否决：风险收益比：按计划价 75.87 计算，约 1:1.06，最大亏损约 9.5%，目标空间约 10.03%",
+            "策略否决：板块权重：大消费"
+          ]
         }
       ],
       "priceHistory": [
@@ -333170,6 +335010,19 @@
           "score": 96,
           "layer": "核心跟踪池",
           "mainNetInflowYi": 7.05
+        },
+        {
+          "date": "2026-12-08",
+          "at": "2026-12-08T11:53:06.677Z",
+          "close": 76.59,
+          "open": 77,
+          "high": 77.3,
+          "low": 75.91,
+          "pct": -0.33,
+          "state": "暂不交易",
+          "score": 96,
+          "layer": "待确认剔除",
+          "mainNetInflowYi": 0.15
         }
       ],
       "initialPlan": {
@@ -333179,24 +335032,24 @@
         "takeProfit": 85.15,
         "riskReward": 0.98
       },
-      "lastSeenAt": "2026-12-07T21:02:16.598Z",
-      "lastSeenAtChina": "2026/12/08 05:02:16",
-      "currentState": "交易准备池",
+      "lastSeenAt": "2026-12-08T11:53:06.677Z",
+      "lastSeenAtChina": "2026/12/08 19:53:06",
+      "currentState": "暂不交易",
       "currentScore": 96,
-      "currentLayer": "核心跟踪池",
-      "currentLayerReason": "已连续跟踪 212 次，本次继续满足中期跟踪条件；不因单日排序波动移出。",
-      "currentPrice": 76.84,
+      "currentLayer": "待确认剔除",
+      "currentLayerReason": "原候选本次出现硬风险或交易条件失效，先保留在追踪中，需人工确认后才停止跟踪。",
+      "currentPrice": 76.59,
       "currentSector": "大消费",
       "lastPlan": {
-        "buyType": "类三买观察",
-        "action": "不追高，等待突破后回踩不破再试仓",
-        "nextAction": "只在回踩不破触发条件时试仓；高开急拉不追。",
-        "stop": 72.36,
-        "takeProfit": 83.04,
-        "riskReward": 2.35
+        "buyType": "中枢上半区观察",
+        "action": "位置不差但低级别未确认，等待 30分钟转强",
+        "nextAction": "当前不建仓，等风险解除或结构修复。",
+        "stop": 68.66,
+        "takeProfit": 83.48,
+        "riskReward": 1.06
       },
       "performance": {
-        "currentReturnPct": -0.05,
+        "currentReturnPct": -0.38,
         "maxGainPct": 0,
         "maxDrawdownPct": -10.37,
         "oneWeekPct": -2.13,
@@ -333204,8 +335057,8 @@
         "twoMonthPct": -8.22,
         "hitStop": false,
         "hitTakeProfit": false,
-        "latestDate": "2026-12-07",
-        "latestClose": 76.84,
+        "latestDate": "2026-12-08",
+        "latestClose": 76.59,
         "horizonReturns": {
           "d1": {
             "date": "2026-08-04",
@@ -339997,6 +341850,33 @@
             "策略否决：趋势阶段：阶段1：筑底观察",
             "策略否决：相对强度：强度 34.5"
           ]
+        },
+        {
+          "at": "2026-12-08T11:53:06.677Z",
+          "atChina": "2026/12/08 19:53:06",
+          "date": "2026-12-08",
+          "price": 53.15,
+          "pct": 3.18,
+          "state": "暂不交易",
+          "score": 76.6,
+          "layer": "待确认剔除",
+          "layerReason": "原候选本次出现硬风险或交易条件失效，先保留在追踪中，需人工确认后才停止跟踪。",
+          "sector": "科技",
+          "buyType": "中枢上半区观察",
+          "reason": [
+            "成交额 9.77 亿元，具备跟踪流动性",
+            "当日涨幅 3.18%，短线强于市场",
+            "PE 31.14，估值未进入极端异常区",
+            "主力净流入 0.34 亿元",
+            "归属板块：科技；命中：半导体、芯片、集成电路、电子、人工智能"
+          ],
+          "risk": [
+            "归母净利润同比下降 17.23%",
+            "营业收入同比下降 0.95%",
+            "跌破 20 日中位 51.63，降级为震荡",
+            "策略否决：趋势阶段：震荡过渡",
+            "策略否决：相对强度：强度 37.4"
+          ]
         }
       ],
       "priceHistory": [
@@ -340623,6 +342503,19 @@
           "score": 63.1,
           "layer": "核心跟踪池",
           "mainNetInflowYi": -0.63
+        },
+        {
+          "date": "2026-12-08",
+          "at": "2026-12-08T11:53:06.677Z",
+          "close": 53.15,
+          "open": 51.59,
+          "high": 53.68,
+          "low": 49.96,
+          "pct": 3.18,
+          "state": "暂不交易",
+          "score": 76.6,
+          "layer": "待确认剔除",
+          "mainNetInflowYi": 0.34
         }
       ],
       "initialPlan": {
@@ -340632,24 +342525,24 @@
         "takeProfit": 97.42,
         "riskReward": 3.22
       },
-      "lastSeenAt": "2026-12-07T21:02:16.598Z",
-      "lastSeenAtChina": "2026/12/08 05:02:16",
-      "currentState": "观察池",
-      "currentScore": 63.1,
-      "currentLayer": "核心跟踪池",
-      "currentLayerReason": "已连续跟踪 150 次，本次继续满足中期跟踪条件；不因单日排序波动移出。",
-      "currentPrice": 51.51,
+      "lastSeenAt": "2026-12-08T11:53:06.677Z",
+      "lastSeenAtChina": "2026/12/08 19:53:06",
+      "currentState": "暂不交易",
+      "currentScore": 76.6,
+      "currentLayer": "待确认剔除",
+      "currentLayerReason": "原候选本次出现硬风险或交易条件失效，先保留在追踪中，需人工确认后才停止跟踪。",
+      "currentPrice": 53.15,
       "currentSector": "科技",
       "lastPlan": {
-        "buyType": "潜在一买观察",
-        "action": "只观察，不提前抄底；等待底分型与低级别转强",
-        "nextAction": "保留观察，等待评分或买点改善。",
+        "buyType": "中枢上半区观察",
+        "action": "位置不差但低级别未确认，等待 30分钟转强",
+        "nextAction": "当前不建仓，等风险解除或结构修复。",
         "stop": 44.02,
         "takeProfit": 62.51,
-        "riskReward": 1.47
+        "riskReward": 1.03
       },
       "performance": {
-        "currentReturnPct": -23.53,
+        "currentReturnPct": -21.1,
         "maxGainPct": 0.95,
         "maxDrawdownPct": -32.36,
         "oneWeekPct": -0.3,
@@ -340657,8 +342550,8 @@
         "twoMonthPct": -15.99,
         "hitStop": true,
         "hitTakeProfit": false,
-        "latestDate": "2026-12-07",
-        "latestClose": 51.51,
+        "latestDate": "2026-12-08",
+        "latestClose": 53.15,
         "horizonReturns": {
           "d1": {
             "date": "2026-08-05",
@@ -344290,6 +346183,33 @@
             "2026-09-22 奥普光电:控股股东股份变动触及1%整数倍暨减持计划实施完毕的公告",
             "有效跌破 20 日低点 31.96，技术面继续减分"
           ]
+        },
+        {
+          "at": "2026-12-08T11:53:06.677Z",
+          "atChina": "2026/12/08 19:53:06",
+          "date": "2026-12-08",
+          "price": 40.77,
+          "pct": 10.01,
+          "state": "暂不交易",
+          "score": 54.8,
+          "layer": "暂不交易",
+          "layerReason": "当前风险收益比、趋势阶段或基本面/公告条件不支持交易。",
+          "sector": "军工国防",
+          "buyType": "中枢上半区观察",
+          "reason": [
+            "成交额 3.25 亿元，具备跟踪流动性",
+            "当日涨幅 10.01%，短线强于市场",
+            "主力净流入 0.45 亿元",
+            "归属板块：军工国防；命中：半导体、芯片、国防军工",
+            "仍在中枢上半区，但趋势延续需要低级别确认和放量"
+          ],
+          "risk": [
+            "经营现金流为负 -2.41 亿元",
+            "2026-09-22 奥普光电:控股股东股份变动触及1%整数倍暨减持计划实施完毕的公告",
+            "跌破 20 日中位 36.7，降级为震荡",
+            "策略否决：相对强度：强度 52.9",
+            "策略否决：公告事件：公告风险待核查"
+          ]
         }
       ],
       "priceHistory": [
@@ -344435,6 +346355,19 @@
           "score": 0,
           "layer": "暂不交易",
           "mainNetInflowYi": -0.03
+        },
+        {
+          "date": "2026-12-08",
+          "at": "2026-12-08T11:53:06.677Z",
+          "close": 40.77,
+          "open": 39,
+          "high": 40.77,
+          "low": 37.25,
+          "pct": 10.01,
+          "state": "暂不交易",
+          "score": 54.8,
+          "layer": "暂不交易",
+          "mainNetInflowYi": 0.45
         }
       ],
       "initialPlan": {
@@ -344444,24 +346377,24 @@
         "takeProfit": 62.48,
         "riskReward": 3.17
       },
-      "lastSeenAt": "2026-12-07T21:02:16.598Z",
-      "lastSeenAtChina": "2026/12/08 05:02:16",
+      "lastSeenAt": "2026-12-08T11:53:06.677Z",
+      "lastSeenAtChina": "2026/12/08 19:53:06",
       "currentState": "暂不交易",
-      "currentScore": 0,
+      "currentScore": 54.8,
       "currentLayer": "暂不交易",
       "currentLayerReason": "当前风险收益比、趋势阶段或基本面/公告条件不支持交易。",
-      "currentPrice": 37.06,
+      "currentPrice": 40.77,
       "currentSector": "军工国防",
       "lastPlan": {
-        "buyType": "无买点/风险段",
-        "action": "不建新仓，等待重新站回 MA20 且低级别结构转强",
+        "buyType": "中枢上半区观察",
+        "action": "位置不差但低级别未确认，等待 30分钟转强",
         "nextAction": "当前不建仓，等风险解除或结构修复。",
         "stop": 31,
         "takeProfit": 44.74,
-        "riskReward": 1.27
+        "riskReward": 0.65
       },
       "performance": {
-        "currentReturnPct": -11.57,
+        "currentReturnPct": -2.72,
         "maxGainPct": 11.43,
         "maxDrawdownPct": -15.18,
         "oneWeekPct": 2.72,
@@ -344469,8 +346402,8 @@
         "twoMonthPct": -12.48,
         "hitStop": true,
         "hitTakeProfit": false,
-        "latestDate": "2026-12-07",
-        "latestClose": 37.06,
+        "latestDate": "2026-12-08",
+        "latestClose": 40.77,
         "horizonReturns": {
           "d1": {
             "date": "2026-08-05",
@@ -349483,6 +351416,33 @@
             "跌破 20 日中位 37.61，降级为震荡",
             "策略否决：趋势阶段：震荡过渡"
           ]
+        },
+        {
+          "at": "2026-12-08T11:53:06.677Z",
+          "atChina": "2026/12/08 19:53:06",
+          "date": "2026-12-08",
+          "price": 37.42,
+          "pct": 6.97,
+          "state": "观察池",
+          "score": 68.9,
+          "layer": "候选观察池",
+          "layerReason": "进入候选池但尚未形成稳定交易机会，继续等待评分、趋势或买点改善。",
+          "sector": "机器人/智能制造",
+          "buyType": "潜在一买观察",
+          "reason": [
+            "成交额 24.03 亿元，流动性较好",
+            "当日涨幅 6.97%，短线强于市场",
+            "PE 64.52，估值未进入极端异常区",
+            "主力净流入 1.84 亿元",
+            "归属板块：机器人/智能制造；命中：PCB、工业母机"
+          ],
+          "risk": [
+            "经营现金流为负 -5.62 亿元",
+            "跌破 20 日低点 32.06，一买观察失败",
+            "策略否决：趋势阶段：阶段1：筑底观察",
+            "策略否决：相对强度：强度 8.1",
+            "策略否决：风险收益比：按计划价 37.42 计算，约 1:1.45，最大亏损约 16.89%，目标空间约 24.56%"
+          ]
         }
       ],
       "priceHistory": [
@@ -349576,6 +351536,19 @@
           "score": 31.3,
           "layer": "待确认剔除",
           "mainNetInflowYi": -6.66
+        },
+        {
+          "date": "2026-12-08",
+          "at": "2026-12-08T11:53:06.677Z",
+          "close": 37.42,
+          "open": 35.27,
+          "high": 37.75,
+          "low": 34.59,
+          "pct": 6.97,
+          "state": "观察池",
+          "score": 68.9,
+          "layer": "候选观察池",
+          "mainNetInflowYi": 1.84
         }
       ],
       "initialPlan": {
@@ -349585,24 +351558,24 @@
         "takeProfit": 86.52,
         "riskReward": 1.59
       },
-      "lastSeenAt": "2026-12-02T04:58:57.042Z",
-      "lastSeenAtChina": "2026/12/02 12:58:57",
-      "currentState": "暂不交易",
-      "currentScore": 31.3,
-      "currentLayer": "待确认剔除",
-      "currentLayerReason": "原候选本次出现硬风险或交易条件失效，先保留在追踪中，需人工确认后才停止跟踪。",
-      "currentPrice": 38.53,
+      "lastSeenAt": "2026-12-08T11:53:06.677Z",
+      "lastSeenAtChina": "2026/12/08 19:53:06",
+      "currentState": "观察池",
+      "currentScore": 68.9,
+      "currentLayer": "候选观察池",
+      "currentLayerReason": "进入候选池但尚未形成稳定交易机会，继续等待评分、趋势或买点改善。",
+      "currentPrice": 37.42,
       "currentSector": "机器人/智能制造",
       "lastPlan": {
-        "buyType": "中枢上半区观察",
-        "action": "位置不差但低级别未确认，等待 30分钟转强",
-        "nextAction": "当前不建仓，等风险解除或结构修复。",
+        "buyType": "潜在一买观察",
+        "action": "只观察，不提前抄底；等待底分型与低级别转强",
+        "nextAction": "保留观察，等待评分或买点改善。",
         "stop": 31.1,
         "takeProfit": 46.61,
-        "riskReward": 1.09
+        "riskReward": 1.45
       },
       "performance": {
-        "currentReturnPct": -37.55,
+        "currentReturnPct": -39.35,
         "maxGainPct": 6.21,
         "maxDrawdownPct": -43.39,
         "oneWeekPct": 0.55,
@@ -349610,8 +351583,8 @@
         "twoMonthPct": -43.39,
         "hitStop": true,
         "hitTakeProfit": false,
-        "latestDate": "2026-12-02",
-        "latestClose": 38.53,
+        "latestDate": "2026-12-08",
+        "latestClose": 37.42,
         "horizonReturns": {
           "d1": {
             "date": "2026-08-06",
@@ -355552,6 +357525,31 @@
             "策略否决：趋势阶段：阶段4：下降趋势",
             "策略否决：缠论买点：无买点/风险段"
           ]
+        },
+        {
+          "at": "2026-12-08T11:53:06.677Z",
+          "atChina": "2026/12/08 19:53:06",
+          "date": "2026-12-08",
+          "price": 146.25,
+          "pct": 3.5,
+          "state": "交易准备池",
+          "score": 96,
+          "layer": "今日机会池",
+          "layerReason": "新入池且买点/评分较强，作为新增机会观察，需等触发条件确认后再执行。",
+          "sector": "医药医疗",
+          "buyType": "类二买/趋势延续观察",
+          "reason": [
+            "成交额 8.83 亿元，具备跟踪流动性",
+            "当日涨幅 3.5%，短线强于市场",
+            "PE 46.28，估值未进入极端异常区",
+            "主力净流入 0.75 亿元",
+            "归属板块：医药医疗；命中：医药、医疗、生物、创新药、化学制药"
+          ],
+          "risk": [
+            "跌破 MA20 且 30分钟转弱，取消买点",
+            "策略否决：趋势阶段：震荡过渡",
+            "策略否决：相对强度：强度 54"
+          ]
         }
       ],
       "priceHistory": [
@@ -355983,6 +357981,19 @@
           "score": 60.9,
           "layer": "待确认剔除",
           "mainNetInflowYi": -0.92
+        },
+        {
+          "date": "2026-12-08",
+          "at": "2026-12-08T11:53:06.677Z",
+          "close": 146.25,
+          "open": 141.1,
+          "high": 148.33,
+          "low": 139.57,
+          "pct": 3.5,
+          "state": "交易准备池",
+          "score": 96,
+          "layer": "今日机会池",
+          "mainNetInflowYi": 0.75
         }
       ],
       "initialPlan": {
@@ -355992,24 +358003,24 @@
         "takeProfit": 216,
         "riskReward": 2.69
       },
-      "lastSeenAt": "2026-12-01T17:24:42.330Z",
-      "lastSeenAtChina": "2026/12/02 01:24:42",
-      "currentState": "暂不交易",
-      "currentScore": 60.9,
-      "currentLayer": "待确认剔除",
-      "currentLayerReason": "原候选本次出现硬风险或交易条件失效，先保留在追踪中，需人工确认后才停止跟踪。",
-      "currentPrice": 141.83,
+      "lastSeenAt": "2026-12-08T11:53:06.677Z",
+      "lastSeenAtChina": "2026/12/08 19:53:06",
+      "currentState": "交易准备池",
+      "currentScore": 96,
+      "currentLayer": "今日机会池",
+      "currentLayerReason": "新入池且买点/评分较强，作为新增机会观察，需等触发条件确认后再执行。",
+      "currentPrice": 146.25,
       "currentSector": "医药医疗",
       "lastPlan": {
-        "buyType": "无买点/风险段",
-        "action": "不建新仓，等待重新站回 MA20 且低级别结构转强",
-        "nextAction": "当前不建仓，等风险解除或结构修复。",
-        "stop": 129.88,
-        "takeProfit": 176.82,
-        "riskReward": 2.93
+        "buyType": "类二买/趋势延续观察",
+        "action": "等待回踩 MA20 或中枢上沿附近企稳，轻仓试错",
+        "nextAction": "只在回踩不破触发条件时试仓；高开急拉不追。",
+        "stop": 138.17,
+        "takeProfit": 169.08,
+        "riskReward": 2.83
       },
       "performance": {
-        "currentReturnPct": -10.93,
+        "currentReturnPct": -8.16,
         "maxGainPct": 19.94,
         "maxDrawdownPct": -10.93,
         "oneWeekPct": 11.23,
@@ -356017,8 +358028,8 @@
         "twoMonthPct": 9.68,
         "hitStop": false,
         "hitTakeProfit": false,
-        "latestDate": "2026-12-01",
-        "latestClose": 141.83,
+        "latestDate": "2026-12-08",
+        "latestClose": 146.25,
         "horizonReturns": {
           "d1": {
             "date": "2026-08-05",
@@ -357119,6 +359130,31 @@
             "策略否决：相对强度：强度 54.3",
             "策略否决：风险收益比：按计划价 24.19 计算，约 1:1.39，最大亏损约 10.46%，目标空间约 14.55%"
           ]
+        },
+        {
+          "at": "2026-12-08T11:53:06.677Z",
+          "atChina": "2026/12/08 19:53:06",
+          "date": "2026-12-08",
+          "price": 25.78,
+          "pct": 6.57,
+          "state": "交易准备池",
+          "score": 96,
+          "layer": "核心跟踪池",
+          "layerReason": "已连续跟踪 46 次，本次继续满足中期跟踪条件；不因单日排序波动移出。",
+          "sector": "黄金/贵金属",
+          "buyType": "类三买观察",
+          "reason": [
+            "成交额 12.26 亿元，流动性较好",
+            "当日涨幅 6.57%，短线强于市场",
+            "PE 19.25，估值未进入极端异常区",
+            "主力净流入 1.14 亿元",
+            "归属板块：黄金/贵金属；命中：黄金、贵金属"
+          ],
+          "risk": [
+            "营业收入同比下降 9.14%",
+            "跌回 20 日中位 22.82 下方，类三买观察失效",
+            "策略否决：风险收益比：按计划价 24.65 计算，约 1:1.59，最大亏损约 9.01%，目标空间约 14.36%"
+          ]
         }
       ],
       "priceHistory": [
@@ -357355,6 +359391,19 @@
           "score": 95,
           "layer": "核心跟踪池",
           "mainNetInflowYi": 0.21
+        },
+        {
+          "date": "2026-12-08",
+          "at": "2026-12-08T11:53:06.677Z",
+          "close": 25.78,
+          "open": 24.45,
+          "high": 26.1,
+          "low": 24.32,
+          "pct": 6.57,
+          "state": "交易准备池",
+          "score": 96,
+          "layer": "核心跟踪池",
+          "mainNetInflowYi": 1.14
         }
       ],
       "initialPlan": {
@@ -357364,24 +359413,24 @@
         "takeProfit": 26.33,
         "riskReward": 2.84
       },
-      "lastSeenAt": "2026-12-07T21:02:16.598Z",
-      "lastSeenAtChina": "2026/12/08 05:02:16",
-      "currentState": "重点跟踪池",
-      "currentScore": 95,
+      "lastSeenAt": "2026-12-08T11:53:06.677Z",
+      "lastSeenAtChina": "2026/12/08 19:53:06",
+      "currentState": "交易准备池",
+      "currentScore": 96,
       "currentLayer": "核心跟踪池",
-      "currentLayerReason": "已连续跟踪 45 次，本次继续满足中期跟踪条件；不因单日排序波动移出。",
-      "currentPrice": 24.19,
+      "currentLayerReason": "已连续跟踪 46 次，本次继续满足中期跟踪条件；不因单日排序波动移出。",
+      "currentPrice": 25.78,
       "currentSector": "黄金/贵金属",
       "lastPlan": {
-        "buyType": "类二买/趋势延续观察",
-        "action": "等待回踩 MA20 或中枢上沿附近企稳，轻仓试错",
-        "nextAction": "加入盘中观察，等待 5分钟确认或回踩关键位。",
-        "stop": 21.66,
-        "takeProfit": 27.71,
-        "riskReward": 1.39
+        "buyType": "类三买观察",
+        "action": "不追高，等待突破后回踩不破再试仓",
+        "nextAction": "只在回踩不破触发条件时试仓；高开急拉不追。",
+        "stop": 22.43,
+        "takeProfit": 28.19,
+        "riskReward": 1.59
       },
       "performance": {
-        "currentReturnPct": -4.73,
+        "currentReturnPct": 1.54,
         "maxGainPct": 6.89,
         "maxDrawdownPct": -13.15,
         "oneWeekPct": 1.22,
@@ -357389,8 +359438,8 @@
         "twoMonthPct": -6.03,
         "hitStop": true,
         "hitTakeProfit": true,
-        "latestDate": "2026-12-07",
-        "latestClose": 24.19,
+        "latestDate": "2026-12-08",
+        "latestClose": 25.78,
         "horizonReturns": {
           "d1": {
             "date": "2026-08-05",
@@ -383099,6 +385148,33 @@
             "跌回 20 日中位 6.71 下方，类三买观察失效",
             "策略否决：风险收益比：按计划价 7.48 计算，约 1:1.57，最大亏损约 10.7%，目标空间约 16.84%"
           ]
+        },
+        {
+          "at": "2026-12-08T11:53:06.677Z",
+          "atChina": "2026/12/08 19:53:06",
+          "date": "2026-12-08",
+          "price": 7.19,
+          "pct": -10.01,
+          "state": "暂不交易",
+          "score": 57,
+          "layer": "待确认剔除",
+          "layerReason": "原候选本次出现硬风险或交易条件失效，先保留在追踪中，需人工确认后才停止跟踪。",
+          "sector": "低空经济/航空航天",
+          "buyType": "中枢上半区观察",
+          "reason": [
+            "成交额 14.36 亿元，流动性较好",
+            "PE 48.29，估值未进入极端异常区",
+            "归属板块：低空经济/航空航天；命中：软件、计算机、人工智能、网络安全、互联网",
+            "仍在中枢上半区，但趋势延续需要低级别确认和放量",
+            "营业收入同比增长 1.4%"
+          ],
+          "risk": [
+            "当日跌幅 -10.01%，需确认是否有利空或破位",
+            "主力净流出 8.32 亿元",
+            "归母净利润同比下降 35.07%",
+            "跌破 20 日中位 6.71，降级为震荡",
+            "策略否决：资金流：主力净流入 -8.32 亿"
+          ]
         }
       ],
       "priceHistory": [
@@ -383205,6 +385281,19 @@
           "score": 96,
           "layer": "核心跟踪池",
           "mainNetInflowYi": 2.06
+        },
+        {
+          "date": "2026-12-08",
+          "at": "2026-12-08T11:53:06.677Z",
+          "close": 7.19,
+          "open": 7.5,
+          "high": 7.6,
+          "low": 7.19,
+          "pct": -10.01,
+          "state": "暂不交易",
+          "score": 57,
+          "layer": "待确认剔除",
+          "mainNetInflowYi": -8.32
         }
       ],
       "initialPlan": {
@@ -383214,24 +385303,24 @@
         "takeProfit": 8.85,
         "riskReward": 1.01
       },
-      "lastSeenAt": "2026-12-07T21:02:16.598Z",
-      "lastSeenAtChina": "2026/12/08 05:02:16",
-      "currentState": "交易准备池",
-      "currentScore": 96,
-      "currentLayer": "核心跟踪池",
-      "currentLayerReason": "已连续跟踪 22 次，本次继续满足中期跟踪条件；不因单日排序波动移出。",
-      "currentPrice": 7.99,
-      "currentSector": "科技",
+      "lastSeenAt": "2026-12-08T11:53:06.677Z",
+      "lastSeenAtChina": "2026/12/08 19:53:06",
+      "currentState": "暂不交易",
+      "currentScore": 57,
+      "currentLayer": "待确认剔除",
+      "currentLayerReason": "原候选本次出现硬风险或交易条件失效，先保留在追踪中，需人工确认后才停止跟踪。",
+      "currentPrice": 7.19,
+      "currentSector": "低空经济/航空航天",
       "lastPlan": {
-        "buyType": "类三买观察",
-        "action": "不追高，等待突破后回踩不破再试仓",
-        "nextAction": "只在回踩不破触发条件时试仓；高开急拉不追。",
-        "stop": 6.68,
+        "buyType": "中枢上半区观察",
+        "action": "位置不差但低级别未确认，等待 30分钟转强",
+        "nextAction": "当前不建仓，等风险解除或结构修复。",
+        "stop": 5.17,
         "takeProfit": 8.74,
-        "riskReward": 1.57
+        "riskReward": 0.77
       },
       "performance": {
-        "currentReturnPct": 5.69,
+        "currentReturnPct": -4.89,
         "maxGainPct": 5.69,
         "maxDrawdownPct": -19.31,
         "oneWeekPct": -17.06,
@@ -383239,8 +385328,8 @@
         "twoMonthPct": -17.06,
         "hitStop": true,
         "hitTakeProfit": false,
-        "latestDate": "2026-12-07",
-        "latestClose": 7.99,
+        "latestDate": "2026-12-08",
+        "latestClose": 7.19,
         "horizonReturns": {
           "d1": {
             "date": "2026-08-13",
@@ -385254,6 +387343,33 @@
             "收盘低于 MA20，买点需要降级",
             "有效跌破 20 日低点 19.66，技术面继续减分"
           ]
+        },
+        {
+          "at": "2026-12-08T11:53:06.677Z",
+          "atChina": "2026/12/08 19:53:06",
+          "date": "2026-12-08",
+          "price": 19.81,
+          "pct": 4.04,
+          "state": "暂不交易",
+          "score": 4.3,
+          "layer": "暂不交易",
+          "layerReason": "当前风险收益比、趋势阶段或基本面/公告条件不支持交易。",
+          "sector": "军工国防",
+          "buyType": "无买点/风险段",
+          "reason": [
+            "成交额 5.26 亿元，具备跟踪流动性",
+            "当日涨幅 4.04%，短线强于市场",
+            "PE 47.75，估值未进入极端异常区",
+            "主力净流入 0.68 亿元",
+            "归属板块：军工国防；命中：低空经济、航空、航天、商业航天、国防军工"
+          ],
+          "risk": [
+            "归母净利润同比下降 35.03%",
+            "营业收入同比下降 38.44%",
+            "经营现金流为负 -26.96 亿元",
+            "收盘低于 MA20，买点需要降级",
+            "有效跌破 20 日低点 18.58，技术面继续减分"
+          ]
         }
       ],
       "priceHistory": [
@@ -385451,6 +387567,19 @@
           "score": 0,
           "layer": "暂不交易",
           "mainNetInflowYi": -0.38
+        },
+        {
+          "date": "2026-12-08",
+          "at": "2026-12-08T11:53:06.677Z",
+          "close": 19.81,
+          "open": 19.09,
+          "high": 19.85,
+          "low": 19.06,
+          "pct": 4.04,
+          "state": "暂不交易",
+          "score": 4.3,
+          "layer": "暂不交易",
+          "mainNetInflowYi": 0.68
         }
       ],
       "initialPlan": {
@@ -385460,33 +387589,33 @@
         "takeProfit": 23.37,
         "riskReward": 1.77
       },
-      "lastSeenAt": "2026-11-21T13:13:58.439Z",
-      "lastSeenAtChina": "2026/11/21 21:13:58",
+      "lastSeenAt": "2026-12-08T11:53:06.677Z",
+      "lastSeenAtChina": "2026/12/08 19:53:06",
       "currentState": "暂不交易",
-      "currentScore": 0,
+      "currentScore": 4.3,
       "currentLayer": "暂不交易",
       "currentLayerReason": "当前风险收益比、趋势阶段或基本面/公告条件不支持交易。",
-      "currentPrice": 19.82,
+      "currentPrice": 19.81,
       "currentSector": "军工国防",
       "lastPlan": {
         "buyType": "无买点/风险段",
         "action": "不建新仓，等待重新站回 MA20 且低级别结构转强",
         "nextAction": "当前不建仓，等风险解除或结构修复。",
-        "stop": 19.07,
-        "takeProfit": 26.1,
-        "riskReward": 8.38
+        "stop": 18.02,
+        "takeProfit": 25.66,
+        "riskReward": 3.27
       },
       "performance": {
-        "currentReturnPct": -8.37,
+        "currentReturnPct": -8.41,
         "maxGainPct": 9.8,
-        "maxDrawdownPct": -8.37,
+        "maxDrawdownPct": -8.41,
         "oneWeekPct": -1.34,
         "oneMonthPct": 5.96,
         "twoMonthPct": 9.48,
         "hitStop": true,
         "hitTakeProfit": true,
-        "latestDate": "2026-11-20",
-        "latestClose": 19.82,
+        "latestDate": "2026-12-08",
+        "latestClose": 19.81,
         "horizonReturns": {
           "d1": {
             "date": "2026-08-13",
@@ -395784,6 +397913,33 @@
             "策略否决：资金流：主力净流入 -0.07 亿",
             "策略否决：风险收益比：按计划价 13.53 计算，约 1:1.47，最大亏损约 10.64%，目标空间约 15.67%"
           ]
+        },
+        {
+          "at": "2026-12-08T11:53:06.677Z",
+          "atChina": "2026/12/08 19:53:06",
+          "date": "2026-12-08",
+          "price": 13.05,
+          "pct": -7.9,
+          "state": "暂不交易",
+          "score": 30.1,
+          "layer": "待确认剔除",
+          "layerReason": "原候选本次出现硬风险或交易条件失效，先保留在追踪中，需人工确认后才停止跟踪。",
+          "sector": "低空经济/航空航天",
+          "buyType": "中枢上半区观察",
+          "reason": [
+            "成交额 7.85 亿元，具备跟踪流动性",
+            "PE 46.42，估值未进入极端异常区",
+            "归属板块：低空经济/航空航天；命中：通信、网络安全、低空经济",
+            "趋势阶段不够清晰，等待方向选择",
+            "归母净利润同比增长 7.96%"
+          ],
+          "risk": [
+            "当日跌幅 -7.9%，需确认是否有利空或破位",
+            "主力净流出 1.58 亿元",
+            "经营现金流为负 -0.96 亿元",
+            "跌破 20 日中位 12.3，降级为震荡",
+            "策略否决：趋势阶段：震荡过渡"
+          ]
         }
       ],
       "priceHistory": [
@@ -395916,6 +398072,19 @@
           "score": 96,
           "layer": "核心跟踪池",
           "mainNetInflowYi": -0.07
+        },
+        {
+          "date": "2026-12-08",
+          "at": "2026-12-08T11:53:06.677Z",
+          "close": 13.05,
+          "open": 13.56,
+          "high": 13.67,
+          "low": 12.75,
+          "pct": -7.9,
+          "state": "暂不交易",
+          "score": 30.1,
+          "layer": "待确认剔除",
+          "mainNetInflowYi": -1.58
         }
       ],
       "initialPlan": {
@@ -395925,33 +398094,33 @@
         "takeProfit": 16.03,
         "riskReward": 0.56
       },
-      "lastSeenAt": "2026-12-07T21:02:16.598Z",
-      "lastSeenAtChina": "2026/12/08 05:02:16",
-      "currentState": "交易准备池",
-      "currentScore": 96,
-      "currentLayer": "核心跟踪池",
-      "currentLayerReason": "已连续跟踪 21 次，本次继续满足中期跟踪条件；不因单日排序波动移出。",
-      "currentPrice": 14.17,
-      "currentSector": "科技",
+      "lastSeenAt": "2026-12-08T11:53:06.677Z",
+      "lastSeenAtChina": "2026/12/08 19:53:06",
+      "currentState": "暂不交易",
+      "currentScore": 30.1,
+      "currentLayer": "待确认剔除",
+      "currentLayerReason": "原候选本次出现硬风险或交易条件失效，先保留在追踪中，需人工确认后才停止跟踪。",
+      "currentPrice": 13.05,
+      "currentSector": "低空经济/航空航天",
       "lastPlan": {
-        "buyType": "类三买观察",
-        "action": "不追高，等待突破后回踩不破再试仓",
-        "nextAction": "只在回踩不破触发条件时试仓；高开急拉不追。",
-        "stop": 12.09,
+        "buyType": "中枢上半区观察",
+        "action": "位置不差但低级别未确认，等待 30分钟转强",
+        "nextAction": "当前不建仓，等风险解除或结构修复。",
+        "stop": 9.82,
         "takeProfit": 15.65,
-        "riskReward": 1.47
+        "riskReward": 0.8
       },
       "performance": {
-        "currentReturnPct": -2.48,
+        "currentReturnPct": -10.19,
         "maxGainPct": 17.83,
-        "maxDrawdownPct": -4.4,
+        "maxDrawdownPct": -10.19,
         "oneWeekPct": 13.42,
         "oneMonthPct": -4.4,
         "twoMonthPct": -4.4,
         "hitStop": false,
         "hitTakeProfit": true,
-        "latestDate": "2026-12-07",
-        "latestClose": 14.17,
+        "latestDate": "2026-12-08",
+        "latestClose": 13.05,
         "horizonReturns": {
           "d1": {
             "date": "2026-08-20",
@@ -400867,6 +403036,33 @@
             "毛利率约 7.87%，盈利弹性偏弱",
             "跌回 20 日中位 22.74 下方，类三买观察失效"
           ]
+        },
+        {
+          "at": "2026-12-08T11:53:06.677Z",
+          "atChina": "2026/12/08 19:53:06",
+          "date": "2026-12-08",
+          "price": 28.5,
+          "pct": -2.86,
+          "state": "交易准备池",
+          "score": 96,
+          "layer": "核心跟踪池",
+          "layerReason": "已连续跟踪 17 次，本次继续满足中期跟踪条件；不因单日排序波动移出。",
+          "sector": "科技",
+          "buyType": "类三买观察",
+          "reason": [
+            "成交额 41.72 亿元，流动性较好",
+            "PE 64.39，估值未进入极端异常区",
+            "归属板块：科技；命中：半导体、电子、存储、互联网、存储概念",
+            "价格位于 MA20/MA60 上方，且接近 20 日高位，优先寻找回踩买点",
+            "归母净利润同比增长 62.84%"
+          ],
+          "risk": [
+            "主力净流出 4.46 亿元",
+            "经营现金流为负 -4.16 亿元",
+            "毛利率约 7.87%，盈利弹性偏弱",
+            "跌回 20 日中位 22.74 下方，类三买观察失效",
+            "策略否决：资金流：主力净流入 -4.46 亿"
+          ]
         }
       ],
       "priceHistory": [
@@ -400973,6 +403169,19 @@
           "score": 96,
           "layer": "核心跟踪池",
           "mainNetInflowYi": 6.47
+        },
+        {
+          "date": "2026-12-08",
+          "at": "2026-12-08T11:53:06.677Z",
+          "close": 28.5,
+          "open": 28,
+          "high": 28.88,
+          "low": 26.41,
+          "pct": -2.86,
+          "state": "交易准备池",
+          "score": 96,
+          "layer": "核心跟踪池",
+          "mainNetInflowYi": -4.46
         }
       ],
       "initialPlan": {
@@ -400982,24 +403191,24 @@
         "takeProfit": 26.84,
         "riskReward": 1.92
       },
-      "lastSeenAt": "2026-12-07T21:02:16.598Z",
-      "lastSeenAtChina": "2026/12/08 05:02:16",
+      "lastSeenAt": "2026-12-08T11:53:06.677Z",
+      "lastSeenAtChina": "2026/12/08 19:53:06",
       "currentState": "交易准备池",
       "currentScore": 96,
       "currentLayer": "核心跟踪池",
-      "currentLayerReason": "已连续跟踪 16 次，本次继续满足中期跟踪条件；不因单日排序波动移出。",
-      "currentPrice": 29.34,
+      "currentLayerReason": "已连续跟踪 17 次，本次继续满足中期跟踪条件；不因单日排序波动移出。",
+      "currentPrice": 28.5,
       "currentSector": "科技",
       "lastPlan": {
         "buyType": "类三买观察",
         "action": "不追高，等待突破后回踩不破再试仓",
         "nextAction": "只在回踩不破触发条件时试仓；高开急拉不追。",
-        "stop": 23.95,
+        "stop": 25.25,
         "takeProfit": 31.69,
-        "riskReward": 2.11
+        "riskReward": 4.41
       },
       "performance": {
-        "currentReturnPct": 18.07,
+        "currentReturnPct": 14.69,
         "maxGainPct": 18.07,
         "maxDrawdownPct": -13.24,
         "oneWeekPct": -13.24,
@@ -401007,8 +403216,8 @@
         "twoMonthPct": -13.24,
         "hitStop": true,
         "hitTakeProfit": true,
-        "latestDate": "2026-12-07",
-        "latestClose": 29.34,
+        "latestDate": "2026-12-08",
+        "latestClose": 28.5,
         "horizonReturns": {
           "d1": {
             "date": "2026-08-28",
@@ -422353,6 +424562,29 @@
           "risk": [
             "跌回 20 日中位 34.25 下方，类三买观察失效"
           ]
+        },
+        {
+          "at": "2026-12-08T11:53:06.677Z",
+          "atChina": "2026/12/08 19:53:06",
+          "date": "2026-12-08",
+          "price": 35.09,
+          "pct": 0.43,
+          "state": "重点跟踪池",
+          "score": 96,
+          "layer": "今日机会池",
+          "layerReason": "同一交易日内仍按新增机会处理；至少跨交易日继续满足条件后再升级为核心跟踪。",
+          "sector": "科技",
+          "buyType": "类三买观察",
+          "reason": [
+            "成交额 14.51 亿元，流动性较好",
+            "PE 22.7，估值未进入极端异常区",
+            "主力净流入 0.63 亿元",
+            "归属板块：科技；命中：电子、计算机、人工智能、服务器、存储",
+            "价格位于 MA20/MA60 上方，且接近 20 日高位，优先寻找回踩买点"
+          ],
+          "risk": [
+            "跌回 20 日中位 34.25 下方，类三买观察失效"
+          ]
         }
       ],
       "priceHistory": [
@@ -422381,6 +424613,19 @@
           "score": 96,
           "layer": "今日机会池",
           "mainNetInflowYi": 0.71
+        },
+        {
+          "date": "2026-12-08",
+          "at": "2026-12-08T11:53:06.677Z",
+          "close": 35.09,
+          "open": 34.98,
+          "high": 35.32,
+          "low": 34.89,
+          "pct": 0.43,
+          "state": "重点跟踪池",
+          "score": 96,
+          "layer": "今日机会池",
+          "mainNetInflowYi": 0.63
         }
       ],
       "initialPlan": {
@@ -422390,33 +424635,33 @@
         "takeProfit": 38.66,
         "riskReward": 2.98
       },
-      "lastSeenAt": "2026-12-07T21:02:16.598Z",
-      "lastSeenAtChina": "2026/12/08 05:02:16",
-      "currentState": "交易准备池",
+      "lastSeenAt": "2026-12-08T11:53:06.677Z",
+      "lastSeenAtChina": "2026/12/08 19:53:06",
+      "currentState": "重点跟踪池",
       "currentScore": 96,
       "currentLayer": "今日机会池",
-      "currentLayerReason": "新入池且买点/评分较强，作为新增机会观察，需等触发条件确认后再执行。",
-      "currentPrice": 34.94,
+      "currentLayerReason": "同一交易日内仍按新增机会处理；至少跨交易日继续满足条件后再升级为核心跟踪。",
+      "currentPrice": 35.09,
       "currentSector": "科技",
       "lastPlan": {
         "buyType": "类三买观察",
         "action": "不追高，等待突破后回踩不破再试仓",
-        "nextAction": "只在回踩不破触发条件时试仓；高开急拉不追。",
+        "nextAction": "加入盘中观察，等待 5分钟确认或回踩关键位。",
         "stop": 33.56,
         "takeProfit": 38.66,
-        "riskReward": 2.7
+        "riskReward": 2.33
       },
       "performance": {
-        "currentReturnPct": 2.13,
-        "maxGainPct": 2.13,
+        "currentReturnPct": 2.57,
+        "maxGainPct": 2.57,
         "maxDrawdownPct": 0,
         "oneWeekPct": 2.13,
         "oneMonthPct": null,
         "twoMonthPct": null,
         "hitStop": false,
         "hitTakeProfit": false,
-        "latestDate": "2026-12-07",
-        "latestClose": 34.94,
+        "latestDate": "2026-12-08",
+        "latestClose": 35.09,
         "horizonReturns": {
           "d1": {
             "date": "2026-11-25",
@@ -422952,6 +425197,33 @@
             "策略否决：相对强度：强度 9.9",
             "策略否决：风险收益比：按计划价 34.34 计算，约 1:1.49，最大亏损约 21.03%，目标空间约 31.42%"
           ]
+        },
+        {
+          "at": "2026-12-08T11:53:06.677Z",
+          "atChina": "2026/12/08 19:53:06",
+          "date": "2026-12-08",
+          "price": 36.15,
+          "pct": 5.27,
+          "state": "暂不交易",
+          "score": 70.3,
+          "layer": "待确认剔除",
+          "layerReason": "原候选本次出现硬风险或交易条件失效，先保留在追踪中，需人工确认后才停止跟踪。",
+          "sector": "科技",
+          "buyType": "中枢上半区观察",
+          "reason": [
+            "成交额 6.43 亿元，具备跟踪流动性",
+            "当日涨幅 5.27%，短线强于市场",
+            "PE 70.26，估值未进入极端异常区",
+            "主力净流入 0.26 亿元",
+            "归属板块：科技；命中：半导体"
+          ],
+          "risk": [
+            "经营现金流为负 -11.89 亿元",
+            "跌破 20 日中位 34.91，降级为震荡",
+            "策略否决：趋势阶段：震荡过渡",
+            "策略否决：相对强度：强度 15.5",
+            "策略否决：风险收益比：按计划价 36.15 计算，约 1:1，最大亏损约 24.98%，目标空间约 25.06%"
+          ]
         }
       ],
       "priceHistory": [
@@ -422993,6 +425265,19 @@
           "score": 58.2,
           "layer": "候选观察池",
           "mainNetInflowYi": 0.1
+        },
+        {
+          "date": "2026-12-08",
+          "at": "2026-12-08T11:53:06.677Z",
+          "close": 36.15,
+          "open": 34.34,
+          "high": 36.75,
+          "low": 33.78,
+          "pct": 5.27,
+          "state": "暂不交易",
+          "score": 70.3,
+          "layer": "待确认剔除",
+          "mainNetInflowYi": 0.26
         }
       ],
       "initialPlan": {
@@ -423002,33 +425287,33 @@
         "takeProfit": 45.13,
         "riskReward": 1.42
       },
-      "lastSeenAt": "2026-12-07T21:02:16.598Z",
-      "lastSeenAtChina": "2026/12/08 05:02:16",
-      "currentState": "观察池",
-      "currentScore": 58.2,
-      "currentLayer": "候选观察池",
-      "currentLayerReason": "进入候选池但尚未形成稳定交易机会，继续等待评分、趋势或买点改善。",
-      "currentPrice": 34.34,
-      "currentSector": "资源周期/化工",
+      "lastSeenAt": "2026-12-08T11:53:06.677Z",
+      "lastSeenAtChina": "2026/12/08 19:53:06",
+      "currentState": "暂不交易",
+      "currentScore": 70.3,
+      "currentLayer": "待确认剔除",
+      "currentLayerReason": "原候选本次出现硬风险或交易条件失效，先保留在追踪中，需人工确认后才停止跟踪。",
+      "currentPrice": 36.15,
+      "currentSector": "科技",
       "lastPlan": {
-        "buyType": "潜在一买观察",
-        "action": "只观察，不提前抄底；等待底分型与低级别转强",
-        "nextAction": "保留观察，等待评分或买点改善。",
+        "buyType": "中枢上半区观察",
+        "action": "位置不差但低级别未确认，等待 30分钟转强",
+        "nextAction": "当前不建仓，等风险解除或结构修复。",
         "stop": 27.12,
-        "takeProfit": 45.13,
-        "riskReward": 1.49
+        "takeProfit": 45.21,
+        "riskReward": 1
       },
       "performance": {
-        "currentReturnPct": -0.67,
-        "maxGainPct": 0.98,
+        "currentReturnPct": 4.57,
+        "maxGainPct": 4.57,
         "maxDrawdownPct": -0.67,
         "oneWeekPct": -0.67,
         "oneMonthPct": null,
         "twoMonthPct": null,
         "hitStop": false,
         "hitTakeProfit": false,
-        "latestDate": "2026-12-07",
-        "latestClose": 34.34,
+        "latestDate": "2026-12-08",
+        "latestClose": 36.15,
         "horizonReturns": {
           "d1": {
             "date": "2026-11-30",
@@ -424695,6 +426980,31 @@
             "营业收入同比下降 2.62%",
             "跌回 20 日中位 25.73 下方，类三买观察失效"
           ]
+        },
+        {
+          "at": "2026-12-08T11:53:06.677Z",
+          "atChina": "2026/12/08 19:53:06",
+          "date": "2026-12-08",
+          "price": 26.89,
+          "pct": 1.2,
+          "state": "交易准备池",
+          "score": 96,
+          "layer": "核心跟踪池",
+          "layerReason": "已连续跟踪 5 次，本次继续满足中期跟踪条件；不因单日排序波动移出。",
+          "sector": "医药医疗",
+          "buyType": "类三买观察",
+          "reason": [
+            "成交额 4.3 亿元，具备跟踪流动性",
+            "PE 13.05，估值未进入极端异常区",
+            "主力净流入 0.21 亿元",
+            "归属板块：医药医疗；命中：医药、生物、创新药、中药、化学制药",
+            "价格位于 MA20/MA60 上方，且接近 20 日高位，优先寻找回踩买点"
+          ],
+          "risk": [
+            "归母净利润同比下降 8.3%",
+            "营业收入同比下降 2.62%",
+            "跌回 20 日中位 25.86 下方，类三买观察失效"
+          ]
         }
       ],
       "priceHistory": [
@@ -424736,6 +427046,19 @@
           "score": 96,
           "layer": "核心跟踪池",
           "mainNetInflowYi": 0.35
+        },
+        {
+          "date": "2026-12-08",
+          "at": "2026-12-08T11:53:06.677Z",
+          "close": 26.89,
+          "open": 26.51,
+          "high": 26.99,
+          "low": 26.27,
+          "pct": 1.2,
+          "state": "交易准备池",
+          "score": 96,
+          "layer": "核心跟踪池",
+          "mainNetInflowYi": 0.21
         }
       ],
       "initialPlan": {
@@ -424745,33 +427068,33 @@
         "takeProfit": 28.76,
         "riskReward": 0.94
       },
-      "lastSeenAt": "2026-12-07T21:02:16.598Z",
-      "lastSeenAtChina": "2026/12/08 05:02:16",
-      "currentState": "重点跟踪池",
+      "lastSeenAt": "2026-12-08T11:53:06.677Z",
+      "lastSeenAtChina": "2026/12/08 19:53:06",
+      "currentState": "交易准备池",
       "currentScore": 96,
       "currentLayer": "核心跟踪池",
-      "currentLayerReason": "已连续跟踪 4 次，本次继续满足中期跟踪条件；不因单日排序波动移出。",
-      "currentPrice": 26.57,
+      "currentLayerReason": "已连续跟踪 5 次，本次继续满足中期跟踪条件；不因单日排序波动移出。",
+      "currentPrice": 26.89,
       "currentSector": "医药医疗",
       "lastPlan": {
         "buyType": "类三买观察",
         "action": "不追高，等待突破后回踩不破再试仓",
-        "nextAction": "加入盘中观察，等待 5分钟确认或回踩关键位。",
-        "stop": 25.21,
-        "takeProfit": 28.86,
-        "riskReward": 2.41
+        "nextAction": "只在回踩不破触发条件时试仓；高开急拉不追。",
+        "stop": 25.34,
+        "takeProfit": 29.15,
+        "riskReward": 2.31
       },
       "performance": {
-        "currentReturnPct": 0.45,
-        "maxGainPct": 0.45,
+        "currentReturnPct": 1.66,
+        "maxGainPct": 1.66,
         "maxDrawdownPct": -0.15,
         "oneWeekPct": null,
         "oneMonthPct": null,
         "twoMonthPct": null,
         "hitStop": false,
         "hitTakeProfit": false,
-        "latestDate": "2026-12-07",
-        "latestClose": 26.57,
+        "latestDate": "2026-12-08",
+        "latestClose": 26.89,
         "horizonReturns": {
           "d1": {
             "date": "2026-12-03",
@@ -430687,7 +433010,27 @@
       "600988",
       "300139",
       "600961",
-      "600459"
+      "600459",
+      "601727",
+      "002821",
+      "600664",
+      "600547",
+      "605111",
+      "000657",
+      "600549",
+      "600418",
+      "688729",
+      "688361",
+      "688082",
+      "002409",
+      "603119",
+      "601698",
+      "603528",
+      "301318",
+      "301042",
+      "600721",
+      "000768",
+      "600967"
     ]
   }
 }
